@@ -1,0 +1,37 @@
+About the job
+ABOUT THE ROLECrossian is a high-growth technology-driven e-commerce business. Behind our success is our people. As a start-up formed in 2020, we have created a fast-paced and dynamic environment, enabling our people to reach a cumulative average growth rate of over 1000% in just under 3 years. Our mission now is to build direct-to-consumer brands and increase customer lifetime value.
+Our Meta Performance team runs on an in-house, AI-driven advertising automation platform. Our next leap in growth comes from making its decisions smarter: building better models, running rigorous experiments and continuously upgrading the decision rules that drive ad spend and performance at scale. As a Decision Scientist, you will own the decision logic behind the platform: forming hypotheses, analyzing performance data, and designing and testing new rules. Our Data & AI team brings approved rules into production and maintains the platform. The impact of your work shows up directly in revenue and profit.
+KEY RESPONSIBILITIES
+Own the commercial performance (profit margin, order volume) of an assigned product portfolio on Meta.
+Analyze performance data and automation logs to identify where current decision logic underperforms, and draw sound conclusions from limited, noisy data.
+Design and refine automated decision rules, covering conditions, thresholds, priorities and edge cases.
+Validate every rule before release through backtesting, worked examples and conflict checks against existing logic.
+Design controlled experiments for new rules and new Meta capabilities, with success criteria defined upfront.
+Monitor rules after release, decide whether to keep or roll back, and step in on cases the automation does not yet cover.
+Partner with Data Science, Data Engineering and Content teams.
+Build hands-on expertise in Meta Ads and our automation platform, mentored by senior Meta experts.
+
+WHAT WE ARE LOOKING FOR
+Education: Bachelor's degree in Mathematics & Computer Science, Computer Science, IT, Data Science, Applied Mathematics or Statistics, from a technical university (e.g. HUST, VNU-UET, VNU-HCMUS, HCMUT, UIT) or an overseas technical program. Good degree classification or above.
+Math foundation: Strong foundation in Discrete Mathematics and Probability & Statistics. A math or informatics olympiad, ICPC or research award is a strong plus.
+Experience: Fresh graduate or less than 1 year of work. An internship in data analysis or data science, or a thesis or research project on real data, is a plus.
+Ways of thinking: You can write logic that covers every case, and you know when a number is too noisy to trust.
+Tools: Python, Snowflake, SQL.
+
+WHAT YOU CAN EXPECTAt Crossian, our people are the key to our success. We believe in creating an attractive total compensation package (TCP) that not only retains employees but allows them to excel in their profession. These include:
+1. Total Compensation Package
+Monthly salary: competitive and negotiable based on experience
+Guaranteed pay: 13th-month salary and 100% gross salary during probation
+Performance-based commission: linked to the results
+
+2. Health & Wellness
+Premium global health insurance
+A special scheme for long-term employees (3–5 years of service) to extend this health package to your dependents/family
+Full salary contribution to compulsory social insurance (SI, HI, UI)
+Their benefits fully comply with the Company's Policy and Vietnam Labor Laws
+
+3. Work-Life & Perks
+12 days of paid annual leave and 3 well-being off days
+An annual 5-star Summer Summit
+Office amenities: a well-stocked pantry and a dedicated Crossian Café with free refreshments and goodies
+Learning & development: company training and development program

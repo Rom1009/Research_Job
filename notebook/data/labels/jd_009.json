@@ -1,0 +1,25 @@
+{
+  "id": "jd_009",
+  "title": "AI Engineer",
+  "company": "Vinova",
+  "url": "https://vn.linkedin.com/jobs/view/ai-engineer-at-vinova-4491858533",
+  "collected": "2026-11-30",
+
+  "label": 2,
+  "label_reason": "The closest match to the target direction: building LLM-powered features and agentic workflows with structured outputs and tool calling, backend APIs in Python, LLM APIs, evaluation and CI/CD. The CV covers Python, FastAPI, Groq/LLM APIs, Pydantic structured output, a deployed app and Git. Gaps: AWS or Azure deployment, hands-on use of coding agents (Codex, Claude Code), tool calling and multi-step agent orchestration (only LangGraph at basic level, not on the CV). The JD gives no years requirement. Would apply.",
+  "unsure": false,
+
+  "group": "agent",
+  "required_years": null,
+  "language": "en",
+  "split": "tune",
+  "must_have_skills": [
+    "Python", "TypeScript", "C#",
+    "Building APIs",
+    "LLM-powered application or agentic workflow",
+    "LLM APIs", "Structured outputs", "Tool calling", "Evaluation techniques",
+    "AWS", "Azure",
+    "Git", "CI/CD", "Application monitoring",
+    "Coding agents (Codex, Claude Code)"
+  ]
+}

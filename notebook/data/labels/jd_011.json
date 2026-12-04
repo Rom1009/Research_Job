@@ -1,0 +1,22 @@
+{
+  "id": "jd_011",
+  "title": "Middle/Senior AI Engineer (GenAI/LLM, English)",
+  "company": "MTI Technology",
+  "url": "https://itviec.com/viec-lam-it/hcm-middle-senior-ai-engineer-genai-llm-english-mti-technology-4141",
+  "collected": "2026-11-30",
+
+  "label": 1,
+  "label_reason": "Right direction (RAG, multi-agent workflows, tool calling, Python, LangGraph) and a close years requirement (2+, CV has about 2 including the internship). The CV also has fine-tuning, speech and computer vision, which are listed as nice-to-haves. But it requires LLM/GenAI applications running in production with results shown (users, latency, cost), while the CV's LLM work is a personal project used only by the owner. No vector database on the CV, and it asks for good spoken English for daily client work (IELTS 5.5). The title also says Middle/Senior. Would apply only as a stretch.",
+  "unsure": true,
+
+  "group": "agent",
+  "required_years": 2,
+  "language": "en",
+  "split": "tune",
+  "must_have_skills": [
+    "Python",
+    "LLM/GenAI applications in production",
+    "LangChain", "LangGraph", "LlamaIndex",
+    "Vector databases", "RAG design"
+  ]
+}

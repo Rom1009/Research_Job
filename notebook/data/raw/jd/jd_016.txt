@@ -1,0 +1,64 @@
+Mô tả công việc
+About the Role
+
+We are looking for an LLM Inference & Serving Engineer to make our large language models fast, efficient, and reliable in production. You will work across the inference stack — from serving engine configuration and speculative decoding to quantization and KV cache optimization — using frameworks such as vLLM, SGLang, TensorRT-LLM, and NVIDIA Dynamo.
+
+This role sits at the intersection of systems engineering and applied research. You will run rigorous experiments, turn findings into production-ready configurations, and help define how our models are served across different latency and throughput targets. We value strong fundamentals and a hands-on, experimental mindset over years of experience.
+
+ 
+
+Key Responsibilities
+
+ 
+
+SLO-driven LLM serving
+
+Deploy and operate LLM serving systems (vLLM, SGLang, TensorRT-LLM) tuned for diverse service-level objectives: high throughput, low Time-to-First-Token (TTFT), Time-per-Output-Token (TPOT), and Inter-Token Latency (ITL). 
+Design and run systematic benchmarks of serving configurations — parallelism strategy (TP/PP/EP/DP), batching and scheduling, chunked prefill, prefill/decode disaggregation — across model architectures (dense, MoE, hybrid/linear attention).
+Profile bottlenecks and translate results into documented, reproducible serving recipes for each model and workload.
+Speculative decoding
+
+Own the end-to-end speculative decoding pipeline: draft-model data generation and curation, draft model training (e.g. DFlash, DSpark, EAGLE, Medusa, MTP-style heads), and integration into the serving stack.
+Measure acceptance rate, speedup, and quality impact across workloads to maximize decoding throughput.
+Quantization
+
+Quantize models using modern methods and formats (e.g. FP8, INT8/INT4, AWQ, GPTQ, SmoothQuant) for weights, activations, and KV cache.
+Build evaluation and testing workflows to validate accuracy, stability, and performance gains before production rollout.
+Research & Development
+
+Research and implement KV cache optimizations — compression, eviction, offloading, prefix caching, and reuse — to reduce memory footprint and compute cost.
+Design and implement custom features in our internal serving framework (built on vLLM/SGLang) to support new model architectures, decoding strategies, and product-specific requirements.
+Turn research prototypes into maintainable framework features — with tests, benchmarks, and documentation — and keep the internal fork aligned with upstream releases.
+ 
+
+Yêu cầu công việc
+Requirements
+
+ 
+
+Bachelor's or Master's degree in Computer Science, Computer Engineering, AI, or a related field (or equivalent practical experience).
+Solid understanding of the Transformer architecture and the LLM inference process: prefill vs. decode, attention, KV cache, and autoregressive generation.
+Fundamentals of GPU computing and performance: memory hierarchy, compute- vs. memory-bound workloads, and basic profiling.
+Hands-on experience serving or experimenting with at least one LLM inference framework (vLLM, SGLang, TensorRT-LLM, or similar).
+Comfortable working in Linux environments with Docker; familiarity with Git and reproducible experiment workflows.
+ 
+
+Nice to Have
+
+ 
+
+Experience with CUDA, Triton, or custom kernels (e.g. FlashAttention, FlashInfer); C++ proficiency.
+Practical experience with quantization toolkits (e.g. llm-compressor, ModelOpt, AutoAWQ) or speculative decoding methods (EAGLE, Medusa, MTP).
+Familiarity with distributed inference: tensor/expert parallelism, NCCL, multi-node serving.
+Experience with Kubernetes-based model serving and observability (Prometheus, Grafana).
+Exposure to MoE, hybrid, or linear-attention architectures, or to streaming/real-time systems such as speech or voice pipelines.
+ 
+
+What We Offer
+
+ 
+
+Access to large-scale GPU infrastructure for experimentation and production workloads.
+Mentorship from engineers and researchers working across training, post-training, and serving.
+A research-driven environment where experiments ship to production and open-source contribution is encouraged.
+Competitive compensation and benefits (to be specified).

@@ -22,7 +22,7 @@ INTERGRATION_ROADMAP.md
 
 workflow.md
 
-/notebook/
+/notebook/rank_eval.ipynb
 
 database.db
 big_conv.bin

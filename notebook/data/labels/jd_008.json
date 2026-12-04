@@ -1,0 +1,25 @@
+{
+  "id": "jd_008",
+  "title": "AI Engineer",
+  "company": "Hitachi Digital Services",
+  "url": "https://vn.linkedin.com/jobs/view/ai-engineer-at-hitachi-digital-services-4465171480",
+  "collected": "2026-11-30",
+
+  "label": 2,
+  "label_reason": "Generic AI Engineer role asking for 1+ years, Python, PyTorch, MLOps principles for deployment and monitoring, and Git, all covered by the CV (about 1.7 years at Terralogic plus an internship, deployed models, MLflow/DVC listed). Gaps: Pandas/NumPy and cloud platforms (AWS/Azure/GCP) are not in the CV, and the JD asks for fluent English (CV has IELTS 5.5). Nothing LLM- or agent-specific, so it is a broad AI role rather than the target direction. Would apply.",
+  "unsure": false,
+
+  "group": "ai_general",
+  "required_years": 1,
+  "language": "en",
+  "split": "tune",
+  "must_have_skills": [
+    "Python", "Java", "C++",
+    "Machine learning algorithms",
+    "TensorFlow", "PyTorch",
+    "Pandas", "NumPy",
+    "Cloud platforms (AWS, Azure, GCP)",
+    "MLOps",
+    "Git"
+  ]
+}

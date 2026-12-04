@@ -1,0 +1,17 @@
+{
+  "id": "jd_001",
+  "title": "MLOps Engineer",
+  "company": "KNOREX",
+  "url": "https://vn.linkedin.com/jobs/view/mlops-engineer-at-knorex-4478766776",
+  "collected": "2026-11-30",
+
+  "label": 1,
+  "label_reason": "Matches Python and the 1+ year requirement (about 1.5 years of experience), plus ML, ONNX, Docker and CI exposure. Missing Java (listed as strong knowledge), large-scale low-latency ML serving experience, and ad-tech/RTB (a plus only). Role is MLOps/data pipeline, not LLM or agent work. Would apply only if open to MLOps.",
+  "unsure": false,
+
+  "group": "ml_other",
+  "required_years": 1,
+  "language": "en",
+  "split": "tune",
+  "must_have_skills": ["Java", "Python", "Algorithms and data structures"]
+}

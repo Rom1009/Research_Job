@@ -1,0 +1,33 @@
+About the job
+📌 This is a Talent Pool posting, not an active vacancy.We are building a pipeline for AI Engineer opportunities that may open in the coming months.Submit your CV now, and you'll be among the first we contact when a matching opportunity becomes available.Thank you for your interest in Spartan. We look forward to connecting with you!At Spartan, we don’t act like vendors. We embed with startups backed by YC, Pear VC, BlingCap ,a16z, Techstars, and more - partnering with founders and engineers from Stanford, MIT, Yale, Google, Amazon, Uber, and beyond. Together, we help launch MVPs in 30 days and scale systems that power billions of requests.This isn’t “just another backend role.” It’s a chance to work shoulder-to-shoulder with elite builders, solve complex startup challenges, and see your code directly drive companies raising millions on the global stage.What You'll Do:
+Prompts & Interfaces: Design clear prompt templates and role scaffolds (System/User/Assistant). Prefer structured outputs (JSON/schema).
+Context & Memory: Keep chats relevant with windowing/summarization and retrieval-backed long-term memory; basic tenant/privacy scoping.
+RAG Pipeline: Chunk/clean docs, embed into a vector store, run hybrid retrieval (BM25 + dense), and return answers with citations.
+Grounded Answers: Favor evidence, cite sources, and abstain when unsure.
+Agent Loops & Tool Use: Implement Plan → Act → Observe → Iterate; call APIs/DBs via typed tool contracts.
+Note: The responsibilities above represent typical AI Engineer opportunities at Spartan and may vary depending on future projects.What We're Looking For
+Fluent in English - you’ll talk directly with US startup founders.
+1+ years building production features (AI, search, or backend). We’re language-agnostic.
+Solid grasp of LLM fundamentals: chat vs completion, roles, tokens/context, structured prompts.
+Hands-on with vector retrieval concepts (BM25, embeddings, HNSW/IVF) and basic grounding (citations/abstention).
+Comfortable integrating external/internal tools via function-calling or typed contracts.
+Strong CS fundamentals and a builder’s mindset - you own problems end-to-end.
+Nice to have: multi-agent patterns, safety/PII pipelines, streaming UX (SSE/WebSocket), multimodal.Why Spartan
+50+ MVPs launched, 3 IPOs, and $100M+ raised.
+Work with ambitious founders and engineering teams building products for global markets.
+Take ownership of real product challenges and ship solutions that create measurable business impact.
+Why You Will Love Working Here
+100% salary during probation
+Competitive compensation packages
+Unlimited PTO + VN public holidays
+Hybrid working model & flexible working hours
+MacBook provided
+Premium healthcare insurance & annual health check
+Social insurance in accordance with Labor Law
+License fee support
+Sports clubs for every taste: football, badminton, billiards, pickleball & Sports participation cost sponsorship
+PS5 and Nintendo at the office
+Annual company trip + monthly team parties
+Work Location
+HCM: 2nd Floor XL Building, 167 Tran Nao, An Khanh Ward
+Da Nang: 2nd Floor, 458 Nguyen Huu Tho, Cam Le Ward

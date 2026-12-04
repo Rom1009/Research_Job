@@ -44,9 +44,10 @@ class BaseLLM:
         self.total = Usage()
 
 class GroqBackend(BaseLLM):
-    def __init__(self, model ,base_url ,api_key = None, max_workers = 8):
+    def __init__(self, model ,base_url ,api_key = None,  extra_body=None, max_workers = 8):
         super().__init__()
         from openai import OpenAI 
+        self.extra_body = extra_body or {}
         self.client = OpenAI(
             base_url="https://api.groq.com/openai/v1",
             api_key=os.environ.get("GROQ_API_KEY"),
@@ -60,6 +61,7 @@ class GroqBackend(BaseLLM):
 
         if tools: kw["tools"] = tools
         if stop: kw["stop"] = stop
+        if self.extra_body: kw["extra_body"] = self.extra_body
         r = self.client.chat.completions.create(**kw)
         c = r.choices[0]
         tcs = [
@@ -313,7 +315,196 @@ def adaptive_vote(llm, question, batch = 3, max_n = 15, threshold = 0.8):
 
     return {"answer": best, "confidence": conf, "sample": len(answers)}
 
-        
+
+# =====================================================================
+# 3. TOOLS + ReAct
+# =====================================================================
+_OPS = {ast.Add: operator.add, ast.Sub: operator.sub, ast.Mult: operator.mul,
+        ast.Div: operator.truediv, ast.Pow: operator.pow, ast.USub: operator.neg}
+
+# Ham tinh toan de quy de lay ra gia tri num va op
+def _safe_eval(node):
+    if isinstance(node, ast.Constant) and isinstance(node.value, (int, float)):
+        return node.value
+
+    if isinstance(node, ast.BinOp) and type(node.op) in _OPS:
+        return _OPS[type(node.op)](_safe_eval(node.left), _safe_eval(node.right))
+
+    if isinstance(node, ast.UnaryOp) and type(node.op) in _OPS: 
+        return _OPS[type(node.op)](_safe_eval(node.operand))
+
+    raise ValueError("Bieu thuc khong hop le")
+
+def calculator(expression):
+    v = _safe_eval(ast.parse(expression, mode = "eval").body)
+    return str(int(v)) if float(v).is_integer() else str(round(v, 4))
+
+FAKE_DB = {"doanh thu": "Doanh thu năm 2023 của Alpha đạt 480 tỷ đồng.",
+           "chi phí": "Chi phí hoạt động năm 2023 của Alpha là 300 tỷ đồng."}
+
+def search(query):
+    hits = [v for k, v in FAKE_DB.items() if k in query.lower()]
+    filler = [f"Tin thị trường số {i}: biến động chung, không liên quan." for i in range(30)]
+    for i, h in enumerate(hits):
+        filler.insert(15 + i, h)
+    return "\n".join(filler)
+
+TOOL_SPECS = [
+    {
+        "type": "function",
+        "function": {
+            "name": "calculator",
+            "description": "Evaluate a mathematical expression, such as '480-300'.",
+            "parameters": {
+                "type": "object", 
+                "properties": {
+                    "expression": {
+                        "type": "string",
+                        "description": "The mathematical expression to evaluate"
+                    }
+                },
+                "required": ["expression"]
+            }
+        }
+    },
+    {
+        "type": "function",
+        "function": {
+            "name": "search",
+            "description": ("Tra cứu thông tin về công ty (doanh thu, chi phí...). "
+                            "Mỗi lần gọi chỉ tra MỘT chủ đề. Luôn phải truyền tham số 'query'."),
+            "parameters": {
+                "type": "object",
+                "properties": {
+                    "query": {
+                        "type": "string",
+                        "description": "Từ khoá ngắn gọn, ví dụ: 'doanh thu Alpha 2023' hoặc 'chi phí Alpha 2023'."
+                    }
+                },
+                "required": ["query"]
+            }
+        }
+    }
+]
+
+TOOL_IMPL = {"calculator": calculator, "search": search}
+
+def run_tool(tc):
+    fn = TOOL_IMPL.get(tc["name"])
+    if fn is None:
+        return f"Error: tool '{tc['name']}' doesn't exist"
+    try:
+        return fn(**tc["args"])
+    except Exception as e:
+        return f"Error: {e}"
+
+REACT_SYSTEM = ("Bạn là agent. Trước mỗi lần gọi tool, nêu ngắn gọn bạn đang nghĩ gì. "
+                "Khi đã đủ thông tin thì trả lời cuối cùng. Không đoán số liệu, hãy tra cứu.")
+
+# =====================================================================
+# 4. CONTEXT ROT: các cách chống
+# =====================================================================
+
+def approx_tokens(messages):
+    return sum(len(json.dumps(m, ensure_ascii=False)) for m in messages)
+
+def compress_observation(obs, query, max_chars=300):
+    """Cách 1 - nén NGAY khi nhận tool result, giữ câu liên quan tới truy vấn.
+    (Cắt đầu/đuôi sẽ mất câu quan trọng nằm giữa; lọc theo query thì không.)"""
+    if len(obs) <= max_chars:
+        return obs
+    q_words = {w for w in re.findall(r"\w+", query.lower()) if len(w) > 2}
+    lines = [l for l in obs.split("\n") if l.strip()]
+    keep = [l for l in lines if q_words & set(re.findall(r"\w+", l.lower()))]
+    out = "\n".join(keep) if keep else lines[0] + " ... " + lines[-1]
+    return out[:max_chars] + (" ...[đã nén]" if len(out) > max_chars or keep != lines else "")
+
+class Context:
+    def __init__(self, system, task, budget_tokens = 1500, keep_last = 4):
+        self.system, self.task = system, task
+        self.budget, self.keep_last = budget_tokens, keep_last
+        self.summary, self.msgs, self.compactions = "", [], 0
+
+    def messages(self):
+        base = [{"role": "system", "content": self.system}, {"role": "user", "content": self.task}]
+        if self.summary:
+            base.append({"role": "user", "content": "[Tóm tắt tiến độ trước đó]\n" + self.summary})
+        return base + self.msgs
+
+    def add_assistant(self, c):
+        m = {"role": "assistant", "content": c.text}
+        if c.tool_calls:
+            m["tool_calls"] = [{
+                "id": t["id"],
+                "type": "function",
+                "function": {
+                    "name": t["name"],
+                    "arguments": json.dumps(t["args"], ensure_ascii=False)
+                }
+            } for t in c.tool_calls]
+        self.msgs.append(m)
+
+    def add_tool(self, call_id, content):
+        self.msgs.append({"role": "tool", "tool_call_id": call_id, "content": content})
+
+    def maybe_compact(self, llm):
+        if approx_tokens(self.messages()) <= self.budget or len(self.msgs) <= self.keep_last:
+            return False
+
+        cut = len(self.msgs) - self.keep_last
+        while cut > 0 and self.msgs[cut]["role"] == "tool":
+            cut -= 1
+        if cut <= 0:
+            return False
+
+        old, self.msgs = self.msgs[:cut], self.msg[cut:]
+
+        lines = []
+
+        for m in old:
+            if m["role"] == "assistant" and m.get("tool_calls"):
+                f = m["tool_calls"][0]["function"]
+                lines.append(f"- gọi {f['name']}({f['arguments']})")
+            elif m["role"] == "tool":
+                lines.append(f"  -> {m['content'][:200]}")
+        comps, _ = llm.chat([{"role": "system", "content": "Bạn là bộ tóm tắt. Giữ lại MỌI số liệu và kết luận quan trọng, bỏ phần thừa."},
+                             {"role": "user", "content": "\n".join(lines)}],
+                             temperatur = 0,
+                             max_tokens = 300
+                             )
+        self.summary = (self.summary + "\n" + comps[0].text).strip()
+        self.compactions += 1
+        return True
+
+def react_agent(llm, task, max_steps=8, budget_tokens=1500, compress=True, verbose=True):
+    ctx = Context(REACT_SYSTEM, task, budget_tokens)
+    for step in range(max_steps):
+        if ctx.maybe_compact(llm) and verbose:
+            print(f"  (compaction #{ctx.compactions}: context còn ~{approx_tokens(ctx.messages())} token)")
+        comps, _ = llm.chat(ctx.messages(), tools=TOOL_SPECS, temperature=0, max_tokens=512)
+        c = comps[0]
+        ctx.add_assistant(c)
+        if verbose and c.text.strip():
+            print(f"  [Thought {step}] {c.text.strip()}")
+        if not c.tool_calls:
+            return {"answer": c.text, "steps": step + 1,
+                    "final_ctx_tokens": approx_tokens(ctx.messages()), "compactions": ctx.compactions}
+        for tc in c.tool_calls:
+            obs = run_tool(tc)
+            raw_len = len(obs)
+            if compress:
+                obs = compress_observation(obs, json.dumps(tc["args"], ensure_ascii=False))
+            if verbose:
+                print(f"  [Action] {tc['name']}({tc['args']}) -> {raw_len} ký tự, giữ {len(obs)}: {obs[:70]!r}")
+            ctx.add_tool(tc["id"], obs)
+    return {"answer": None, "status": "max_steps"}  
+
+# =====================================================================
+# 7. REPEATED SAMPLING (coverage)
+# =====================================================================
+def pass_at_k(n, c, k):
+    """Ước lượng không chệch: xác suất ít nhất 1 trong k mẫu (rút từ n mẫu, c mẫu đúng) là đúng."""
+    return 1.0 if n - c < k else 1.0 - math.comb(n - c, k) / math.comb(n, k)  
 
 def demo_cot(llm):
     header("1. CoT: suy luận từng bước + trích đáp án có cấu trúc")
@@ -338,8 +529,97 @@ def demo_sc(llm):
         llm.report("adaptive")
     print("=> Bài dễ dừng sớm (ít mẫu), bài khó tốn nhiều mẫu hơn. Độ đồng thuận = tín hiệu độ khó.")
 
-DEMOS = {"cot": demo_cot, "sc": demo_sc}
+def demo_react(llm):
+    header("3. ReAct agent: Thought -> Action -> Observation")
+    llm.reset()
+    r = react_agent(llm, AGENT_TASK, budget_tokens=10_000)
+    print("Kết quả:", r)
+    llm.report("react")
 
+def demo_context(llm):
+    header("4. Context rot: so sánh có/không có biện pháp chống")
+    for label, compress, budget in [("KHÔNG chống (giữ nguyên tool output dài)", False, 10**9),
+                                    ("CÓ nén observation + compaction (ngưỡng thấp để minh hoạ)", True, 230)]:
+        llm.reset()
+        print(f"\n--- {label} ---")
+        r = react_agent(llm, AGENT_TASK, compress=compress, budget_tokens=budget)
+        print(f"=> context cuối ~{r['final_ctx_tokens']} token | compaction: {r['compactions']} | đáp án: {r['answer']}")
+        llm.report()
+    print("\nGhi nhớ: nén ngay khi nhận (rẻ, không phá cache) -> nếu vẫn phình thì compaction theo lô (có phá cache 1 lần).")
+
+def demo_cache(llm):
+    header("5. Prompt caching: bố cục prompt quyết định cache hit")
+    static = "Bạn là trợ lý. Quy tắc và tài liệu tool: " + " ".join(f"quy_tắc_{i}" for i in range(600))
+    questions = [p["q"] for p in PROBLEMS[:3]]
+    llm.reset()
+    for i, q in enumerate(questions):                       # TỐT: phần tĩnh trước, động sau
+        llm.chat([{"role": "system", "content": static}, {"role": "user", "content": q}], temperature=0)
+    print("Bố cục TỐT (system tĩnh ở đầu, câu hỏi ở cuối):");  llm.report()
+    llm.reset(); llm.seen = []
+    for i, q in enumerate(questions):                       # XẤU: chèn thứ thay đổi ở đầu
+        stamp = f"[thời gian: {time.time_ns()} | request {i}]\n"
+        llm.chat([{"role": "system", "content": stamp + static}, {"role": "user", "content": q}], temperature=0)
+    print("Bố cục XẤU (timestamp/uuid chèn ở đầu prompt):");  llm.report()
+    print("Quy tắc: system + tool schema cố định ở ĐẦU; chỉ APPEND message mới; thứ đổi liên tục để CUỐI.")
+    print("Với vLLM: --enable-prefix-caching, và thêm --enable-prompt-tokens-details để thấy cached_tokens.")
+
+def demo_latency(llm):
+    header("6. Prefill vs Decode: đo TTFT và tok/s")
+    if getattr(llm, "simulated", False):
+        print("(Số liệu dưới đây là MÔ PHỎNG: prefill tỉ lệ token chưa cache, decode cố định/token.)")
+    static = "Bạn là trợ lý. " + " ".join(f"ngữ_cảnh_{i}" for i in range(1500))
+    msgs = [{"role": "system", "content": static}, {"role": "user", "content": "Tóm tắt trong 1 câu."}]
+    llm.seen = [] if hasattr(llm, "seen") else None
+    for label in ["lần 1 (cache lạnh)", "lần 2 (cùng prefix, cache ấm)"]:
+        r = llm.timed(msgs, max_tokens=64)
+        print(f"  {label}: TTFT={r['ttft_ms']:.0f} ms | decode={r['tok_per_s']:.0f} tok/s")
+    print("""
+  Prefill = xử lý cả prompt song song, bị giới hạn bởi TÍNH TOÁN (compute-bound) -> quyết định TTFT.
+  Decode  = sinh từng token, mỗi bước phải đọc lại trọng số + KV cache, bị giới hạn bởi BĂNG THÔNG
+            BỘ NHỚ (memory-bound) -> quyết định tok/s.
+  Đòn bẩy:
+    - Prefill: prefix caching, prompt ngắn gọn, chunked prefill (không để prompt dài chặn các request khác).
+    - Decode : batch nhiều request/nhánh (n=...), KV-cache fp8 (--kv-cache-dtype fp8),
+               giới hạn max_tokens + stop sequences, speculative decoding (xem `vllm serve --help`).
+    - n=8 chỉ prefill 1 lần, 8 nhánh decode chung batch -> rẻ hơn nhiều so với 8 request riêng.""")
+
+
+
+def demo_coverage(llm, k_max=32, trials=200):
+    header("7. Scaling with Repeated Sampling: coverage vs vote")
+    rng = random.Random(1)
+    llm.reset()
+    stats = []
+    for p in PROBLEMS:
+        answers, _ = sample_answers(llm, p["q"], n=k_max, temperature=1.0, keep_none=True)
+        stats.append((p, answers))
+    print(f"{'k':>4} | {'coverage (pass@k)':>18} | {'majority vote @k':>17}")
+    for k in (1, 2, 4, 8, 16, 32):
+        cov, vote = [], []
+        for p, answers in stats:
+            n, c = len(answers), sum(a == p["answer"] for a in answers)
+            if n < k:
+                continue
+            cov.append(pass_at_k(n, c, k))
+            ok = 0
+            for _ in range(trials):
+                best, _ = major_vote(rng.sample(answers, k))
+                ok += best == p["answer"]
+            vote.append(ok / trials)
+        print(f"{k:>4} | {sum(cov)/len(cov):>17.0%} | {sum(vote)/len(vote):>16.0%}")
+    print("""
+  coverage = xác suất TỒN TẠI ít nhất 1 mẫu đúng trong k mẫu. Nó tăng đều theo k (gần log-linear).
+  vote chỉ bắt kịp coverage khi đáp án đúng là đáp án PHỔ BIẾN NHẤT; bài khó (p thấp) thì lỗi hệ thống
+  thắng phiếu. Để biến coverage thành accuracy cần VERIFIER tách đúng/sai:""")
+    hit = 0
+    for p, answers in stats:
+        truth = normalize(calculator(p["expr"]))            # verifier: tính lại bằng tool
+        hit += any(a == truth for a in answers if a)
+    print(f"  Verifier (tính lại bằng calculator) chọn được đáp án đúng ở {hit}/{len(stats)} bài với k={k_max}.")
+    llm.report("coverage")
+
+DEMOS = {"cot": demo_cot, "sc": demo_sc,  "react": demo_react, "context": demo_context,
+         "cache": demo_cache, "latency": demo_latency, "coverage": demo_coverage}
 
 def main():
     ap = argparse.ArgumentParser()
@@ -347,9 +627,14 @@ def main():
     ap.add_argument("--backend", choices=["mock", "vllm"], default="mock")
     ap.add_argument("--base-url", default="http://localhost:8000/v1")
     ap.add_argument("--model", default="Qwen/Qwen2.5-7B-Instruct")
+    ap.add_argument("--reasoning-effort", default=None)
+    ap.add_argument("--reasoning-format", default=None)
+
     a = ap.parse_args()
+    extra = {k: v for k, v in [("reasoning_effort", a.reasoning_effort),
+                           ("reasoning_format", a.reasoning_format)] if v}
     llm = (MockLLM(PROBLEMS + [AGENT_PROBLEM]) if a.backend == "mock"
-           else GroqBackend(base_url = a.base_url,model =  a.model))
+           else GroqBackend(base_url = a.base_url,model =  a.model, extra_body=extra))
     for name in (DEMOS if a.part == "all" else [a.part]):
         DEMOS[name](llm)
 

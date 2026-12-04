@@ -1,0 +1,23 @@
+{
+  "id": "jd_003",
+  "title": "Junior Data Scientist - Meta Performance",
+  "company": "Crossian",
+  "url": "https://vn.linkedin.com/jobs/view/junior-data-scientist-meta-performance-at-crossian-4493499227",
+  "collected": "2026-11-30",
+
+  "label": 0,
+  "label_reason": "Junior level and the 6-month experience requirement fit, and Python is covered. But the core of the role is statistics and experimentation (hypothesis testing, A/B test design, backtests, sensitivity analysis) and tabular ML (XGBoost/LightGBM, feature engineering) on ad-spend data, and none of this appears in the CV. pandas, NumPy and SQL are also missing. The CV is deep learning, speech and LLM applications, so this is a different career direction. Would not apply unless pivoting to data science.",
+  "unsure": false,
+
+  "group": "ml_other",
+  "required_years": 0.5,
+  "language": "en",
+  "split": "tune",
+  "must_have_skills": [
+    "Python", "pandas", "NumPy", "SQL",
+    "Probability and statistics",
+    "Hypothesis testing", "A/B test design", "Regression",
+    "Supervised learning", "Tree-based models (XGBoost/LightGBM)",
+    "Feature engineering", "Model evaluation"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "jd_018",
+  "title": "Senior Automation QA Engineer (AI-Assisted Testing)",
+  "company": "Zyneric",
+  "url": "https://itviec.com/viec-lam-it/senior-ai-ml-engineer-agentic-ai-gotymex-0501?lab_feature=preview_jd_page",
+  "collected": "2026-12-01",
+
+  "label": 0,
+  "label_reason": "Role mismatch and seniority gap. Although the JD mentions Python, SQL, CI/CD integration, and using AI/AI Agents as productivity tools (ChatGPT, Copilot, Claude), this is a dedicated Senior Automation QA / Quality Assurance position requiring 4+ years of experience in end-to-end QA, API/performance/security testing (Postman, JMeter, Jenkins), and database verification. The CV reflects ~1.5 years of experience focused on AI/ML model development, Computer Vision, RAG/LLM engineering, and backend APIs rather than a QA/QC career track. Would not apply.",
+  "unsure": false,
+
+  "group": "trap",
+  "required_years": 4,
+  "language": "en",
+  "split": "tune",
+  "must_have_skills": [
+    "Automation testing & end-to-end QA (4+ years)",
+    "API automation testing (Python, Java, Postman, JMeter)",
+    "CI/CD integration (GitHub, GitLab CI, Jenkins)",
+    "AI productivity tools for testing (ChatGPT, Copilot, Claude)",
+    "SQL & database testing",
+    "Performance & security testing"
+  ]
+}

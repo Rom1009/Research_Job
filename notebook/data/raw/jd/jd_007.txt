@@ -1,0 +1,51 @@
+About the job
+Job Description
+
+Join in developing and applying the ML/DL techniques to resolve our client’s business problems such as building chatbot systems, LLM/Prompt, OCR systems, fraud detection systems, facial recognition systems…
+Join in developing some internal products applying AI models
+
+Job Requirements
+
+MUST HAVE SKILLS:
+
+At least 2 years of experience working with AI/ML projects as a Data Engineer, Research Engineer, or Software Engineer.
+Have programming skills in one of these languages: Python, Java...
+Have experience with one of ML/DL Frameworks: Tensorflow, Pytorch, Keras, scikit-learn, Pandas, Langchain, LlamaIndex…
+Have experience working with OpenAI, Gemini, any LLM... to build agents, workflows, or RAG systems.
+Have experience with one of chatbot building frameworks or services like Rasa, Dialogflow, Transfomer, BERT, LLM/Prompt…
+Familiar with OCR algorithms or services: OpenCV, Tesseract, Textract (AWS), Google Cloud Vision, PaddleOCR.
+Experience with common development tools: Linux, GPU server, Google Colab, Jupyter, Git, Docker.
+Good English proficiency and communication skills.
+
+NICE TO HAVE
+
+Experience with backend web development (Flask, Django, FastAPI)
+Experience with SQL database (PostgresSQL, MySQL), NoSQL database (MongoDB), Vector database (Chroma, LanceDB, Qdrant...) 
+Experience with building APIs and services using REST, SOAP, etc.
+Experience in MLOps system: MLflow, DVC, Feature Store, Airflow, CI/CD... 
+Experience in Generative AI, Large Language Model, Prompt Engineer, Diffusion model, HuggingFace, Ollama, LlamaCPP
+
+Skills Tags: AI, Chatbot, NLP, Computer Vision, DB, Git, LLM
+
+Benefits
+
+Competitive Salary and Brilliant Health Benefits
+
+Attractive salary (13th-month salary, salary review twice/year) and project bonus
+Bonus programs for candidate referral, technical article writing
+Allowance for sickness, maternity, paternity and periodic health examination
+PVI health care program 
+The staff of the quarter and year reward
+
+Progressive and Fun Working Environment
+
+A professional English-speaking working environment with Agile – Scrum model
+Hybrid Working Model: Flexible working time and WFH support. 
+Surrounded with friendly, open-minded, young and supportive colleagues 
+Annual company trip and regular team-building parties, party celebration (Christmas, Birthday, Mid-autumn,...), Sports clubs (football, badminton, swimming …)
+
+Valuable Training
+
+Sponsor examination fee for professional certificates (AWS, Azure, IELTS, PMP, Scrum Master,...)
+Sponsor fee for joining any technical training sessions and courses.
+Free English workshops

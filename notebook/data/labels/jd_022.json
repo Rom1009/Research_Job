@@ -1,0 +1,23 @@
+{
+  "id": "jd_022",
+  "title": "AI Engineer (Document Extraction & LLM Pipelines)",
+  "company": "Designdeveloper",
+  "url": "",
+  "collected": "2026-12-01",
+
+  "label": 2,
+  "label_reason": "Very strong fit across technical skills, domain overlap, and experience level. Although the JD lists 2+ years of experience compared to ~1.5 years on the CV, it is well within striking distance and directly matches the candidate's core strengths: structured JSON extraction with Pydantic and LLM APIs, document preprocessing and token/cost optimization (demonstrated in DevJobCopilot), queues/async processing (Celery, Redis, FastAPI), rigorous evaluation metrics (WER/CER, F1/Precision/Recall), Computer Vision/OpenCV background (matching the nice-to-have CV vs. VLM judgment), fine-tuning PyTorch models, and IELTS-certified English communication.",
+  "unsure": false,
+
+  "group": "llm_app",
+  "required_years": 2,
+  "language": "en",
+  "split": "tune",
+  "must_have_skills": [
+    "Production Python (2+ years)",
+    "LLM document extraction (structured outputs, schema design, prompt engineering)",
+    "Evaluation discipline (datasets, metrics, regression gates)",
+    "Production pipelines (queues, async processing, monitoring)",
+    "English communication (spoken and written)"
+  ]
+}

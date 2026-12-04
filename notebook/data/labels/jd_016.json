@@ -1,0 +1,27 @@
+{
+  "id": "jd_016",
+  "title": "LLM Inference & Serving Engineer",
+  "company": "VinSmart Future",
+  "url": "https://itviec.com/viec-lam-it/llm-inference-serving-engineer-vinsmart-future-5853?lab_feature=preview_jd_page",
+  "collected": "2026-12-01",
+
+  "label": 0,
+  "label_reason": "Unlike the previous JDs, this role explicitly does not gate on years of experience and aligns strongly with current study interests in inference mechanics (prefill vs. decode, KV cache, prefix caching, SGLang, Linux, Docker). However, the actual day-to-day scope is deep ML systems and low-level GPU performance engineering—requiring hands-on production operation and internal framework customization of vLLM, SGLang, or TensorRT-LLM, model quantization (FP8, INT8/INT4, AWQ, GPTQ), training speculative decoding draft models (EAGLE, Medusa), and GPU compute/memory profiling. The profile's background is in Python backend APIs, classical CV/ONNX deployment, and application-level AI agents/RAG rather than low-level LLM serving engines or GPU optimization. Specialized systems/infrastructure mismatch. Would not apply.",
+  "unsure": false,
+
+  "group": "trap",
+  "required_years": 0,
+  "language": "en",
+  "split": "tune",
+  "must_have_skills": [
+    "Transformer architecture & LLM inference internals (prefill, decode, KV cache)",
+    "GPU computing & performance fundamentals (memory hierarchy, profiling)",
+    "LLM inference frameworks (vLLM, SGLang, TensorRT-LLM)",
+    "Model quantization (FP8, INT8/INT4, AWQ, GPTQ, SmoothQuant)",
+    "Speculative decoding (EAGLE, Medusa, MTP)",
+    "KV cache optimization & prefix caching",
+    "Linux",
+    "Docker",
+    "Git & reproducible experiment workflows"
+  ]
+}

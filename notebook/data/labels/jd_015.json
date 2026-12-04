@@ -1,0 +1,26 @@
+{
+  "id": "jd_015",
+  "title": "Senior AI Engineer (Agentic AI)",
+  "company": "EPOS AI",
+  "url": "https://itviec.com/viec-lam-it/ho-ai-engineer-manager-ngan-hang-a-chau-acb-4326?lab_feature=preview_jd_page",
+  "collected": "2026-12-01",
+
+  "label": 0,
+  "label_reason": "Moderate keyword overlap around AI agents, end-to-end deployment, APIs/microservices, and nice-to-have skills like LangGraph, RAG, vector databases, and Docker. However, it requires 6+ years of software engineering experience with strong backend/system design skills, proven production experience building AI agents from scratch, and working knowledge of Java to contribute to Java-based codebases—whereas the profile has ~2 years of Python-centric backend/CV experience with no Java and agentic AI mostly at a side-project or internal integration level. Too senior and requires a mismatched primary backend language (Java). Would not apply.",
+  "unsure": false,
+
+  "group": "trap",
+  "required_years": 6,
+  "language": "en",
+  "split": "tune",
+  "must_have_skills": [
+    "Software engineering (6+ years)",
+    "Backend development & system design",
+    "AI agents (design, build, deploy from scratch)",
+    "AI model/agent integration into production systems",
+    "LLMs & AI agent architectures",
+    "Java",
+    "Production-grade APIs & microservices",
+    "English communication (fluent)"
+  ]
+}

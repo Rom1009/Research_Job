@@ -1,0 +1,25 @@
+{
+  "id": "jd_021",
+  "title": "AI Engineer (Talent Pool)",
+  "company": "Spartan",
+  "url": "",
+  "collected": "2026-12-01",
+
+  "label": 2,
+  "label_reason": "Strong fit across experience level, tech stack, and English communication. The role requires 1+ years building production AI, search, or backend features, aligning well with ~1.5 years of professional Python backend/AI experience and an IELTS certification for direct communication with US founders. Core requirements—structured JSON outputs (Pydantic), RAG pipelines, embeddings/cosine similarity retrieval, and agentic tool use (LangGraph)—match the CV's DevJobCopilot project and backend deployment skills (FastAPI, PostgreSQL, Docker). Note: labeled 2 for technical and seniority fit, though it is explicitly a Talent Pool pipeline rather than an immediate open headcount.",
+  "unsure": false,
+
+  "group": "agent",
+  "required_years": 1,
+  "language": "en",
+  "split": "tune",
+  "must_have_skills": [
+    "English communication (fluent)",
+    "Production AI, search, or backend development (1+ years)",
+    "LLM fundamentals (chat vs completion, roles, tokens/context, structured JSON prompts)",
+    "RAG pipelines & vector retrieval (BM25, dense embeddings, HNSW/IVF)",
+    "Grounded answers (citations, abstention)",
+    "Agent loops (Plan-Act-Observe-Iterate) & tool/function calling (typed contracts)",
+    "Computer Science fundamentals"
+  ]
+}

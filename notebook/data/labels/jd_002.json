@@ -1,0 +1,24 @@
+{
+  "id": "jd_002",
+  "title": "Software Engineer - SBOM",
+  "company": "OPSWAT",
+  "url": "https://vn.linkedin.com/jobs/view/software-engineer-sbom-at-opswat-4487730559",
+  "collected": "2026-11-30",
+
+  "label": 2,
+  "label_reason": "Early-career role asking for 1-3+ years, which fits. Python is accepted as the backend language, and the ML fundamentals asked for (embeddings, evaluation metrics, data processing) match the CV. Nice-to-haves such as LLM APIs, RAG, Docker, CI/CD and Linux are also covered. Gaps: the CV does not mention AI coding tools (the JD stresses them), and the domain (software composition analysis, vulnerabilities) is new. Would apply, as a general software engineering role rather than an AI Agent one.",
+  "unsure": false,
+
+  "group": "backend",
+  "required_years": 1,
+  "language": "en",
+  "split": "tune",
+  "must_have_skills": [
+    "Data structures and algorithms",
+    "Python", "Go", "C/C++", "Java", "Rust",
+    "AI coding tools",
+    "Machine learning fundamentals",
+    "Data processing",
+    "Git"
+  ]
+}

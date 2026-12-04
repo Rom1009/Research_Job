@@ -1,0 +1,24 @@
+{
+  "id": "jd_007",
+  "title": "AI Engineer (Middle)",
+  "company": "Saigon Technology - Accelerate Software Development",
+  "url": "https://vn.linkedin.com/jobs/view/ai-engineer-middle-at-saigon-technology-accelerate-software-development-4487200374",
+  "collected": "2026-11-30",
+
+  "label": 2,
+  "label_reason": "Closest match so far: the must-haves ask for LLM agents, workflows or RAG, Python, PyTorch, Docker, Git and Linux, and the nice-to-haves (FastAPI/Flask, PostgreSQL, REST, MLflow/DVC/Airflow, HuggingFace) are also covered by the CV. Gaps: it asks for 2+ years (about 2 including the internship, so borderline), OCR experience (OpenCV was used for landmarks, not OCR), chatbot frameworks such as Rasa or Dialogflow, and a vector database. Would apply.",
+  "unsure": false,
+
+  "group": "llm_app",
+  "required_years": 2,
+  "language": "en",
+  "split": "tune",
+  "must_have_skills": [
+    "Python", "Java",
+    "TensorFlow", "PyTorch", "Keras", "scikit-learn", "Pandas", "LangChain", "LlamaIndex",
+    "OpenAI", "Gemini", "LLM agents, workflows or RAG",
+    "Rasa", "Dialogflow", "Transformer", "BERT",
+    "OCR", "OpenCV", "Tesseract", "Textract", "Google Cloud Vision", "PaddleOCR",
+    "Linux", "GPU server", "Google Colab", "Jupyter", "Git", "Docker"
+  ]
+}

@@ -1,0 +1,50 @@
+ABOUT THE ROLE
+Crossian is a high-growth technology-driven e-commerce business. Behind our success is our people. As a start-up formed in 2020, we have created a fast-paced and dynamic environment, enabling our people to reach a cumulative average growth rate of over 1000% in just under 3 years. Our mission now is to build direct-to-consumer brands and increase customer lifetime value.
+Our Meta Performance team runs on an in-house, AI-driven advertising automation platform. As a Junior Data Scientist, you improve the data, parameters and rules that feed those decisions, and prove every change with backtests and experiments before it runs on real ad spend. You work on production data from thousands of campaigns, and the impact of your work shows up directly in revenue and profit.
+KEY RESPONSIBILITIES
+Analyze and improve the inputs that feed the platform's AI models and decision rules (e.g. conversion, ROAS and spend signals), so the automation engine makes better decisions.
+Turn model outputs into decision parameters such as thresholds, budget caps and priorities, and use sensitivity analysis to show how robust they are.
+Implement and test decision rules on the automation platform, making sure every case is covered, with no overlaps and with boundary values handled.
+Build backtests on historical campaign data to validate parameters and rules before release.
+Design and analyze A/B tests (control vs. new logic) with success criteria and sample sizes set before the test starts.
+Support rollout and rollback of new logic, monitor rule and model performance in production, and investigate drift, bugs and overrides.
+Analyze automation logs and campaign data to find where current logic underperforms.
+Partner with Data Engineering and Content teams.
+WHAT WE ARE LOOKING FOR
+Education:
+Bachelor's degree in Mathematics & Computer Science, Applied Mathematics, Statistics, Computer Science or Data Science, from a technical university (e.g. HUST, VNU-UET, VNU-HCMUS, HCMUT, UIT).
+Math foundation:
+Solid probability, statistics and discrete mathematics. A math or informatics olympiad, ICPC or research award is a strong plus.
+Statistics & Experimentation:
+Hypothesis testing, sampling, regression, A/B test design, and telling correlation from causation.
+Experience:
+Fresh graduates with at least 6 months of experience (internships count) in data science, ML or data analytics. Strong ML projects, a research thesis or Kaggle results are a plus.
+Machine Learning:
+Understanding of supervised learning (regression, tree-based models such as XGBoost/LightGBM), feature engineering and model evaluation.
+Programming:
+Python (pandas, NumPy) and SQL for data analysis.
+Nice to have:
+Time-series forecasting, optimization (LP/MIP), causal inference, or experience with ad-tech or e-commerce data.
+Mindset:
+You care about business impact, not just model accuracy, and you're comfortable working with noisy, real-world data.
+WHAT YOU CAN EXPECT
+At Crossian, our people are the key to our success. We believe in creating an attractive total compensation package (TCP) that not only retains employees but allows them to excel in their profession. These include:
+1. Total Compensation Package
+Monthly salary:
+competitive and negotiable based on experience
+Guaranteed pay:
+13th-month salary and 100% gross salary during probation
+Performance-based commission:
+linked to the results
+2. Health & Wellness
+Premium global health insurance
+A special scheme for long-term employees (3–5 years of service) to extend this health package to your dependents/family
+Full salary contribution to compulsory social insurance (SI, HI, UI)
+All benefits fully comply with the Company's Policy and Vietnam Labor Laws
+3. Work-Life & Perks
+12 days of paid annual leave and 3 well-being off days
+An annual 5-star Summer Summit
+Office amenities:
+a well-stocked pantry and a dedicated Crossian Café with free refreshments and goodies
+Learning & development:
+company training and development program

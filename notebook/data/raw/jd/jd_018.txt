@@ -1,0 +1,24 @@
+Mô tả công việc
+Work in Agile teams (Backend, Frontend, POs, PMs) to review requirements and ensure full test coverage
+Strong with AI understanding and is able to use AI/AI Agents in creating test cases, test scenarios, testing pipelines
+Design, develop, and maintain automated API test scripts (e.g., using Postman, Python) and support Frontend integration and troubleshooting
+Perform system performance, load, stress, and scalability benchmarking to evaluate resource utilization and clear bottlenecks under peak traffic.
+Integrate automated API tests into CI/CD pipelines (Jenkins, Gitlab) and monitor execution results using reporting tools.
+Write SQL queries for data verification and database testing.
+Hands-on with AI productivity tools for automation workflows
+Participate actively in Agile ceremonies, including daily stand-ups, planning, refinement, and demos
+Yêu cầu công việc
+4+ years of experience in automation testing and end-to-end product quality assurance.
+Proficient in API automation testing (Python, Java, Postman, JMeter) and CI/CD integration (GitHub, GitLab CI, Jenkins).
+Hands-on experience leveraging AI productivity tools (e.g., ChatGPT, Copilot, Claude) to optimize test workflows.
+Strong analytical and problem-solving skills, including writing SQL queries for data verification and database testing.
+Experience in Performance/Security testing.
+Tại sao bạn sẽ yêu thích làm việc tại đây
+100% salary during the probation period. 13th-month salary
+Health insurance package and statutory social insurance (BHXH, BHYT) in accordance with Vietnamese labor laws
+Free daily office snacks, fresh fruit, coffee, and tea
+Friendly, flexible, and fun working environment
+Competitive salary based on skills and experience
+Company trips, team-building activities, monthly parties, and other team bonding events
+Allowances for lunch, parking, mobile phone, and business trips
+MacBook and mobile phone provided from the probation period

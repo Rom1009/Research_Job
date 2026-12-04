@@ -1,0 +1,23 @@
+{
+  "id": "jd_010",
+  "title": "GenAI Engineer",
+  "company": "FPT Software",
+  "url": "https://itviec.com/viec-lam-it/ai-engineer/ho-chi-minh-hcm?job_selected=ai-engineer-llm-rag-signing-bonus-up-to-30m-fpt-software-3337",
+  "collected": "2026-11-30",
+
+  "label": 1,
+  "label_reason": "Direction fits well: LLM applications, agentic workflows, RAG pipelines, embeddings and vector search, Python backend, Git and CI/CD, all covered at project level by the CV. But it asks for 3+ years of shipping production LLM/RAG systems (CV has about 2 years in total, with LLM work only in a personal project), and hands-on AWS (Bedrock, Lambda, Fargate, S3, DynamoDB), which the CV lacks entirely. Python asyncio and multiprocessing are also not on the CV. Nice-to-haves such as LangGraph, evaluation frameworks and tracing are partly covered. Would apply only as a stretch.",
+  "unsure": true,
+
+  "group": "agent",
+  "required_years": 3,
+  "language": "mixed",
+  "split": "tune",
+  "must_have_skills": [
+    "Python", "asyncio", "multiprocessing", "OOP",
+    "LLMs", "Embeddings", "Vector search", "Retrieval strategies",
+    "AWS Bedrock", "AWS Lambda", "AWS Fargate", "AWS S3", "AWS DynamoDB",
+    "SQL", "NoSQL",
+    "Git", "CI/CD"
+  ]
+}

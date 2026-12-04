@@ -1,0 +1,28 @@
+{
+  "id": "jd_012",
+  "title": "AI Engineer (LLM Training & Fine-tuning)",
+  "company": "Officience",
+  "url": "https://itviec.com/viec-lam-it/ai-engineer-llm-training-fine-tuning-officience-5421",
+  "collected": "2026-11-30",
+
+  "label": 1,
+  "label_reason": "Years fit (1-2 years of AI/ML) and part of the stack matches: PyTorch fine-tuning of a deep learning model (wav2vec2), FastAPI, PostgreSQL, Docker, Git, Linux, CI/CD, and LangGraph at a basic level. But the core of the role is three things the CV lacks: LLM fine-tuning with LoRA/QLoRA/PEFT/SFT, OCR and document AI, and multi-agent systems. It also says explicitly that LLM API integration or RAG chatbot experience alone is not enough, and the CV's LLM work is API-based. GPU/CUDA, quantization and vLLM are not on the CV either. Would apply only as a stretch.",
+  "unsure": true,
+
+  "group": "ai_general",
+  "required_years": 1,
+  "language": "en",
+  "split": "tune",
+  "must_have_skills": [
+    "Python", "TypeScript", "JavaScript", "SQL",
+    "PyTorch", "TensorFlow", "NumPy", "Pandas",
+    "Transformer architectures",
+    "LoRA", "QLoRA", "PEFT", "SFT",
+    "LangGraph", "LangChain", "CrewAI", "Tool calling", "Agent orchestration", "Multi-agent systems",
+    "OCR", "Document layout analysis", "Information extraction",
+    "GPU/CUDA", "Quantization", "Hyperparameter tuning", "Model evaluation",
+    "FastAPI", "RESTful APIs", "vLLM",
+    "PostgreSQL", "MySQL",
+    "Docker", "Git", "Linux", "CI/CD", "GitHub Actions"
+  ]
+}

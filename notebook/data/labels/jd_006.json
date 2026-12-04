@@ -1,0 +1,21 @@
+{
+  "id": "jd_006",
+  "title": "Associate Decision Scientist (Data Science) - Meta Performance",
+  "company": "Crossian",
+  "url": "https://vn.linkedin.com/jobs/view/associate-decision-scientist-data-science-meta-performance-at-crossian-4493498309",
+  "collected": "2026-11-30",
+
+  "label": 0,
+  "label_reason": "Fresh graduate level fits, but the role is about owning the commercial performance of an ad portfolio on Meta, designing decision rules, backtesting and running controlled experiments. Requires a strong base in discrete mathematics, probability and statistics, plus SQL and Snowflake, none of which appear in the CV. The CV is deep learning, speech and LLM applications, so this is a different direction. Would not apply.",
+  "unsure": false,
+
+  "group": "ml_other",
+  "required_years": 0,
+  "language": "en",
+  "split": "tune",
+  "must_have_skills": [
+    "Python", "SQL", "Snowflake",
+    "Discrete mathematics",
+    "Probability and statistics"
+  ]
+}

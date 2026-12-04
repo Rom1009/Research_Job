@@ -1,0 +1,21 @@
+{
+  "id": "jd_004",
+  "title": "AI Model Reinforcement Graduate (Platform Responsibility) - 2027 Start",
+  "company": "TikTok",
+  "url": "https://vn.linkedin.com/jobs/view/ai-model-reinforcement-graduate-platform-responsibility-2027-start-at-tiktok-4472161155",
+  "collected": "2026-11-30",
+
+  "label": 0,
+  "label_reason": "Despite the AI title, the work is data quality review, judgment rules and acceptance criteria for model training data, not engineering. Requires IELTS 7.5 / TOEFL 105 (CV has IELTS 5.5), and prefers backgrounds in law, journalism, social sciences or content moderation. The CV (PyTorch, LLM apps, backend) does not fit, and it is a graduate programme with an onboarding date by year end, so eligibility is also unclear.",
+  "unsure": false,
+
+  "group": "trap",
+  "required_years": null,
+  "language": "en",
+  "split": "tune",
+  "must_have_skills": [
+    "Excel",
+    "Data-processing tools",
+    "English proficiency (IELTS 7.5 / TOEFL 105)"
+  ]
+}

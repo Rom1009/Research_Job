@@ -1,0 +1,28 @@
+{
+  "id": "jd_014",
+  "title": "Senior AI Engineer",
+  "company": "Larion",
+  "url": "https://www.linkedin.com/jobs/view/4482666968/?alternateChannel=search&eBP=CwEAAAGiPsTbfooLYWQo9SQdrW6c4fh9S2Bhd2BkJhLn5OemfbpMyKa4KjG-NwKs40qXOHlEBfOrGNMFmcTwCJRGWthhrMoq54jnagBS8SXfAydmvV3mySOAeOtgFXcHrCd0LntnRso2N7FN0llyFYpbM4vAkhWYCSn6631T1kA_ivhsIqtmgswMIgMjv58TPNfsOHxFYZF1bpmI7o1w4bFmofl9M8t0bNab17ka8a2WU-lgV6mcnSRXlwWQ-ZclZ-t5JiTWQaElS92XUAk6KBbV8GiUlaQG7QqLZDXTgzYTndbyY43ZtahsD8RM16sm9AXdyKVjN5flX5lzsPp8ojAwnV-GD7VqLu0XJzyHjEvTr5cFtgNCjw-1kFtAvIRIqbM0To2c3zMONpIV9Q2cPvE&refId=xWHJ4bAppz%2FjawkQY6cnGA%3D%3D&trackingId=YEOYuEwe%2FnxYMubloaQ0rA%3D%3D",
+  "collected": "2026-12-04",
+
+  "label": 0,
+  "label_reason": "Strong keyword overlap across Python, RAG, embeddings, LangGraph, AI evaluation, CI/CD, and nice-to-have skills like MCP, multimodal AI (vision/speech), and fine-tuning. However, it is a Senior AI Engineer position requiring 6+ years of professional software/AI engineering experience, significant production ownership of LLM/RAG/agentic applications, production observability/security at scale, and technical mentorship of other engineers. Far beyond ~1.5 years of industry experience where LangGraph and RAG are demonstrated primarily in a personal project. Too senior. Would not apply.",
+  "unsure": false,
+
+  "group": "trap",
+  "required_years": 6,
+  "language": "en",
+  "split": "tune",
+  "must_have_skills": [
+    "Software / AI engineering (6+ years)",
+    "Python & software engineering fundamentals (system design, APIs, testing, design patterns)",
+    "LLMs & Generative AI applications",
+    "RAG, embeddings, vector databases & data grounding",
+    "Agentic workflows & AI agents",
+    "LLM frameworks (LangChain, LangGraph, LlamaIndex, Semantic Kernel)",
+    "AI evaluation, error analysis & regression testing",
+    "Production AI deployment, cloud, containers, CI/CD & observability",
+    "SQL / NoSQL databases",
+    "Technical documentation & English communication"
+  ]
+}

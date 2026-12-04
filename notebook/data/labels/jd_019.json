@@ -1,0 +1,25 @@
+{
+  "id": "jd_019",
+  "title": "Senior Software Engineer",
+  "company": "Employment Hero",
+  "url": "Zyneric",
+  "collected": "2026-12-01",
+
+  "label": 0,
+  "label_reason": "Major seniority gap and role mismatch. Although the JD mentions Python as an acceptable background language, RESTful API development, and an 'AI First' company culture, this is a Senior Software Engineer role typically requiring 8+ years of experience, mentoring junior engineers, and full-stack web product development primarily in Ruby. The CV reflects ~1.5 years of experience focused on AI/ML, Computer Vision, RAG/LLM pipelines, and Python backend APIs, with no full-stack web or senior leadership track. Too senior and off-target. Would not apply.",
+  "unsure": false,
+
+  "group": "trap",
+  "required_years": 8,
+  "language": "en",
+  "split": "tune",
+  "must_have_skills": [
+    "Software development (8+ years / Senior level)",
+    "Server-side & RESTful API development",
+    "Backend programming language (Python, Java, PHP, Golang, TypeScript, Ruby)",
+    "Full-stack web technologies",
+    "Software engineering best practices, automated testing & Agile",
+    "Mentoring junior engineers",
+    "English communication"
+  ]
+}

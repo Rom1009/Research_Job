@@ -1,0 +1,26 @@
+{
+  "id": "jd_020",
+  "title": "Technical Lead / T3 Software Engineer (Deployment & Kubernetes Operations)",
+  "company": "Symbotic",
+  "url": "https://vn.indeed.com/jobs?q=ai+engineer&l=th%C3%A0nh+ph%E1%BB%91+h%E1%BB%93+ch%C3%AD+minh&radius=25&start=20&vjk=fa02c590f8b48580",
+  "collected": "2026-12-01",
+
+  "label": 0,
+  "label_reason": "Massive seniority gap and role mismatch. Although the company mentions 'A.I.-powered robotic technology' and the JD includes Linux, Git, and CI/CD keywords, this is a hands-on technical lead role in deployment, release engineering, and Kubernetes production operations requiring 10+ years of experience, deep Kubernetes administration, Jenkins, shell scripting, and robotics/warehouse system support. The CV reflects ~1.5 years of experience in AI/ML model development, Computer Vision, RAG/LLM pipelines, and Python backend APIs—not senior DevOps/SRE or release engineering. Too senior and completely different career track. Would not apply.",
+  "unsure": false,
+
+  "group": "trap",
+  "required_years": 10,
+  "language": "en",
+  "split": "tune",
+  "must_have_skills": [
+    "Deployment, release engineering & production operations (10+ years)",
+    "Kubernetes administration & troubleshooting",
+    "Linux & Windows",
+    "Jenkins, Git, CI/CD & release management",
+    "Shell scripting",
+    "Distributed systems debugging & incident response",
+    "English communication (stakeholder escalation)",
+    "Mentoring junior engineers"
+  ]
+}

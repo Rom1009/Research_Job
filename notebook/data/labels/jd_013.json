@@ -1,0 +1,25 @@
+{
+  "id": "jd_013",
+  "title": "Agentic AI Engineer",
+  "company": "NEXLAB IT SOLUTIONS",
+  "url": "https://itviec.com/viec-lam-it/agentic-ai-engineer-llm-python-cong-ty-tnhh-nexlab-it-solutions-4439?lab_feature=preview_jd_page",
+  "collected": "",
+
+  "label": 0,
+  "label_reason": "Strong keyword overlap (LangGraph, tool calling, RAG, agents, Python), but it asks for 4+ years of software engineering and 1+ year building production agent systems, while the CV has about 2 years in total and no agent project on it (LangGraph only at a basic level, in a side project). It also expects multi-provider LLM integration, distributed systems, async programming, guardrails and observability for high-stakes actions, plus a security background as a strong plus. Too senior and too domain-specific. Would not apply.",
+  "unsure": false,
+
+  "group": "trap",
+  "required_years": 4,
+  "language": "en",
+  "split": "tune",
+  "must_have_skills": [
+    "Python",
+    "LLM-powered agent systems",
+    "LangGraph", "LangChain", "CrewAI", "AutoGen",
+    "Tool calling", "Function calling",
+    "Prompt engineering", "Chain-of-thought", "ReAct", "Plan-and-execute",
+    "Multiple LLM providers (OpenAI, Anthropic, Google)",
+    "Distributed systems", "Async programming", "API design"
+  ]
+}

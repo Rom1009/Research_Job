@@ -1,0 +1,44 @@
+Mô tả công việc
+Who we are
+
+Employment Hero is on a mission to make employment easier and more valuable for everyone around the world. Our Employment Operating System brings hiring, HR, payroll and benefits into an all-in-one solution.
+
+Since launching in 2014, we’ve grown from startup to global scale, reaching a valuation of over $2 billion and building a presence across six countries, with even more growth ahead. We now serve over 350,000 SMEs, pay more than 3 million employees, and support a growing pool of job seekers finding their next role through our platform.
+
+ 
+
+The EH Way
+
+At Employment Hero, we’re proud of our unique DNA, which we call The EH Way.  
+
+We are Mission First – Our Mission determines what we work on, where we invest, and where we focus. Every decision runs through a single filter: does this accelerate our Mission? 
+We are Remote First – we champion a remote environment with a preference for asynchronous communication and a high degree of autonomy 
+We are AI First – we are committed to using AI to accelerate our mission; AI is not just a tool, it’s a fundamental part of how we operate, innovate, and scale
+We Live by Our Values – we role model our values 100% of the time
+We Expect High Performance – we set a high standard and we’re not satisfied with being average
+ 
+
+This role
+
+As one of our Senior Software Engineers, you’ll be accountable for building and deploying the innovative features that change our customers’ lives every day. From our trailblazing AI hiring tool to our fully automated payroll solution, every component of our Employment Operating System is carefully designed to disrupt the employment industry for the better, improving the lives of business owners and entrepreneurs everywhere.
+
+You’ll play a vital role in the continued acceleration of our product strategy. This will include:
+
+Driving your squad to develop critical features for our customers. We primarily develop our applications using Ruby. If you’re not familiar with Ruby, no worries, we offer training to ensure you’re equipped with the necessary skills
+Collaborating closely with our global team of designers, product managers and UX specialists to gather requirements and translate them into technical solutions
+Writing automated tests for your production codes
+Developing and maintaining key components of web applications
+Conducting testing and code reviews for both yourself and your colleagues
+Mentoring the Junior Engineers within your squad
+Yêu cầu công việc
+To thrive at Employment Hero, you’ll need to embody The EH Way – operating with focus, agility, and an obsession with impact. For this role, you’ll also bring
+
+You are a highly skilled, senior-level Software Development Engineer (our Senior Engineers typically have 8+ years of experience in Software Development, but we grade based on technical expertise over years of experience)
+In previous roles, you’ve focused on Server-side and RESTful API Development and integration
+You’re proficient in at least one programming language, such as Python, Java, PHP, Golang, TypeScript etc. We’ll upskill you in Ruby when you join
+You have proven experience implementing, maintaining and deploying full-stack web technologies
+You have a strong understanding of best practice software engineering processes, testing, and Agile methodology
+A team player that always puts colleagues ahead of yourself and has a highly adaptable and versatile approach to work
+You have good verbal and written English skills
+You’re passionate about learning, sharing your knowledge, and mentoring team mates
+Experience is important, but for us the biggest measure of success is people who can live and breathe our EH Way of working. Show us what you can bring to the table, and we’ll empower you to let your talents shine.

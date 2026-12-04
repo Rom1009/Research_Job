@@ -1,0 +1,36 @@
+Our Company
+We're Hitachi Digital Services, a global digital solutions and transformation business with a bold vision of our world's potential. We're people-centric and here to power good. Every day, we future-proof urban spaces, conserve natural resources, protect rainforests, and save lives. This is a world where innovation, technology, and deep expertise come together to take our company and customers from what's now to what's next. We make it happen through the power of acceleration.
+Imagine the sheer breadth of talent it takes to bring a better tomorrow closer to today. We don't expect you to 'fit' every requirement – your life experience, character, perspective, and passion for achieving great things in the world are equally as important to us.
+Job Description
+Job Summary**
+We are seeking a highly motivated and skilled AI Engineer to join our innovative team at Hitachi Digital Services Vietnam Co. Ltd. In this role, you will be responsible for designing, developing, and deploying advanced AI and machine learning solutions to address complex business challenges across various industries.
+Job Responsibilities**
+Develop and optimize AI models for performance, scalability, and accuracy.
+Integrate AI solutions into existing software systems and platforms.
+Collaborate with data scientists, software engineers, and product managers to define project scope and requirements.
+Stay up-to-date with the latest advancements in AI/ML research and technologies.
+Participate in code reviews, testing, and deployment processes.
+Document technical specifications, model architectures, and deployment procedures.
+Troubleshoot and debug AI/ML systems and applications.
+Job Qualifications**
+Bachelor's or Master's degree in Computer Science, Artificial Intelligence, Machine Learning, Data Science, or a related quantitative field.
+Proven experience (1+ years) as an AI Engineer, Machine Learning Engineer, or similar role.
+Strong proficiency in programming languages such as Python, Java, or C++.
+Solid understanding of machine learning algorithms (e.g., supervised, unsupervised, reinforcement learning) and deep learning frameworks (e.g., TensorFlow, PyTorch).
+Experience with data manipulation and analysis libraries (e.g., Pandas, NumPy).
+Familiarity with cloud platforms such as AWS, Azure, or GCP and their AI/ML services.
+Knowledge of MLOps principles and tools for model deployment and monitoring.
+Experience with version control systems (e.g., Git).
+Excellent problem-solving skills and a strong analytical mindset.
+Ability to work independently and collaboratively in a fast-paced environment.
+Strong communication and interpersonal skills.
+Fluency in English (written and spoken).
+About Us
+We're a global, team of innovators. Together, we harness engineering excellence and passion to co-create meaningful solutions to complex challenges. We turn organizations into data-driven leaders that can make a positive impact on their industries and society. If you believe that innovation can bring a better tomorrow closer to today, this is the place for you.
+Fostering innovation through diverse perspectives
+Hitachi is a global company operating across a wide range of industries and regions. One of the things that sets Hitachi apart is the diversity of our business and people, which drives our innovation and growth.
+We are committed to building an inclusive culture based on mutual respect and merit-based systems. We believe that when people feel valued, heard, and safe to express themselves, they do their best work.
+How we look after you
+We help take care of your today and tomorrow with industry-leading benefits, support, and services that look after your holistic health and wellbeing. We're also champions of life balance and offer flexible arrangements that work for you (role and location dependent). We're always looking for new ways of working that bring out our best, which leads to unexpected ideas. So here, you'll experience a sense of belonging, and discover autonomy, freedom, and ownership as you work alongside talented people you enjoy sharing knowledge with.
+We're proud to say we're an equal opportunity employer and welcome all applicants for employment without attention to race, colour, religion, sex, sexual orientation, gender identity, national origin, veteran, age, disability status or any other protected characteristic.
+Should you need reasonable accommodations during the recruitment process, please let us know so that we can do our best to set you up for success.

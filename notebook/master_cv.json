@@ -1,0 +1,676 @@
+{
+  "meta": {
+    "source_file": "Thomas Nguyễn - CV (English)",
+    "version": "final-1",
+    "status": "Sẵn sàng dùng. 2 mục trong 'unresolved' là giả định chưa xác nhận, xem lại khi có thời gian.",
+    "target_roles": [
+      "AI Agent Engineer",
+      "AI Engineer"
+    ],
+    "field_rules": {
+      "verified_facts": "Chép nguyên văn từ bản CV tiếng Anh hiện tại. Validator so substring với cv_raw.txt trích từ chính CV này. Không sửa chữ; sửa CV thì sửa lại đây.",
+      "confirmed_extra_facts": "Đúng sự thật do chủ hồ sơ xác nhận nhưng không nằm trong text CV. Được dùng làm claim.",
+      "context_notes": "Chỉ để model hiểu bối cảnh. KHÔNG được trích thành claim.",
+      "claims_not_allowed": "Những khẳng định model KHÔNG được đưa ra, dù nghe hợp lý.",
+      "unresolved": "Giả định chưa xác nhận. Không dùng làm claim.",
+      "side_projects_not_on_cv": "Việc thật đã làm nhưng cố ý không đưa vào CV (không liên quan vị trí target). Dùng để chứng minh skill khi JD hỏi, KHÔNG đưa vào nội dung gửi nhà tuyển dụng nếu không được yêu cầu."
+    },
+    "note": "Thông tin liên lạc (SĐT, email, link) cố ý KHÔNG đưa vào file này."
+  },
+  "summary": "AI Engineer with hands-on experience across the AI stack — from computer vision (CNN, landmark detection, ONNX inference) and speech (wav2vec2 fine-tuning) to LLM-powered applications (structured extraction, embedding-based matching). Proficient in Python and PyTorch, with foundational MLOps experience (Docker, CI/CD) and a track record of taking models from prototype to deployed, functional products.",
+  "skills": [
+    {
+      "name": "PyTorch",
+      "aliases": [
+        "torch"
+      ],
+      "category": "Computer Vision / DL",
+      "level": "hands_on_project",
+      "evidence": "in_bullets",
+      "used_in": [
+        "Speech-to-IPA",
+        "Sign Language Recognition"
+      ]
+    },
+    {
+      "name": "OpenCV",
+      "aliases": [
+        "cv2"
+      ],
+      "category": "Computer Vision / DL",
+      "level": "hands_on_project",
+      "evidence": "in_bullets",
+      "used_in": [
+        "Sign Language Recognition"
+      ]
+    },
+    {
+      "name": "Mediapipe",
+      "aliases": [
+        "MediaPipe"
+      ],
+      "category": "Computer Vision / DL",
+      "level": "hands_on_project",
+      "evidence": "in_bullets",
+      "used_in": [
+        "Sign Language Recognition"
+      ]
+    },
+    {
+      "name": "ONNX",
+      "aliases": [
+        "ONNX Runtime"
+      ],
+      "category": "Computer Vision / DL",
+      "level": "hands_on_project",
+      "evidence": "in_bullets",
+      "used_in": [
+        "Sign Language Recognition"
+      ]
+    },
+    {
+      "name": "CNN/Transformer architectures",
+      "aliases": [
+        "CNN",
+        "CNN1D",
+        "Transformer"
+      ],
+      "category": "Computer Vision / DL",
+      "level": "hands_on_project",
+      "evidence": "in_bullets",
+      "used_in": [
+        "Sign Language Recognition"
+      ]
+    },
+    {
+      "name": "wav2vec2",
+      "aliases": [
+        "wav2vec 2.0"
+      ],
+      "category": "Speech / DL",
+      "level": "hands_on_project",
+      "evidence": "confirmed_by_owner",
+      "used_in": [
+        "Speech-to-IPA"
+      ]
+    },
+    {
+      "name": "Hugging Face",
+      "aliases": [
+        "HuggingFace",
+        "transformers"
+      ],
+      "category": "LLM & GenAI",
+      "level": "hands_on_project",
+      "evidence": "confirmed_by_owner",
+      "used_in": [
+        "DevJobCopilot"
+      ]
+    },
+    {
+      "name": "LangGraph",
+      "aliases": [],
+      "category": "LLM & GenAI",
+      "level": "basic_familiarity",
+      "evidence": "confirmed_by_owner",
+      "used_in": [
+        "Email News Agent (LangGraph)"
+      ]
+    },
+    {
+      "name": "RAG",
+      "aliases": [
+        "Retrieval-Augmented Generation"
+      ],
+      "category": "LLM & GenAI",
+      "level": "basic_familiarity",
+      "evidence": "in_bullets",
+      "used_in": [
+        "DevJobCopilot"
+      ],
+      "note": "Mới có retrieval, chưa có generation. Nâng lên hands_on_project sau khi thêm bước LLM generation vào DevJobCopilot."
+    },
+    {
+      "name": "Groq/LLM APIs",
+      "aliases": [
+        "Groq",
+        "Llama-3.3"
+      ],
+      "category": "LLM & GenAI",
+      "level": "hands_on_project",
+      "evidence": "in_bullets",
+      "used_in": [
+        "DevJobCopilot"
+      ]
+    },
+    {
+      "name": "Pydantic",
+      "aliases": [
+        "structured output",
+        "JSON schema"
+      ],
+      "category": "LLM & GenAI",
+      "level": "hands_on_project",
+      "evidence": "in_bullets",
+      "used_in": [
+        "DevJobCopilot"
+      ]
+    },
+    {
+      "name": "Embedding-based cosine similarity",
+      "aliases": [
+        "embeddings",
+        "vector similarity",
+        "BAAI/bge-m3",
+        "bge-m3"
+      ],
+      "category": "LLM & GenAI",
+      "level": "hands_on_project",
+      "evidence": "in_bullets",
+      "used_in": [
+        "DevJobCopilot"
+      ]
+    },
+    {
+      "name": "Python",
+      "aliases": [],
+      "category": "Backend & Infrastructure",
+      "level": "expert_production",
+      "evidence": "in_bullets",
+      "used_in": [
+        "Speech-to-IPA",
+        "Sign Language Recognition",
+        "DevJobCopilot"
+      ]
+    },
+    {
+      "name": "FastAPI",
+      "aliases": [],
+      "category": "Backend & Infrastructure",
+      "level": "expert_production",
+      "evidence": "in_bullets",
+      "used_in": [
+        "Sign Language Recognition",
+        "DevJobCopilot"
+      ],
+      "note": "Bạn tự chấm expert. Cần tự tin giải thích sâu (async, dependency injection, background tasks) khi phỏng vấn."
+    },
+    {
+      "name": "Flask",
+      "aliases": [],
+      "category": "Backend & Infrastructure",
+      "level": "basic_familiarity",
+      "evidence": "in_bullets",
+      "used_in": [
+        "Speech-to-IPA"
+      ],
+      "note": "Hạ từ hands_on_project vì backend do đồng đội làm. Nếu bạn tự viết phần Flask thì chỉnh lại."
+    },
+    {
+      "name": "Next.js",
+      "aliases": [
+        "NextJS"
+      ],
+      "category": "Frontend",
+      "level": "basic_familiarity",
+      "evidence": "in_bullets",
+      "used_in": [
+        "Speech-to-IPA"
+      ]
+    },
+    {
+      "name": "PostgreSQL",
+      "aliases": [
+        "Postgres"
+      ],
+      "category": "Backend & Infrastructure",
+      "level": "hands_on_project",
+      "evidence": "in_bullets",
+      "used_in": [
+        "DevJobCopilot"
+      ]
+    },
+    {
+      "name": "Redis",
+      "aliases": [],
+      "category": "Backend & Infrastructure",
+      "level": "basic_familiarity",
+      "evidence": "listed_only",
+      "used_in": [],
+      "note": "Mới học khái niệm cơ bản."
+    },
+    {
+      "name": "Celery",
+      "aliases": [],
+      "category": "Backend & Infrastructure",
+      "level": "basic_familiarity",
+      "evidence": "listed_only",
+      "used_in": [],
+      "note": "Mới học khái niệm cơ bản."
+    },
+    {
+      "name": "Docker",
+      "aliases": [],
+      "category": "Backend & Infrastructure",
+      "level": "hands_on_project",
+      "evidence": "in_bullets",
+      "used_in": [
+        "DevJobCopilot"
+      ]
+    },
+    {
+      "name": "Docker Compose",
+      "aliases": [
+        "docker-compose"
+      ],
+      "category": "Backend & Infrastructure",
+      "level": "hands_on_project",
+      "evidence": "in_bullets",
+      "used_in": [
+        "DevJobCopilot"
+      ]
+    },
+    {
+      "name": "Linux",
+      "aliases": [],
+      "category": "Backend & Infrastructure",
+      "level": "basic_familiarity",
+      "evidence": "listed_only",
+      "used_in": [],
+      "note": "Đổi từ hands_on_project cho khớp ghi chú 'mới học khái niệm cơ bản'. Nếu thực tế bạn dùng Linux hằng ngày thì chỉnh lại."
+    },
+    {
+      "name": "REST APIs",
+      "aliases": [
+        "REST API",
+        "RESTful"
+      ],
+      "category": "Backend & Infrastructure",
+      "level": "hands_on_project",
+      "evidence": "in_bullets",
+      "used_in": [
+        "DevJobCopilot"
+      ]
+    },
+    {
+      "name": "Render/Vercel/Neon",
+      "aliases": [
+        "Render",
+        "Vercel",
+        "Neon"
+      ],
+      "category": "Deployment",
+      "level": "hands_on_project",
+      "evidence": "in_bullets",
+      "used_in": [
+        "DevJobCopilot"
+      ],
+      "note": "Nâng từ basic vì app đã deploy chạy thật."
+    },
+    {
+      "name": "MLflow",
+      "aliases": [],
+      "category": "MLOps & DevOps",
+      "level": "basic_familiarity",
+      "evidence": "confirmed_by_owner",
+      "used_in": [
+        "End-to-end MLOps Workflow (Image Error Detection)"
+      ]
+    },
+    {
+      "name": "DVC",
+      "aliases": [],
+      "category": "MLOps & DevOps",
+      "level": "basic_familiarity",
+      "evidence": "confirmed_by_owner",
+      "used_in": [
+        "End-to-end MLOps Workflow (Image Error Detection)"
+      ]
+    },
+    {
+      "name": "Airflow",
+      "aliases": [
+        "Apache Airflow"
+      ],
+      "category": "MLOps & DevOps",
+      "level": "basic_familiarity",
+      "evidence": "confirmed_by_owner",
+      "used_in": [
+        "End-to-end MLOps Workflow (Image Error Detection)"
+      ]
+    },
+    {
+      "name": "GitHub Actions",
+      "aliases": [],
+      "category": "MLOps & DevOps",
+      "level": "basic_familiarity",
+      "evidence": "confirmed_by_owner",
+      "used_in": [
+        "End-to-end MLOps Workflow (Image Error Detection)"
+      ]
+    },
+    {
+      "name": "Ansible (YAML)",
+      "aliases": [
+        "Ansible",
+        "playbooks"
+      ],
+      "category": "MLOps & DevOps",
+      "level": "expert_production",
+      "evidence": "in_bullets",
+      "used_in": [
+        "Cisco Enterprise Project"
+      ]
+    },
+    {
+      "name": "CI/CD",
+      "aliases": [
+        "CI pipelines"
+      ],
+      "category": "MLOps & DevOps",
+      "level": "basic_familiarity",
+      "evidence": "in_bullets",
+      "used_in": [
+        "Cisco Enterprise Project"
+      ]
+    },
+    {
+      "name": "pyATS",
+      "aliases": [
+        "pyats"
+      ],
+      "category": "Testing",
+      "level": "hands_on_project",
+      "evidence": "confirmed_by_owner",
+      "used_in": [
+        "Cisco Enterprise Project"
+      ]
+    },
+    {
+      "name": "pytest",
+      "aliases": [],
+      "category": "Testing",
+      "level": "hands_on_project",
+      "evidence": "confirmed_by_owner",
+      "used_in": [
+        "Cisco Enterprise Project"
+      ]
+    },
+    {
+      "name": "Git",
+      "aliases": [],
+      "category": "Collaboration",
+      "level": "expert_production",
+      "evidence": "listed_only",
+      "used_in": []
+    },
+    {
+      "name": "Jira",
+      "aliases": [],
+      "category": "Collaboration",
+      "level": "hands_on_project",
+      "evidence": "in_bullets",
+      "used_in": [
+        "Cisco Enterprise Project"
+      ]
+    },
+    {
+      "name": "Bitbucket",
+      "aliases": [],
+      "category": "Collaboration",
+      "level": "hands_on_project",
+      "evidence": "in_bullets",
+      "used_in": [
+        "Cisco Enterprise Project"
+      ]
+    },
+    {
+      "name": "WER/CER evaluation",
+      "aliases": [
+        "WER",
+        "CER",
+        "word error rate",
+        "character error rate"
+      ],
+      "category": "Speech / DL",
+      "level": "hands_on_project",
+      "evidence": "in_bullets",
+      "used_in": [
+        "Speech-to-IPA"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Speech-to-IPA",
+      "type": "company",
+      "organization": "Terralogic Company",
+      "role": "Software Engineer 1",
+      "period": "April 2025 - Present",
+      "context": "AI R&D Initiative (Speech-to-IPA Product)",
+      "tech_stack": [
+        "PyTorch",
+        "wav2vec2",
+        "Flask",
+        "Next.js"
+      ],
+      "verified_facts": [
+        "Developed the AI core of an end-to-end Speech-to-IPA pronunciation correction system, awarded Second Prize in a company-wide AI competition",
+        "Fine-tuned a wav2vec2 model on a self-collected dataset of 10,000 audio-text pairs, reaching 1.7% WER and 1.55% CER on a held-out validation set",
+        "Served the model through a Flask backend and Next.js frontend (built by teammates), running local inference at ~1-2 s end-to-end latency in customer demos"
+      ],
+      "confirmed_extra_facts": [
+        "Scope of my work: I built the AI model (data collection, fine-tuning, evaluation); the backend and web were built by teammates",
+        "Training log epoch 10: validation WER 0.0170, CER 0.0155",
+        "Used internally only"
+      ],
+      "context_notes": [
+        "Problem: Vietnamese learners are weak at speaking, so the system helps them improve pronunciation",
+        "Reason for fine-tuning: most available models do speech-to-text, not speech-to-IPA",
+        "Challenges: new to speech processing; noise; validating accuracy",
+        "Output: the model returns the incorrect IPA and gives feedback to the user",
+        "Interview story: a quick test with one real user speaking one sentence gave lower results than the validation WER/CER, which points to domain shift; next step is a multi-speaker real-voice test set. This is an informal observation, not a measured metric."
+      ],
+      "unresolved": [
+        "Giả định: 'held-out validation set' tách từ chính 10,000 cặp. Chưa xác nhận có tách theo người nói (speaker-independent) hay không."
+      ],
+      "missing_info": [],
+      "claims_not_allowed": [
+        "80% accuracy or 98% accuracy (the 80% came from a single-sentence user test, not a measured metric)",
+        "Built the Flask backend or Next.js frontend",
+        "Independently pioneered the whole system"
+      ]
+    },
+    {
+      "name": "Cisco Enterprise Project",
+      "type": "company",
+      "organization": "Terralogic Company",
+      "role": "Software Engineer 1",
+      "period": "April 2025 - Present",
+      "context": "Core Infrastructure & Automation (Cisco Enterprise Project)",
+      "tech_stack": [
+        "Ansible (YAML)",
+        "pyATS",
+        "pytest",
+        "Bitbucket",
+        "Jira"
+      ],
+      "verified_facts": [
+        "Designed and maintained complex Ansible playbooks (YAML) to automate system configuration and functional validation for enterprise-scale Cisco systems",
+        "Integrated automated regression test suites (pyATS, pytest) into Bitbucket CI pipelines with Jira tracking, replacing manual checks and speeding up validation"
+      ],
+      "confirmed_extra_facts": [
+        "Test frameworks used: pyATS and pytest",
+        "Automated validation is faster than manual checking"
+      ],
+      "context_notes": [
+        "Problem: automate the evaluation workflow",
+        "Reason: Ansible helps structure the workflow so it is easier to control",
+        "Challenges: new domain knowledge, following Bitbucket workflow and sprints, reporting to the PM",
+        "Output: improved client communication, learned to run automation with Ansible"
+      ],
+      "unresolved": [],
+      "missing_info": [],
+      "claims_not_allowed": [
+        "Specific speedup numbers or improved infrastructure stability"
+      ]
+    },
+    {
+      "name": "Sign Language Recognition",
+      "type": "company",
+      "organization": "TMA Solution Lab 6",
+      "role": "AI Engineer Intern",
+      "period": "August 2024 - November 2024",
+      "context": "Internship",
+      "tech_stack": [
+        "PyTorch",
+        "CNN1D",
+        "Transformer",
+        "Mediapipe",
+        "OpenCV",
+        "ONNX",
+        "FastAPI"
+      ],
+      "verified_facts": [
+        "Developed a sign language recognition model (Australian Sign Language dataset) using CNN1D + Transformer, achieving 94% validation accuracy (validated via F1-score, Precision, Recall)",
+        "Preprocessed data with Mediapipe and OpenCV, extracting 543 landmark points and applying Z-score normalization",
+        "Improved model robustness through K-fold cross-validation, Focal Loss, and Affine Data Augmentation",
+        "Deployed the model via a FastAPI service and converted PyTorch models to ONNX for mobile deployment"
+      ],
+      "confirmed_extra_facts": [
+        "Project was an MVP, waiting for customers"
+      ],
+      "context_notes": [
+        "Problem: an app that helps deaf people communicate more easily with others",
+        "Reason: there was no existing model for this problem",
+        "Challenges: heavy data processing, training the model, building the API and ONNX for serving",
+        "Output: ran smoothly on the backend and was integrated into mobile"
+      ],
+      "unresolved": [],
+      "missing_info": [
+        "Số lượng class/ký hiệu và số mẫu của dataset"
+      ],
+      "claims_not_allowed": [
+        "Production users or customer adoption"
+      ]
+    },
+    {
+      "name": "DevJobCopilot",
+      "type": "personal",
+      "organization": null,
+      "role": null,
+      "period": "Jul 2026 - Present",
+      "context": "Personal project, deployed",
+      "tech_stack": [
+        "Groq (Llama-3.3)",
+        "Pydantic",
+        "Hugging Face",
+        "FastAPI",
+        "PostgreSQL",
+        "Docker Compose",
+        "Render",
+        "Vercel",
+        "Neon"
+      ],
+      "verified_facts": [
+        "Engineered a retrieval-based AI matching engine that scores CV-JD fit across 4 dimensions (skills, projects, work experience, education): Groq (Llama-3.3) extracts structured fields into Pydantic-enforced JSON, and BAAI/bge-m3 embeddings with cosine similarity produce the final scores",
+        "Designed distinct preprocessing strategies for JD vs. CV inputs — extracting structured fields to minimize token usage for large JD volumes, while parallelizing CV section-processing (skills, projects, work experience, education) to prioritize low latency and deterministic accuracy",
+        "Iterated scoring architecture from pure LLM-based evaluation to embedding-based cosine similarity between JD and CV vectors, improving scalability and consistency",
+        "Built scalable REST APIs with FastAPI and PostgreSQL, containerized with Docker Compose, and deployed via Render/Vercel/Neon"
+      ],
+      "confirmed_extra_facts": [
+        "The 4 dimensions are: projects, skills, education, work experience",
+        "The final score comes from cosine similarity; the LLM is used for structured extraction",
+        "Embedding model: BAAI/bge-m3 (Hugging Face)",
+        "Retrieval of CV/JD information is implemented; no LLM generation step yet",
+        "Only I use it"
+      ],
+      "context_notes": [
+        "Problem: understand the CV, find suitable jobs and score them",
+        "Reason: structured output to get the 4 dimensions reliably; cosine similarity for scoring",
+        "Challenges: deterministic behavior, evaluation to improve the workflow",
+        "Output: deployed, and I keep improving it"
+      ],
+      "unresolved": [],
+      "missing_info": [
+        "Có số liệu trước/sau khi chuyển sang cosine (consistency) không?"
+      ],
+      "planned_features": [
+        "LLM generation step (explain gaps from retrieved CV evidence)",
+        "Further new features (add to CV only once finished and demoable)"
+      ],
+      "claims_not_allowed": [
+        "LLM generates gap analysis or explanations",
+        "LLM computes the final match score (score is cosine similarity)",
+        "Describing the system as full RAG until a generation step exists",
+        "Any planned feature as completed"
+      ]
+    }
+  ],
+  "side_projects_not_on_cv": [
+    {
+      "name": "End-to-end MLOps Workflow (Image Error Detection)",
+      "type": "personal",
+      "tech_stack": [
+        "MLflow",
+        "DVC",
+        "Airflow",
+        "GitHub Actions"
+      ],
+      "confirmed_extra_facts": [
+        "Built an end-to-end workflow for detecting mistakes in images, using MLflow, DVC, Airflow and GitHub Actions"
+      ],
+      "missing_info": [
+        "Chi tiết (dataset, vai trò từng công cụ, kết quả) chưa có. Chưa đưa vào CV vì không cùng hướng AI Agent."
+      ]
+    },
+    {
+      "name": "Email News Agent (LangGraph)",
+      "type": "personal",
+      "tech_stack": [
+        "LangGraph"
+      ],
+      "confirmed_extra_facts": [
+        "Built an agent with LangGraph that sends news to email"
+      ],
+      "missing_info": [
+        "Chi tiết (node/tool, state, lịch chạy, deploy) chưa có. Có thể đưa vào CV nếu bổ sung được 2-3 bullet có chiều sâu."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "school": "Ton Duc Thang University (TDTU)",
+      "degree": "Bachelor of Computer Science",
+      "gpa": "7.3/10",
+      "period": "September 2020 - September 2025",
+      "coursework": [
+        "Machine Learning",
+        "Computer Vision",
+        "Natural Language Processing"
+      ],
+      "honors": [
+        "Second prize for students researching integration with Computer Vision at Ton Duc Thang University (2021 - 2022)"
+      ]
+    }
+  ],
+  "certifications": [
+    {
+      "name": "IELTS",
+      "issuer": "IDP",
+      "score": 5.5,
+      "date": "September 2024",
+      "verified_fact": "IELTS 5.5 — IDP, September 2024"
+    }
+  ],
+  "languages": [
+    {
+      "language": "Vietnamese",
+      "level": "Native"
+    },
+    {
+      "language": "English",
+      "level": "IELTS 5.5"
+    }
+  ]
+}

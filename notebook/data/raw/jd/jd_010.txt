@@ -1,0 +1,29 @@
+Mô tả công việc
+Develop GenAI-based solutions, including LLM applications, Agentic AI workflows, and RAG pipelines. 
+Design and implement large-scale AI solutions on AWS, especially multi-agent chatbot architectures. 
+Analyze and process unstructured data, ensuring high reliability, robust exception handling, and observability. 
+Implement and maintain simple ETL processes, data transformations, data flows, and service APIs. 
+Build and deploy production-ready AI services/applications (performance, stability, monitoring, maintainability). 
+Collaborate in interdisciplinary, cross-functional teams following Agile methodologies. 
+Contribute to code quality via clean architecture, testing practices, and documentation. 
+Yêu cầu công việc
+3+ years of experience building and shipping AI/ML and production LLM/RAG systems.
+Proficient in Python: asynchronous programming (asyncio), multiprocessing, and OOP design.
+Clear understanding of LLMs, embeddings, vector search, and retrieval strategies.
+Practical hands-on experience with AWS services: Bedrock, Lambda, Fargate, S3, and DynamoDB.
+Working knowledge of both relational (SQL) and NoSQL databases.
+Familiarity with Git workflows, CI/CD, and production deployment practices.
+Good algorithmic problem-solving skills, sense of ownership, and a product mindset.
+Good English communication skills (written and verbal) for technical collaboration.
+Nice-to-Have  
+
+Exposure to LLM evaluation frameworks (e.g., Ragas, TruLens, DeepEval).
+Familiarity with LLMOps, tracing, and observability tools (e.g., Langfuse, LangSmith, OpenTelemetry).
+Experience with agent orchestration frameworks (e.g., LangGraph, CrewAI, AutoGen).
+Tại sao bạn sẽ yêu thích làm việc tại đây
+FPT Care insurance plan tailored for FPT employees 
+Attractive annual summer vacation allowance 
+Sponsored training courses for personal growth and up to 100% coverage for certification costs 
+Global and inclusive workplace with monthly cross-cultural events 
+International exposure and career growth across global locations 
+Work-life balance benefits with a flexible leave policy and annual health check-ups to support employee well-being  

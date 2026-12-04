@@ -1,0 +1,28 @@
+{
+  "id": "jd_017",
+  "title": "AI/ML Engineer (Insights & Personalization)",
+  "company": "GoTyme / TymeX",
+  "url": "https://itviec.com/viec-lam-it/senior-ai-ml-engineer-agentic-ai-gotymex-0501?lab_feature=preview_jd_page",
+  "collected": "2026-12-01",
+
+  "label": 0,
+  "label_reason": "Strong keyword overlap across both traditional ML (Python, PyTorch, Docker, CI/CD) and modern LLM/Agent workflows (agent frameworks, tool calling, prompt design, context management, MCP servers, automated evaluations). However, it is a senior/staff-level banking role requiring 7+ years of hands-on ML engineering experience, mentoring junior engineers, and extensive production MLOps and big-data infrastructure (MLflow, Kubeflow, Airflow, Kubernetes, Spark, Kafka, cloud data warehouses, drift detection, A/B testing), alongside tabular fintech modeling (credit scoring, fraud detection). Far beyond ~2 years of experience where MCP/agents are at a side-project or internal tool level. Too senior and heavy on enterprise MLOps/data engineering. Would not apply.",
+  "unsure": false,
+
+  "group": "trap",
+  "required_years": 7,
+  "language": "en",
+  "split": "tune",
+  "must_have_skills": [
+    "Machine Learning Engineering (7+ years)",
+    "Python",
+    "Core ML libraries (TensorFlow, PyTorch, Scikit-learn, XGBoost)",
+    "Algorithms, data structures & distributed computing",
+    "LLM agent frameworks, tool calling, prompt design & context management",
+    "MCP servers & secure tool integration (auth, sensitive-data protection)",
+    "MLOps tools (MLflow, Kubeflow, Airflow, Docker, Kubernetes, CI/CD)",
+    "Data engineering stacks (Spark, Kafka, BigQuery/Redshift)",
+    "Model monitoring, versioning, observability & drift detection",
+    "Automated AI evaluations (quality, reliability, latency, cost)"
+  ]
+}
