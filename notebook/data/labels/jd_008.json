@@ -14,12 +14,8 @@
   "language": "en",
   "split": "tune",
   "must_have_skills": [
-    "Python", "Java", "C++",
-    "Machine learning algorithms",
-    "TensorFlow", "PyTorch",
-    "Pandas", "NumPy",
-    "Cloud platforms (AWS, Azure, GCP)",
-    "MLOps",
-    "Git"
+    "Python", "Java", "C++", "machine learning", "TensorFlow",
+    "PyTorch", "Pandas", "NumPy", "AWS", "Azure", "GCP",
+    "MLOps", "Git"
   ]
 }

@@ -14,12 +14,8 @@
   "language": "en",
   "split": "tune",
   "must_have_skills": [
-    "English communication (fluent)",
-    "Production AI, search, or backend development (1+ years)",
-    "LLM fundamentals (chat vs completion, roles, tokens/context, structured JSON prompts)",
-    "RAG pipelines & vector retrieval (BM25, dense embeddings, HNSW/IVF)",
-    "Grounded answers (citations, abstention)",
-    "Agent loops (Plan-Act-Observe-Iterate) & tool/function calling (typed contracts)",
-    "Computer Science fundamentals"
+    "LLM", "structured output", "JSON", "RAG", "vector retrieval",
+    "BM25", "embeddings", "HNSW", "IVF", "AI agents",
+    "tool calling", "function calling"
   ]
 }
