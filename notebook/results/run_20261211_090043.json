@@ -1,0 +1,355 @@
+{
+  "time": "2026-12-11T09:00:43",
+  "config": {
+    "rrf_k": 10,
+    "weights": "equal",
+    "max_year_gap": 2,
+    "cv_years": 1.5
+  },
+  "metrics": {
+    "Dense only": {
+      "P@5": 0.2,
+      "R@5": 0.091,
+      "nDCG@5": 0.146
+    },
+    "Sparse only": {
+      "P@5": 0.6,
+      "R@5": 0.273,
+      "nDCG@5": 0.497
+    },
+    "RRF (k=5)": {
+      "P@5": 0.4,
+      "R@5": 0.182,
+      "nDCG@5": 0.327
+    },
+    "RRF (k=10)": {
+      "P@5": 0.4,
+      "R@5": 0.182,
+      "nDCG@5": 0.41
+    },
+    "Z-fuse": {
+      "P@5": 0.4,
+      "R@5": 0.182,
+      "nDCG@5": 0.327
+    },
+    "Cross-encoder": {
+      "P@5": 0.6,
+      "R@5": 0.273,
+      "nDCG@5": 0.404
+    },
+    "RRF + CE": {
+      "P@5": 0.4,
+      "R@5": 0.182,
+      "nDCG@5": 0.396
+    }
+  },
+  "rankings": {
+    "Dense only": [
+      "jd_013",
+      "jd_014",
+      "jd_017",
+      "jd_009",
+      "jd_015",
+      "jd_012",
+      "jd_008",
+      "jd_011",
+      "jd_010",
+      "jd_007",
+      "jd_021",
+      "jd_022",
+      "jd_002",
+      "jd_018",
+      "jd_004",
+      "jd_005",
+      "jd_003",
+      "jd_001",
+      "jd_016",
+      "jd_019",
+      "jd_020",
+      "jd_006"
+    ],
+    "Sparse only": [
+      "jd_012",
+      "jd_009",
+      "jd_007",
+      "jd_015",
+      "jd_014",
+      "jd_002",
+      "jd_010",
+      "jd_017",
+      "jd_022",
+      "jd_013",
+      "jd_016",
+      "jd_011",
+      "jd_018",
+      "jd_008",
+      "jd_021",
+      "jd_019",
+      "jd_020",
+      "jd_005",
+      "jd_001",
+      "jd_003",
+      "jd_004",
+      "jd_006"
+    ],
+    "RRF (k=5)": [
+      "jd_012",
+      "jd_009",
+      "jd_014",
+      "jd_013",
+      "jd_015",
+      "jd_017",
+      "jd_007",
+      "jd_010",
+      "jd_002",
+      "jd_008",
+      "jd_011",
+      "jd_022",
+      "jd_021",
+      "jd_018",
+      "jd_016",
+      "jd_005",
+      "jd_004",
+      "jd_019",
+      "jd_003",
+      "jd_001",
+      "jd_020",
+      "jd_006"
+    ],
+    "RRF (k=10)": [
+      "jd_009",
+      "jd_012",
+      "jd_014",
+      "jd_013",
+      "jd_015",
+      "jd_017",
+      "jd_007",
+      "jd_010",
+      "jd_002",
+      "jd_011",
+      "jd_008",
+      "jd_022",
+      "jd_021",
+      "jd_018",
+      "jd_016",
+      "jd_005",
+      "jd_004",
+      "jd_019",
+      "jd_003",
+      "jd_001",
+      "jd_020",
+      "jd_006"
+    ],
+    "Z-fuse": [
+      "jd_012",
+      "jd_009",
+      "jd_015",
+      "jd_014",
+      "jd_017",
+      "jd_007",
+      "jd_013",
+      "jd_010",
+      "jd_008",
+      "jd_002",
+      "jd_011",
+      "jd_022",
+      "jd_021",
+      "jd_018",
+      "jd_016",
+      "jd_005",
+      "jd_004",
+      "jd_003",
+      "jd_001",
+      "jd_019",
+      "jd_020",
+      "jd_006"
+    ],
+    "Cross-encoder": [
+      "jd_013",
+      "jd_009",
+      "jd_015",
+      "jd_008",
+      "jd_012",
+      "jd_018",
+      "jd_014",
+      "jd_021",
+      "jd_017",
+      "jd_007",
+      "jd_011",
+      "jd_022",
+      "jd_010",
+      "jd_005",
+      "jd_001",
+      "jd_002",
+      "jd_004",
+      "jd_016",
+      "jd_020",
+      "jd_019",
+      "jd_003",
+      "jd_006"
+    ],
+    "RRF + CE": [
+      "jd_009",
+      "jd_013",
+      "jd_012",
+      "jd_015",
+      "jd_014",
+      "jd_017",
+      "jd_007",
+      "jd_008",
+      "jd_010",
+      "jd_011",
+      "jd_018",
+      "jd_002",
+      "jd_022",
+      "jd_021",
+      "jd_016",
+      "jd_005",
+      "jd_001",
+      "jd_004",
+      "jd_019",
+      "jd_020",
+      "jd_003",
+      "jd_006"
+    ]
+  },
+  "scores": {
+    "jd_001": {
+      "dense": 0.6666943430900574,
+      "sparse": 0.013158866204321384,
+      "ce": 0.42083457112312317
+    },
+    "jd_002": {
+      "dense": 0.7071222066879272,
+      "sparse": 0.09166823327541351,
+      "ce": 0.2932431101799011
+    },
+    "jd_003": {
+      "dense": 0.6726856231689453,
+      "sparse": 0.010033299215137959,
+      "ce": 0.009615816175937653
+    },
+    "jd_004": {
+      "dense": 0.6833142042160034,
+      "sparse": 0.00914399977773428,
+      "ce": 0.2497592568397522
+    },
+    "jd_005": {
+      "dense": 0.6802575588226318,
+      "sparse": 0.01467905193567276,
+      "ce": 0.42133957147598267
+    },
+    "jd_006": {
+      "dense": 0.6083754897117615,
+      "sparse": 0.0027901134453713894,
+      "ce": 0.00502530112862587
+    },
+    "jd_007": {
+      "dense": 0.7233089208602905,
+      "sparse": 0.1263922154903412,
+      "ce": 0.6948727965354919
+    },
+    "jd_008": {
+      "dense": 0.7546273469924927,
+      "sparse": 0.044755976647138596,
+      "ce": 0.9062126874923706
+    },
+    "jd_009": {
+      "dense": 0.7595179080963135,
+      "sparse": 0.13619592785835266,
+      "ce": 0.9169884920120239
+    },
+    "jd_010": {
+      "dense": 0.7422776222229004,
+      "sparse": 0.0888601690530777,
+      "ce": 0.49450331926345825
+    },
+    "jd_011": {
+      "dense": 0.7447007894515991,
+      "sparse": 0.04811786115169525,
+      "ce": 0.6588025689125061
+    },
+    "jd_012": {
+      "dense": 0.7547097206115723,
+      "sparse": 0.20551300048828125,
+      "ce": 0.9056398868560791
+    },
+    "jd_013": {
+      "dense": 0.7774204015731812,
+      "sparse": 0.06693309545516968,
+      "ce": 0.9229581356048584
+    },
+    "jd_014": {
+      "dense": 0.7704381942749023,
+      "sparse": 0.09393326938152313,
+      "ce": 0.8399742841720581
+    },
+    "jd_015": {
+      "dense": 0.7556521892547607,
+      "sparse": 0.1220511794090271,
+      "ce": 0.9104608297348022
+    },
+    "jd_016": {
+      "dense": 0.6638936996459961,
+      "sparse": 0.05795906111598015,
+      "ce": 0.10333877056837082
+    },
+    "jd_017": {
+      "dense": 0.7646470069885254,
+      "sparse": 0.08527541905641556,
+      "ce": 0.6999746561050415
+    },
+    "jd_018": {
+      "dense": 0.6874573230743408,
+      "sparse": 0.04699263721704483,
+      "ce": 0.8678425550460815
+    },
+    "jd_019": {
+      "dense": 0.6343991756439209,
+      "sparse": 0.03546898812055588,
+      "ce": 0.02235380932688713
+    },
+    "jd_020": {
+      "dense": 0.6307921409606934,
+      "sparse": 0.0322653092443943,
+      "ce": 0.0251576267182827
+    },
+    "jd_021": {
+      "dense": 0.7195690870285034,
+      "sparse": 0.04355620592832565,
+      "ce": 0.761538028717041
+    },
+    "jd_022": {
+      "dense": 0.7171633839607239,
+      "sparse": 0.06738625466823578,
+      "ce": 0.6066992878913879
+    }
+  },
+  "texts": {
+    "cv_dense": "Target Role: AI Agent Engineer, AI Engineer\nSummary: AI Engineer with hands-on experience across the AI stack — from computer vision (CNN, landmark detection, ONNX inference) and speech (wav2vec2 fine-tuning) to LLM-powered applications (structured extraction, embedding-based matching). Proficient in Python and PyTorch, with foundational MLOps experience (Docker, CI/CD) and a track record of taking models from prototype to deployed, functional products.\nCore Skills: PyTorch, OpenCV, Mediapipe, ONNX, CNN/Transformer architectures, wav2vec2, Hugging Face, LangGraph, RAG, Groq/LLM APIs, Pydantic, Embedding-based cosine similarity, Python, FastAPI, Flask, Next.js, PostgreSQL, Docker, Docker Compose, REST APIs, Render/Vercel/Neon, MLflow, DVC, Airflow, GitHub Actions, Ansible (YAML), CI/CD, pyATS, pytest, Git, Jira, Bitbucket, WER/CER evaluation\nExperience and Projects: Speech-to-IPA: Developed the AI core of an end-to-end Speech-to-IPA pronunciation correction system, awarded Second Prize in a company-wide AI competition Fine-tuned a wav2vec2 model on a self-collected dataset of 10,000 audio-text pairs, reaching 1.7% WER and 1.55% CER on a held-out validation set Served the model through a Flask backend and Next.js frontend (built by teammates), running local inference at ~1-2 s end-to-end latency in customer demos | Cisco Enterprise Project: Designed and maintained complex Ansible playbooks (YAML) to automate system configuration and functional validation for enterprise-scale Cisco systems Integrated automated regression test suites (pyATS, pytest) into Bitbucket CI pipelines with Jira tracking, replacing manual checks and speeding up validation | Sign Language Recognition: Developed a sign language recognition model (Australian Sign Language dataset) using CNN1D + Transformer, achieving 94% validation accuracy (validated via F1-score, Precision, Recall) Preprocessed data with Mediapipe and OpenCV, extracting 543 landmark points and applying Z-score normalization Improved model robustness through K-fold cross-validation, Focal Loss, and Affine Data Augmentation Deployed the model via a FastAPI service and converted PyTorch models to ONNX for mobile deployment | DevJobCopilot: Engineered a retrieval-based AI matching engine that scores CV-JD fit across 4 dimensions (skills, projects, work experience, education): Groq (Llama-3.3) extracts structured fields into Pydantic-enforced JSON, and BAAI/bge-m3 embeddings with cosine similarity produce the final scores Designed distinct preprocessing strategies for JD vs. CV inputs — extracting structured fields to minimize token usage for large JD volumes, while parallelizing CV section-processing (skills, projects, work experience, education) to prioritize low latency and deterministic accuracy Iterated scoring architecture from pure LLM-based evaluation to embedding-based cosine similarity between JD and CV vectors, improving scalability and consistency Built scalable REST APIs with FastAPI and PostgreSQL, containerized with Docker Compose, and deployed via Render/Vercel/Neon | End-to-end MLOps Workflow (Image Error Detection): Built an end-to-end workflow for detecting mistakes in images, using MLflow, DVC, Airflow and GitHub Actions | Email News Agent (LangGraph): Built an agent with LangGraph that sends news to email\nEducation: Bachelor of Computer Science",
+    "jd_dense": {
+      "jd_001": "Job Title: MLOps Engineer (ml_infra).\nRequired Skills: Java, Python, Algorithms and Data Structures, Analytics and Problem Solving.\nPreferred Skills: LLMs, AI Coding Assistants, Online Advertising Technology, Real-Time Bidding (RTB).\nResponsibilities: Plan, design and develop components in the data pipeline to enable various machine learning models in production. Work closely with Data Scientists and Research Scientists to translate the state-of-the-art to production systems. Develop metrics to measure the outcome/impact of your introduced solutions. Investigate the existing pipeline, identify bottlenecks and optimize the throughput and latency of ML components. Evaluate and identify new technologies for implementation. Communicate with our business and technical teams to understand the analytics requirements.\nRequirements: Strong knowledge of Java, Python. Strong knowledge of algorithms and data structures. Strong in analytics and problem solving technique. At least 1 year working experience as ML/Data/Software Engineer or equivalent. Understanding of online advertising technology and RTB is a strong plus. Willingness to learn and able to pick up new technology or new concepts fast. Able to work independently as well as in collaborative mode with minimum supervision. Familiarity with using LLMs and AI coding assistants for development is a plus. Reasonable communication in written and spoken English.",
+      "jd_002": "Job Title: Software Engineer AI-Native (backend).\nRequired Skills: Python, Go, C/C++, Java, Git, Machine Learning fundamentals.\nPreferred Skills: Rust, LLM APIs, Prompt Engineering, RAG, CI/CD pipelines, Docker, Linux environments, Open-source contributions.\nResponsibilities: Design, implement, and maintain features for our BOM generation and SCA scanning engines Build and improve data pipelines that ingest package registry, vulnerability, and license data at scale Write clean, well-tested code and participate in code reviews with senior engineers Investigate detection accuracy issues and continuously improve scan quality Collaborate with QA, product, and other engineering teams across the SCA platform\nRequirements: Bachelor's degree in Computer Science, Software Engineering, Information Technology or related field 1-3+ years of professional experience Solid foundation in data structures, algorithms, and at least one systems or backend language (Python, Go, C/C++, Java, or Rust) Hands‑on experience using AI coding tools (Claude Code, Copilot, Cursor, ChatGPT, or similar) on actual projects Fundamentals in machine learning and data processing: understanding of core ML concepts (classification, embeddings, evaluation metrics) and comfort working with data: parsing, transforming, and analyzing structured/unstructured datasets Familiarity with Git and collaborative development workflows Ability to read and communicate in English (written and verbal) Curiosity, ownership, and a habit of verifying; especially the output of AI tools",
+      "jd_003": "Job Title: Junior Data Scientist (data_science).\nRequired Skills: Python, pandas, NumPy, SQL, XGBoost, LightGBM, Regression, Feature engineering, A/B testing.\nPreferred Skills: Time-series forecasting, Optimization (LP/MIP), Causal inference, Ad‑tech data, E‑commerce data.\nResponsibilities: Analyze and improve the inputs that feed the platform's AI models and decision rules (e.g. conversion, ROAS and spend signals). Turn model outputs into decision parameters such as thresholds, budget caps and priorities, and use sensitivity analysis to show how robust they are. Implement and test decision rules on the automation platform, making sure every case is covered, with no overlaps and with boundary values handled. Build backtests on historical campaign data to validate parameters and rules before release. Design and analyze A/B tests (control vs. new logic) with success criteria and sample sizes set before the test starts. Support rollout and rollback of new logic, monitor rule and model performance in production, and investigate drift, bugs and overrides. Analyze automation logs and campaign data to find where current logic underperforms. Partner with Data Engineering and Content teams.\nRequirements: Bachelor's degree in Mathematics & Computer Science, Applied Mathematics, Statistics, Computer Science or Data Science. Solid probability, statistics and discrete mathematics. Hypothesis testing, sampling, regression, A/B test design, and telling correlation from causation. Fresh graduates with at least 6 months of experience (internships count) in data science, ML or data analytics. Strong ML projects, a research thesis or Kaggle results are a plus. Understanding of supervised learning (regression, tree-based models such as XGBoost/LightGBM), feature engineering and model evaluation. Programming: Python (pandas, NumPy) and SQL for data analysis. Time-series forecasting, optimization (LP/MIP), causal inference, or experience with ad-tech or e-commerce data are nice to have.",
+      "jd_004": "Role Category: data_engineering.\nRequired Skills: Excel, Data-processing tools, ChatGPT, Claude, Gemini.\nPreferred Skills: Data quality, Content moderation, Compliance, Content operations, AI data, Annotation.\nResponsibilities: For large-model training and evaluation scenarios, participate in formulating and continuously iterating data quality standards, judgment rules, and acceptance criteria. Review and assess data outputs against quality standards, identify issues, and close the loop on corrections to ensure accuracy and consistency. Participate deeply in the assessment and discussion of complex, ambiguous, and edge cases, turning findings into reusable judgment rules and knowledge assets. Track quality performance, identify root causes, and drive improvements in production processes and execution. Collaborate with production, product, algorithm, strategy, and other teams to align quality standards and connect the “standards—production—acceptance—feedback” loop.\nRequirements: Bachelor's degree Excellent English listening, speaking, reading, and writing skills, including accurate comprehension of English video and text. IELTS 7.5, TOEFL 105, or equivalent Familiarity with Excel and other common data-processing tools Clear logic and strong structured decomposition, abstraction, synthesis, judgment, and communication skills. Detail-oriented, with an independent view of what constitutes high-quality data Deep experience with mainstream foundation-model products such as ChatGPT, Claude, Gemini and a basic understanding of AI capability boundaries",
+      "jd_005": "Role Category: backend.\nRequired Skills: Python, .NET, Java, Spring Boot, Git, Design Patterns, AI development tools.\nResponsibilities: Gather and validate business and technical requirements with customers and internal stakeholders. Plan and prioritize assigned work to meet delivery timelines and commitments. Design, build, test, deploy, and maintain reliable technical solutions that meet business and quality requirements. Identify issues early, troubleshoot technical challenges, and propose practical solutions. Monitor production systems, troubleshoot incidents, resolve technical issues, and contribute to continuous improvement. Maintain technical documentation, participate in code reviews, and share knowledge with the team.\nRequirements: At least 3 months of internship experience in Software Engineering, Web Development, or a related technical role. Communicate technical concepts effectively to internal teams and external stakeholders in both spoken and written English. Experience in at least one backend stack: Python / .NET or Java (Spring Boot or similar) with the ability to learn new technologies quickly. Using modern AI development tools to support software development and debugging. Familiar with Git, coding best practices, and design patterns. Demonstrate strong analytical and troubleshooting skills with ownership of assigned work.",
+      "jd_006": "Job Title: Decision Scientist (data_science).\nRequired Skills: Python, Snowflake, SQL.\nResponsibilities: Own the commercial performance (profit margin, order volume) of an assigned product portfolio on Meta. Analyze performance data and automation logs to identify where current decision logic underperforms, and draw sound conclusions from limited, noisy data. Design and refine automated decision rules, covering conditions, thresholds, priorities and edge cases. Validate every rule before release through backtesting, worked examples and conflict checks against existing logic. Design controlled experiments for new rules and new Meta capabilities, with success criteria defined upfront. Monitor rules after release, decide whether to keep or roll back, and step in on cases the automation does not yet cover. Partner with Data Science, Data Engineering and Content teams. Build hands-on expertise in Meta Ads and our automation platform, mentored by senior Meta experts.\nRequirements: Education: Bachelor's degree in Mathematics & Computer Science, Computer Science, IT, Data Science, Applied Mathematics or Statistics, from a technical university (e.g. HUST, VNU-UET, VNU-HCMUS, HCMUT, UIT) or an overseas technical program. Good degree classification or above. Math foundation: Strong foundation in Discrete Mathematics and Probability & Statistics. A math or informatics olympiad, ICPC or research award is a strong plus. Experience: Fresh graduate or less than 1 year of work. An internship in data analysis or data science, or a thesis or research project on real data, is a plus. Ways of thinking: You can write logic that covers every case, and you know when a number is too noisy to trust. Tools: Python, Snowflake, SQL.",
+      "jd_007": "Job Title: Join in developing and applying the ML/DL techniques to resolve our client’s business problems such as building chatbot systems, LLM/Prompt, OCR systems, fraud detection systems, facial recognition systems… Join in developing some internal products applying AI models (ml_infra).\nRequired Skills: Python, Java, Tensorflow, Pytorch, Keras, scikit-learn, Pandas, Langchain, LlamaIndex, OpenAI, Gemini, LLM, RAG, Rasa, Dialogflow, Transformer, BERT, LLM/Prompt, OpenCV, Tesseract, Textract (AWS), Google Cloud Vision, PaddleOCR, Linux, GPU server, Google Colab, Jupyter, Git, Docker.\nPreferred Skills: Flask, Django, FastAPI, PostgresSQL, MySQL, MongoDB, Chroma, LanceDB, Qdrant, REST, SOAP, MLflow, DVC, Feature Store, Airflow, CI/CD, Generative AI, Large Language Model, Prompt Engineer, Diffusion model, HuggingFace, Ollama, LlamaCPP.\nResponsibilities: Develop and apply ML/DL techniques to build chatbot systems, LLM/Prompt, OCR, fraud detection, facial recognition, and internal AI products; design and implement RAG systems, chatbot frameworks, and OCR solutions; integrate models with OpenAI, Gemini, and other LLMs; build and maintain data pipelines and model deployment infrastructure; collaborate with cross-functional teams on AI projects; ensure model performance and scalability on GPU servers; document and version code using Git and Docker; support MLOps practices with MLflow, DVC, Airflow, and CI/CD.\nRequirements: At least 2 years of experience working with AI/ML projects as a Data Engineer, Research Engineer, or Software Engineer; programming in Python or Java; experience with Tensorflow, Pytorch, Keras, scikit-learn, Pandas, Langchain, LlamaIndex; experience building agents, workflows, or RAG systems with OpenAI, Gemini, or other LLMs; experience with chatbot frameworks such as Rasa, Dialogflow, Transformer, BERT, LLM/Prompt; familiarity with OCR algorithms or services like OpenCV, Tesseract, Textract, Google Cloud Vision, PaddleOCR; experience with Linux, GPU server, Google Colab, Jupyter, Git, Docker; good English proficiency and communication skills.",
+      "jd_008": "Job Title: AI Engineer (ml_infra).\nRequired Skills: Python, Java, C++, TensorFlow, PyTorch, Pandas, NumPy, AWS, Azure, GCP, Git, MLOps, Machine Learning Algorithms.\nResponsibilities: Develop and optimize AI models for performance, scalability, and accuracy. Integrate AI solutions into existing software systems and platforms. Collaborate with data scientists, software engineers, and product managers to define project scope and requirements. Stay up-to-date with the latest advancements in AI/ML research and technologies. Participate in code reviews, testing, and deployment processes. Document technical specifications, model architectures, and deployment procedures. Troubleshoot and debug AI/ML systems and applications.\nRequirements: Bachelor's or Master's degree in Computer Science, Artificial Intelligence, Machine Learning, Data Science, or a related quantitative field. Proven experience (1+ years) as an AI Engineer, Machine Learning Engineer, or similar role. Strong proficiency in programming languages such as Python, Java, or C++. Solid understanding of machine learning algorithms (e.g., supervised, unsupervised, reinforcement learning) and deep learning frameworks (e.g., TensorFlow, PyTorch). Experience with data manipulation and analysis libraries (e.g., Pandas, NumPy). Familiarity with cloud platforms such as AWS, Azure, or GCP and their AI/ML services. Knowledge of MLOps principles and tools for model deployment and monitoring. Experience with version control systems (e.g., Git). Excellent problem-solving skills and a strong analytical mindset. Ability to work independently and collaboratively in a fast-paced environment. Strong communication and interpersonal skills. Fluency in English (written and spoken).",
+      "jd_009": "Job Title: AI Engineer (ai_application).\nRequired Skills: Python, TypeScript, C#, backend language, LLM APIs, structured outputs, tool calling, evaluation techniques, AWS, Azure, Git, CI/CD, application monitoring, Codex, Claude Code.\nPreferred Skills: Amazon Bedrock, Azure AI Foundry, Anthropic, xAI, retrieval-augmented generation, vector search, Model Context Protocol, multi-step agent orchestration, monitoring production AI features.\nResponsibilities: Build AI-powered features and agentic workflows that use structured outputs, call tools, and integrate with existing APIs and data sources. Prototype and compare models, prompts, and workflows against task accuracy, latency, and cost. Document the results so the team can make informed implementation decisions. Build evaluation datasets and automated checks for model outputs and agent behavior. Handle invalid outputs, tool failures, and cases that require human review. Deploy and maintain AI services on AWS or Azure. Contribute to CI/CD pipelines, application monitoring, and production troubleshooting. Use coding agents to explore codebases, implement changes, and write tests. Review generated code for correctness, security, and maintainability. Collaborate with product and engineering teams to clarify requirements, share progress, and improve features based on user feedback and production data.\nRequirements: Hands-on software engineering experience in Python, TypeScript, C#, or another backend language, including building APIs and integrating external services. Experience building at least one LLM-powered application or agentic workflow. Ability to explain what you implemented, how you tested it, and how you handled failures. Familiarity with LLM APIs, structured outputs, tool calling, and evaluation techniques. Experience deploying or supporting applications on AWS or Azure, with familiarity with Git, CI/CD, and application monitoring. Practical experience using Codex, Claude Code, or a comparable coding agent. Ability to scope a task, review the resulting changes, and verify the outcome. Ability to communicate technical decisions and work effectively with engineering and product teams in English.",
+      "jd_010": "Job Title: Develop GenAI-based solutions, including LLM applications, Agentic AI workflows, and RAG pipelines. (ml_infra).\nRequired Skills: Python, asyncio, multiprocessing, OOP design, LLMs, embeddings, vector search, retrieval strategies, AWS Bedrock, AWS Lambda, AWS Fargate, AWS S3, AWS DynamoDB, SQL, NoSQL databases, Git workflows, CI/CD, production deployment practices.\nPreferred Skills: LLM evaluation frameworks (Ragas, TruLens, DeepEval), LLMOps, tracing, observability tools (Langfuse, LangSmith, OpenTelemetry), agent orchestration frameworks (LangGraph, CrewAI, AutoGen).\nResponsibilities: Design and implement large-scale AI solutions on AWS, including multi-agent chatbot architectures; analyze and process unstructured data with reliability, exception handling, and observability; implement and maintain simple ETL processes, data transformations, data flows, and service APIs; build and deploy production-ready AI services/applications with performance, stability, monitoring, and maintainability; collaborate in interdisciplinary, cross-functional teams following Agile methodologies; contribute to code quality via clean architecture, testing practices, and documentation.\nRequirements: 3+ years of experience building and shipping AI/ML and production LLM/RAG systems; proficient in Python: asynchronous programming (asyncio), multiprocessing, and OOP design; clear understanding of LLMs, embeddings, vector search, and retrieval strategies; practical hands‑on experience with AWS services: Bedrock, Lambda, Fargate, S3, and DynamoDB; working knowledge of both relational (SQL) and NoSQL databases; familiarity with Git workflows, CI/CD, and production deployment practices; good algorithmic problem‑solving skills, sense of ownership, and a product mindset; good English communication skills (written and verbal) for technical collaboration.",
+      "jd_011": "Job Title: GenAI Applications Engineer (ai_application).\nRequired Skills: Python, LangChain, LangGraph, LlamaIndex, vector databases (Qdrant, pgvector, OpenSearch, Milvus), RAG design.\nPreferred Skills: Fine-tuning (LoRA/QLoRA), self-hosted LLMs (vLLM), LLMOps, cloud deployment (AWS/Azure/GCP), Docker, Computer vision, Speech.\nResponsibilities: Build and deploy LLM-based applications: RAG pipelines, multi-agent workflows, tool calling, document processing. Design retrieval (hybrid search, vector databases, reranking) and evaluate quality with clear metrics. Take features from prototype to production: APIs, deployment, monitoring, cost and latency tuning. Work with clients to understand business needs, present results and align technical work with their goals. Collaborate with Solution Architects, Data Scientists and Software Engineers in an Agile team.\nRequirements: 2+ years of hands-on AI/ML engineering experience, including LLM/GenAI applications running in production. Strong Python; experience with frameworks such as LangChain/LangGraph, LlamaIndex or similar. Experience with vector databases (Qdrant, pgvector, OpenSearch, Milvus…) and RAG design. Able to show results: evaluation metrics, users served, latency or cost improvements. Good spoken English for daily work with clients. Bachelor's degree in CS, AI, Data Science or a related field (Master's is a plus).",
+      "jd_012": "Job Title: AI Engineer (ml_infra).\nRequired Skills: Python, TypeScript, JavaScript, SQL, PyTorch, TensorFlow, NumPy, Pandas, LoRA, QLoRA, PEFT, SFT, Qwen, Llama, Mistral, LangGraph, LangChain, CrewAI, OCR, Document Layout Analysis, Information Extraction, GPU, CUDA, quantization, hyperparameter tuning, model evaluation, FastAPI, RESTful APIs, vLLM, PostgreSQL, MySQL, Docker, Git, Linux, CI/CD, GitHub Actions, GitLab CI.\nPreferred Skills: AWS, Microsoft Azure, MLOps, distributed training, Multimodal AI, VLM, RAG, planning, memory, multi-agent orchestration, publications at CORE Rank A/A* conferences, reading AI research papers.\nResponsibilities: Research, develop, train, fine-tune, and deploy AI/ML models. Fine-tune open-source LLMs using LoRA, QLoRA, PEFT, and SFT. Develop OCR, Document Understanding, and Information Extraction solutions. Design and implement AI Agent and Multi-Agent systems for complex workflows. Build and optimize model training, evaluation, and inference pipelines. Research and implement advanced AI techniques from academic papers.\nRequirements: Education: Bachelor's degree/Master’s degree in Data Science, Artificial Intelligence, Computer Science, or a related field. Experience: Minimum 1–2 years of hands-on experience in AI/ML (industry experience). Programming: Python, TypeScript/JavaScript, SQL. ML Frameworks & Libraries: PyTorch, TensorFlow, NumPy, Pandas. AI/Deep Learning: Strong understanding of ML, DL, NLP, and Transformer architectures. LLM Fine-tuning: Hands-on experience with LoRA, QLoRA, PEFT, and SFT on models such as Qwen, Llama, and Mistral. AI Agents & Multi-Agent Systems: LangGraph, LangChain, CrewAI, or equivalent; tool calling, agent orchestration, multi-agent collaboration. Document AI: OCR, Document Layout Analysis, and Information Extraction. Model Optimization: GPU/CUDA, quantization, hyperparameter tuning, model evaluation. Deployment: FastAPI, RESTful APIs, vLLM, or equivalent frameworks. Database: PostgreSQL, MySQL. DevOps: Docker, Git (version control), Linux, CI/CD (GitHub Actions, GitLab CI).",
+      "jd_013": "Job Title: Agentic AI Engineer (ai_application).\nRequired Skills: Python, LLM-powered agent systems, LangGraph, LangChain, CrewAI, AutoGen, tool-calling, function-calling, prompt engineering, OpenAI, Anthropic, Google Vertex AI, model-agnostic abstractions, production-grade systems, distributed systems, async programming, API design.\nPreferred Skills: cybersecurity background, MITRE ATT&CK framework, Sigma rules, detection-as-code, fine-tuning Llama, fine-tuning DeepSeek, fine-tuning Mistral, Neo4j graph database, multi-agent systems, RAG pipelines, vector databases, knowledge retrieval systems.\nResponsibilities: Design and implement autonomous agent architectures for multi‑step reasoning, tool use, memory, and planning in production security workflows; build reliable agent loops with error handling, retry logic, guardrails, and human‑in‑the‑loop approval gates; develop dynamic tool‑calling pipelines; engineer prompt chains and agent reasoning strategies across multiple LLM providers; build and maintain context layer for agents; design evaluation frameworks for reliability, accuracy, and safety; collaborate with security engineers to translate domain expertise into agent behavior; optimize for latency, cost, and token efficiency; support on‑premise deployments using self‑hosted open‑source models;\nRequirements: 4+ years of software engineering experience; 1+ year of hands‑on experience building LLM‑powered agent systems; deep working knowledge of at least one agentic framework (LangGraph, LangChain, CrewAI, AutoGen); experience with tool‑calling / function‑calling patterns; solid understanding of prompt engineering (chain‑of‑thought, ReAct, plan‑and‑execute); experience integrating with multiple LLM providers (OpenAI, Anthropic, Google); ability to build robust, production‑grade systems; strong fundamentals in distributed systems, async programming, and API design",
+      "jd_014": "Job Title: Senior AI Engineer (ml_infra).\nRequired Skills: Python, LLM, Generative AI, RAG, embeddings, vector databases, information retrieval, data grounding, agentic workflows, AI agents, LangChain, LangGraph, LlamaIndex, Semantic Kernel, LLM fundamentals, context windows, tokenization, sampling parameters, model selection, tool calling, model limitations, AI evaluation, error analysis, regression testing, AI deployment, production environments, cloud, containers, CI/CD, monitoring, observability, SQL, NoSQL databases, machine learning fundamentals, model evaluation, bias/variance, data quality, technical documentation, English.\nPreferred Skills: multi-agent systems, MCP, tool-use, computer-use agents, knowledge graphs, semantic layers, hybrid retrieval, multimodal AI, vision, speech, document intelligence, fine-tuning, model optimization, quantization, distillation, self-hosted LLMs, AI security, prompt injection, data leakage, exfiltration, guardrails, AI governance, MLOps, LLMOps, production monitoring, cost optimization, latency optimization, Kubernetes, AWS, Azure, GCP, enterprise environments, regulated environments.\nResponsibilities: Design and develop production-grade LLM-powered applications and AI services. Build and optimize RAG and data-grounding solutions, including vector search, hybrid retrieval, reranking, knowledge graphs, and structured data retrieval. Design and implement agentic systems and workflows, including tool calling, multi-step reasoning, memory, context management, and agent orchestration. Develop evaluation frameworks and regression testing for AI systems, using deterministic evaluations, LLM-as-a-judge, and human-in-the-loop approaches where appropriate. Analyze model outputs, traces, and failure cases to drive evaluation-driven development and continuous improvement. Design AI systems for production reliability, scalability, security, observability, cost, and latency. Implement monitoring and observability for AI applications, including model performance, latency, cost, failures, and potential security risks. Select and evaluate appropriate LLM/model architectures and AI techniques based on business and technical requirements. Apply machine learning and deep learning fundamentals when developing or integrating AI/ML solutions. Collaborate with Product, Data, Software Engineering, and other stakeholders to translate business requirements into scalable AI solutions. Provide technical guidance and mentorship to other engineers and contribute to engineering standards and best practices.\nRequirements: Bachelor’s degree in Computer Science, Software Engineering, Information Technology, or a related field. 6+ years of professional software engineering / AI engineering experience, with significant hands-on experience building AI-powered applications. Strong proficiency in Python and solid software engineering fundamentals, including system design, API development, testing, debugging, and design patterns. Strong hands-on experience with LLMs and Generative AI applications. Practical experience with RAG, embeddings, vector databases, information retrieval, and data grounding techniques. Experience designing and implementing agentic workflows or AI agents. Experience with at least one major AI/LLM framework such as LangChain, LangGraph, LlamaIndex, Semantic Kernel, or equivalent. Understanding of LLM fundamentals, including context windows, tokenization, sampling parameters, model selection, tool calling, and model limitations. Experience building AI evaluation and testing processes, including error analysis and regression testing. Experience deploying and operating AI applications in production environments. Good understanding of cloud, containers, CI/CD, monitoring, and observability. Strong understanding of databases and data processing, including experience with SQL and/or NoSQL databases. Good understanding of machine learning fundamentals, including model evaluation, bias/variance, data quality, and error analysis. Strong problem-solving and technical communication skills. Ability to produce clear technical documentation (architecture, runbooks, handover documents) and communicate effectively in English.",
+      "jd_015": "Role Category: ai_application.\nRequired Skills: Java, microservices, APIs, Docker, CI/CD, distributed systems, LLMs, AI agent architectures.\nPreferred Skills: LangGraph, LangChain, CrewAI, RAG, vector databases, embeddings, retrieval optimization, model training, fine-tuning, inference optimization, open-source AI models, other programming languages, AI coding assistants.\nResponsibilities: Design, build, and deploy production-ready AI agents to solve complex business problems. Research, experiment with, and develop AI solutions from scratch, turning ideas and prototypes into practical, production-ready applications. Integrate AI models, agents, and AI-powered capabilities into existing systems, backend services, and business workflows. Take ownership of the end-to-end AI development lifecycle, from research and architecture design to implementation, evaluation, deployment, and optimization. Build scalable and reliable AI services, optimizing system performance, accuracy, latency, and cost. Explore emerging AI technologies and frameworks to identify new opportunities and improve existing solutions. Collaborate with cross-functional teams to translate business needs into AI solutions and provide technical guidance to other engineers.\nRequirements: Bachelor’s Degree in Computer Science / Information Technology / Software Development or related fields. 6+ years of software engineering experience, with strong backend development and system design skills. Proven experience building AI agents and developing AI solutions from scratch, with the ability to independently research, prototype, and implement solutions beyond basic LLM API integration. Experience integrating AI models, agents, or AI services into existing applications and production systems. Solid understanding of LLMs, AI agent architectures, and related technologies. Working knowledge of Java and the ability to understand or contribute to Java-based codebases. Experience building and deploying production-grade APIs, microservices, or AI applications. Good/Fluent English communication is mandatory. Strong problem-solving skills, technical ownership, and willingness to explore new AI technologies.",
+      "jd_016": "Job Title: LLM Inference & Serving Engineer (ml_infra).\nRequired Skills: Transformer architecture, LLM inference process, GPU computing, memory hierarchy, compute-bound workloads, profiling, LLM inference frameworks (vLLM, SGLang, TensorRT-LLM), Linux, Docker, Git.\nPreferred Skills: CUDA, Triton, custom kernels, C++ proficiency, quantization toolkits (llm-compressor, ModelOpt, AutoAWQ), speculative decoding methods (EAGLE, Medusa, MTP), distributed inference, NCCL, multi-node serving, Kubernetes-based model serving, observability (Prometheus, Grafana), MoE, hybrid attention, linear-attention, streaming/real-time systems.\nResponsibilities: SLO-driven LLM serving: Deploy and operate LLM serving systems (vLLM, SGLang, TensorRT-LLM) tuned for diverse service-level objectives: high throughput, low Time-to-First-Token (TTFT), Time-per-Output-Token (TPOT), and Inter-Token Latency (ITL). Design and run systematic benchmarks of serving configurations — parallelism strategy (TP/PP/EP/DP), batching and scheduling, chunked prefill, prefill/decode disaggregation — across model architectures (dense, MoE, hybrid/linear attention). Profile bottlenecks and translate results into documented, reproducible serving recipes for each model and workload. Speculative decoding: Own the end-to-end speculative decoding pipeline: draft-model data generation and curation, draft model training (e.g. DFlash, DSpark, EAGLE, Medusa, MTP-style heads), and integration into the serving stack. Measure acceptance rate, speedup, and quality impact across workloads to maximize decoding throughput. Quantization: Quantize models using modern methods and formats (e.g. FP8, INT8/INT4, AWQ, GPTQ, SmoothQuant) for weights, activations, and KV cache. Build evaluation and testing workflows to validate accuracy, stability, and performance gains before production rollout. Research & Development: Research and implement KV cache optimizations — compression, eviction, offloading, prefix caching, and reuse — to reduce memory footprint and compute cost. Design and implement custom features in our internal serving framework (built on vLLM/SGLang) to support new model architectures, decoding strategies, and product-specific requirements. Turn research prototypes into maintainable framework features — with tests, benchmarks, and documentation — and keep the internal fork aligned with upstream releases.\nRequirements: Bachelor's or Master's degree in Computer Science, Computer Engineering, AI, or a related field (or equivalent practical experience). Solid understanding of the Transformer architecture and the LLM inference process: prefill vs. decode, attention, KV cache, and autoregressive generation. Fundamentals of GPU computing and performance: memory hierarchy, compute- vs. memory-bound workloads, and basic profiling. Hands-on experience serving or experimenting with at least one LLM inference framework (vLLM, SGLang, TensorRT-LLM, or similar). Comfortable working in Linux environments with Docker; familiarity with Git and reproducible experiment workflows.",
+      "jd_017": "Job Title: AI/ML Engineer (ml_infra).\nRequired Skills: Python, TensorFlow, PyTorch, Scikit-learn, XGBoost, algorithms, data structures, distributed computing, LLM applications, agent frameworks, tool calling, prompt design, context management, Agent to UI, MCP servers, secure tool integration, authentication, authorization, sensitive-data protection, MLOps tools, MLflow, Kubeflow, Airflow, Docker, Kubernetes, CI/CD pipelines, Spark, Kafka, BigQuery, Redshift, model monitoring, versioning, observability, automated evaluations, AI quality, reliability, latency, cost.\nPreferred Skills: AWS, GCP, Azure, Terraform, CloudFormation, secure data handling, regulatory compliance.\nResponsibilities: Design, build, and optimize AI/ML pipelines for real‑time and batch inference; collaborate with data engineers and software developers to integrate models into the banking platform with reliability, monitoring, and version control; research, prototype, and productionize models in credit scoring, fraud detection, transaction classification, personalization, and conversational AI; implement robust model evaluation, A/B testing, and drift detection frameworks; contribute to internal frameworks and libraries to standardize ML development workflows; explore emerging techniques in LLMs, Generative AI, and reinforcement learning; mentor junior engineers and collaborate with product and infrastructure teams for global scale.\nRequirements: 7+ years of hands‑on experience in machine learning engineering, data science, or related software development roles; proven experience deploying and maintaining ML models in production environments (preferably in fintech, e-commerce, or large‑scale consumer products); strong proficiency in Python and core ML libraries (TensorFlow, PyTorch, Scikit‑learn, XGBoost, etc.); solid understanding of algorithms, data structures, and distributed computing concepts; hands‑on experience building LLM applications using agent frameworks, tool calling, prompt design, context management, Agent to UI; experience with MCP servers and secure tool integration, including authentication, authorization and sensitive‑data protection; experience with MLOps tools (MLflow, Kubeflow, Airflow, Docker, Kubernetes, CI/CD pipelines); familiarity with data engineering stacks such as Spark, Kafka, and cloud data warehouses (BigQuery, Redshift); strong understanding of model monitoring, versioning, and observability in live systems; ability to build automated evaluations and monitor AI quality, reliability, latency and cost.",
+      "jd_018": "Role Category: other.\nRequired Skills: Automation Testing, Python, Java, Postman, JMeter, GitHub, GitLab CI, Jenkins, ChatGPT, Copilot, Claude, SQL.\nResponsibilities: Work in Agile teams (Backend, Frontend, POs, PMs) to review requirements and ensure full test coverage Strong with AI understanding and is able to use AI/AI Agents in creating test cases, test scenarios, testing pipelines Design, develop, and maintain automated API test scripts (e.g., using Postman, Python) and support Frontend integration and troubleshooting Perform system performance, load, stress, and scalability benchmarking to evaluate resource utilization and clear bottlenecks under peak traffic. Integrate automated API tests into CI/CD pipelines (Jenkins, Gitlab) and monitor execution results using reporting tools. Write SQL queries for data verification and database testing. Hands-on with AI productivity tools for automation workflows Participate actively in Agile ceremonies, including daily stand-ups, planning, refinement, and demos\nRequirements: 4+ years of experience in automation testing and end-to-end product quality assurance. Proficient in API automation testing (Python, Java, Postman, JMeter) and CI/CD integration (GitHub, GitLab CI, Jenkins). Hands-on experience leveraging AI productivity tools (e.g., ChatGPT, Copilot, Claude) to optimize test workflows. Strong analytical and problem-solving skills, including writing SQL queries for data verification and database testing. Experience in Performance/Security testing.",
+      "jd_019": "Job Title: Senior Software Engineer (backend).\nRequired Skills: Python, Java, PHP, Golang, TypeScript, RESTful API development, Server-side development, Full-stack web technologies.\nPreferred Skills: Agile methodology, Automated testing, Code reviews, Mentoring, English communication.\nResponsibilities: Develop and deploy innovative features for the Employment Operating System; build and maintain web applications using Ruby and other languages; write automated tests for production code; conduct code reviews; mentor junior engineers; collaborate with designers, product managers, and UX specialists to translate requirements into technical solutions\nRequirements: Senior-level Software Development Engineer with 8+ years of experience; strong background in server-side and RESTful API development; proficiency in at least one programming language such as Python, Java, PHP, Golang, or TypeScript; proven experience implementing, maintaining, and deploying full-stack web technologies; strong understanding of best practice software engineering processes, testing, and Agile methodology; team player with adaptable approach; good verbal and written English skills; passion for learning, sharing knowledge, and mentoring",
+      "jd_020": "Job Title: T3 Software Engineer (ml_infra).\nRequired Skills: Kubernetes, Linux, Windows, Jenkins, Git, CI/CD, shell scripting, deployment, release management.\nPreferred Skills: AWS, Azure, Google Cloud Platform, monitoring, logging, observability, robotics background, supply chain automation.\nResponsibilities: Own deployment across development, staging, and production: plan it, execute it, and make it repeatable. Lead advanced troubleshooting and deep debugging across distributed systems, identify root causes, and implement robust fixes. Design, develop, and maintain scalable, high-performance software solutions. Drive the implementation, optimization, and maintenance of CI/CD pipelines. Partner with DevOps, QA, infrastructure, and product teams to ensure seamless delivery. Oversee and improve deployment processes across development, staging, and production environments. Ensure reliability, observability, and performance in containerized environments; participate in incident response, postmortems, and continuous improvement. Mentor junior engineers and contribute to technical decisions, engineering standards, and best practices. Find the manual, slow, or error‑prone steps in how we build and deploy and turn them into automation. Use shell scripting and existing pipeline platforms to improve the process. Bring the automation; do not wait for someone else to design it.\nRequirements: Minimum 10 years in technical roles centered on deployment, release engineering, production reliability, or systems operations. Deep, practical Kubernetes experience: orchestration, scaling, and troubleshooting in real environments. Strong Linux and Windows skills. Proven Jenkins, Git, CI/CD, branching strategy, software deployment, and release management experience. Working proficiency in shell scripting, enough to automate a deployment or operational gap yourself. A robotics background or a solid architectural understanding of how systems communicate.",
+      "jd_021": "Role Category: ai_application.\nRequired Skills: LLM fundamentals, Vector retrieval concepts (BM25, embeddings, HNSW/IVF), Function‑calling or typed tool contracts, Strong CS fundamentals.\nPreferred Skills: Multi‑agent patterns, Safety/PII pipelines, Streaming UX (SSE/WebSocket), Multimodal.\nResponsibilities: Design clear prompt templates and role scaffolds (System/User/Assistant). Prefer structured outputs (JSON/schema). Keep chats relevant with windowing/summarization and retrieval‑backed long‑term memory; basic tenant/privacy scoping. Build RAG pipeline: chunk/clean docs, embed into a vector store, run hybrid retrieval (BM25 + dense), and return answers with citations. Favor evidence, cite sources, and abstain when unsure. Implement Plan → Act → Observe → Iterate; call APIs/DBs via typed tool contracts.\nRequirements: 1+ years building production features (AI, search, or backend). Solid grasp of LLM fundamentals: chat vs completion, roles, tokens/context, structured prompts. Hands‑on with vector retrieval concepts (BM25, embeddings, HNSW/IVF) and basic grounding (citations/abstention). Comfortable integrating external/internal tools via function‑calling or typed contracts. Strong CS fundamentals and a builder’s mindset – you own problems end‑to‑end.",
+      "jd_022": "Job Title: AI/ML Engineer – Document Extraction (ml_infra).\nRequired Skills: Python, LLM extraction, Prompt engineering, Evaluation metrics, Queues, Async processing, Monitoring, Production pipeline.\nPreferred Skills: Vision/OCR, VLMs, PaddleOCR, LoRA, Distillation, RAG, Chunking, Embedding, Vector store, Retrieval, Multilingual NLP, Data pipelining.\nResponsibilities: Own extraction quality end-to-end: accuracy, latency, and cost across the whole corpus. Shape how documents get read here — which models, prompting, checks. Build out the eval practice: datasets, regression gates, live quality monitoring, drift detection. Optimize cost: model selection, caching, batching. Extend extraction fields and nested structures. Feed the platform’s search and knowledge features with LLM-ready data.\nRequirements: 2+ years as an AI/ML engineer, data engineer, or equivalent with production Python. Hands‑on LLM extraction experience: structured outputs, schema design, prompt engineering on real documents. Eval discipline: datasets, metrics, rigorous measurement. Production pipeline experience: queues, async processing, monitoring."
+    }
+  }
+}

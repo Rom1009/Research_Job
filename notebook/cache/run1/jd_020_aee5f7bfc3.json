@@ -1,0 +1,35 @@
+{
+  "title": "T3 Software Engineer",
+  "min_exp_years": 10.0,
+  "required_years": 10.0,
+  "role_type": "ml_infra",
+  "must_have_skills": [
+    "Kubernetes",
+    "Linux",
+    "Windows",
+    "Jenkins",
+    "Git",
+    "CI/CD",
+    "Shell scripting",
+    "Deployment",
+    "Release management",
+    "Distributed systems troubleshooting",
+    "Production reliability",
+    "Automation",
+    "Observability",
+    "Monitoring",
+    "Logging",
+    "AWS",
+    "Azure",
+    "Google Cloud Platform",
+    "Robotics background"
+  ],
+  "nice_to_have_skills": [
+    "Supply chain or warehouse automation systems",
+    "Large-scale distributed systems in robotics or logistics",
+    "Monitoring and logging tools",
+    "Cloud platform exposure"
+  ],
+  "responsibilities": "Own deployment across development, staging, and production; lead advanced troubleshooting and deep debugging across distributed systems; design, develop, and maintain scalable, high-performance software solutions; drive implementation, optimization, and maintenance of CI/CD pipelines; partner with DevOps, QA, infrastructure, and product teams to ensure seamless delivery; oversee and improve deployment processes; ensure reliability, observability, and performance in containerized environments; participate in incident response, postmortems, and continuous improvement; mentor junior engineers and contribute to technical decisions; find manual or error-prone steps in build and deploy processes and automate them; use shell scripting and existing pipeline platforms to improve the process.",
+  "requirements": "Minimum 10 years in technical roles centered on deployment, release engineering, production reliability, or systems operations; deep practical Kubernetes experience; strong Linux and Windows skills; proven Jenkins, Git, CI/CD, branching strategy, software deployment, and release management experience; working proficiency in shell scripting; track record of working across many teams in a distributed, global setup; clear English communication; judgment about criticality; comfort demonstrating work live; robotics background or solid architectural understanding of how systems communicate; team orientation and habit of looking for automation."
+}

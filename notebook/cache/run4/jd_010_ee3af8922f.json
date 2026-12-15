@@ -1,0 +1,36 @@
+{
+  "title": "Develop GenAI-based solutions, including LLM applications, Agentic AI workflows, and RAG pipelines.",
+  "min_exp_years": 3.0,
+  "required_years": 3.0,
+  "must_have_skills": [
+    "Python",
+    "asyncio",
+    "multiprocessing",
+    "OOP design",
+    "LLMs",
+    "embeddings",
+    "vector search",
+    "retrieval strategies",
+    "AWS Bedrock",
+    "AWS Lambda",
+    "AWS Fargate",
+    "AWS S3",
+    "AWS DynamoDB",
+    "SQL",
+    "NoSQL",
+    "Git workflows",
+    "CI/CD",
+    "production deployment practices",
+    "algorithmic problem-solving"
+  ],
+  "nice_to_have_skills": [
+    "LLM evaluation frameworks (Ragas, TruLens, DeepEval)",
+    "LLMOps",
+    "tracing",
+    "observability tools (Langfuse, LangSmith, OpenTelemetry)",
+    "agent orchestration frameworks (LangGraph, CrewAI, AutoGen)"
+  ],
+  "responsibilities": "Design and implement large-scale AI solutions on AWS, especially multi-agent chatbot architectures.\nAnalyze and process unstructured data, ensuring high reliability, robust exception handling, and observability.\nImplement and maintain simple ETL processes, data transformations, data flows, and service APIs.\nBuild and deploy production-ready AI services/applications (performance, stability, monitoring, maintainability).\nCollaborate in interdisciplinary, cross-functional teams following Agile methodologies.\nContribute to code quality via clean architecture, testing practices, and documentation.",
+  "requirements": "3+ years of experience building and shipping AI/ML and production LLM/RAG systems.\nProficient in Python: asynchronous programming (asyncio), multiprocessing, and OOP design.\nClear understanding of LLMs, embeddings, vector search, and retrieval strategies.\nPractical hands-on experience with AWS services: Bedrock, Lambda, Fargate, S3, and DynamoDB.\nWorking knowledge of both relational (SQL) and NoSQL databases.\nFamiliarity with Git workflows, CI/CD, and production deployment practices.\nGood algorithmic problem-solving skills, sense of ownership, and a product mindset.\nGood English communication skills (written and verbal) for technical collaboration.",
+  "role_type": "ai_application"
+}

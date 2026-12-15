@@ -1,0 +1,22 @@
+{
+  "title": "Senior Software Engineer",
+  "min_exp_years": 8.0,
+  "required_years": 8.0,
+  "role_type": "backend",
+  "must_have_skills": [
+    "Ruby",
+    "Python",
+    "Java",
+    "PHP",
+    "Golang",
+    "TypeScript",
+    "RESTful API",
+    "Server-side",
+    "Full-stack web technologies",
+    "Testing",
+    "Agile methodology"
+  ],
+  "nice_to_have_skills": [],
+  "responsibilities": "Driving squad to develop critical features for customers\nCollaborating closely with designers, product managers and UX specialists to gather requirements and translate them into technical solutions\nWriting automated tests for production codes\nDeveloping and maintaining key components of web applications\nConducting testing and code reviews for yourself and colleagues\nMentoring Junior Engineers within squad",
+  "requirements": "Highly skilled senior-level Software Development Engineer with 8+ years of experience\nFocused on Server-side and RESTful API Development and integration\nProficient in at least one programming language such as Python, Java, PHP, Golang, TypeScript, and upskilled in Ruby\nProven experience implementing, maintaining and deploying full-stack web technologies\nStrong understanding of best practice software engineering processes, testing, and Agile methodology\nTeam player with adaptable and versatile approach\nGood verbal and written English skills\nPassionate about learning, sharing knowledge, and mentoring teammates"
+}

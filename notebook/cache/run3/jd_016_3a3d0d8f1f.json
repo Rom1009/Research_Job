@@ -1,0 +1,30 @@
+{
+  "title": "LLM Inference & Serving Engineer",
+  "min_exp_years": null,
+  "required_years": null,
+  "role_type": "ml_infra",
+  "must_have_skills": [
+    "Transformer architecture",
+    "LLM inference process",
+    "GPU computing fundamentals",
+    "LLM inference frameworks (vLLM, SGLang, TensorRT-LLM)",
+    "Linux",
+    "Docker",
+    "Git"
+  ],
+  "nice_to_have_skills": [
+    "CUDA",
+    "Triton",
+    "Custom kernels (e.g., FlashAttention, FlashInfer)",
+    "C++ proficiency",
+    "Quantization toolkits (llm-compressor, ModelOpt, AutoAWQ)",
+    "Speculative decoding methods (EAGLE, Medusa, MTP)",
+    "Distributed inference (tensor/expert parallelism, NCCL, multi-node serving)",
+    "Kubernetes-based model serving",
+    "Observability (Prometheus, Grafana)",
+    "MoE, hybrid, or linear-attention architectures",
+    "Streaming/real-time systems (speech or voice pipelines)"
+  ],
+  "responsibilities": "Deploy and operate LLM serving systems (vLLM, SGLang, TensorRT-LLM) tuned for diverse service-level objectives: high throughput, low Time-to-First-Token (TTFT), Time-per-Output-Token (TPOT), and Inter-Token Latency (ITL). Design and run systematic benchmarks of serving configurations — parallelism strategy (TP/PP/EP/DP), batching and scheduling, chunked prefill, prefill/decode disaggregation — across model architectures (dense, MoE, hybrid/linear attention). Profile bottlenecks and translate results into documented, reproducible serving recipes for each model and workload. Own the end-to-end speculative decoding pipeline: draft-model data generation and curation, draft model training (e.g. DFlash, DSpark, EAGLE, Medusa, MTP-style heads), and integration into the serving stack. Measure acceptance rate, speedup, and quality impact across workloads to maximize decoding throughput. Quantize models using modern methods and formats (e.g. FP8, INT8/INT4, AWQ, GPTQ, SmoothQuant) for weights, activations, and KV cache. Build evaluation and testing workflows to validate accuracy, stability, and performance gains before production rollout. Research and implement KV cache optimizations — compression, eviction, offloading, prefix caching, and reuse — to reduce memory footprint and compute cost. Design and implement custom features in our internal serving framework (built on vLLM/SGLang) to support new model architectures, decoding strategies, and product-specific requirements. Turn research prototypes into maintainable framework features — with tests, benchmarks, and documentation — and keep the internal fork aligned with upstream releases.",
+  "requirements": "Bachelor's or Master's degree in Computer Science, Computer Engineering, AI, or a related field (or equivalent practical experience). Solid understanding of the Transformer architecture and the LLM inference process: prefill vs. decode, attention, KV cache, and autoregressive generation. Fundamentals of GPU computing and performance: memory hierarchy, compute- vs. memory-bound workloads, and basic profiling. Hands-on experience serving or experimenting with at least one LLM inference framework (vLLM, SGLang, TensorRT-LLM, or similar). Comfortable working in Linux environments with Docker; familiarity with Git and reproducible experiment workflows."
+}

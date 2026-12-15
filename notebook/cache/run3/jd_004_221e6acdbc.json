@@ -1,0 +1,20 @@
+{
+  "title": "Safety Model Operations – Data Quality Engineer",
+  "min_exp_years": null,
+  "required_years": null,
+  "must_have_skills": [],
+  "nice_to_have_skills": [
+    "Excel",
+    "Data quality",
+    "Content moderation",
+    "Compliance",
+    "Content operations",
+    "AI data annotation",
+    "ChatGPT",
+    "Claude",
+    "Gemini"
+  ],
+  "responsibilities": "• Formulate and iterate data quality standards, judgment rules, and acceptance criteria for large-model training and evaluation.\n• Review and assess data outputs against quality standards, identify issues, and close the loop on corrections to ensure accuracy and consistency.\n• Participate deeply in the assessment and discussion of complex, ambiguous, and edge cases, turning findings into reusable judgment rules and knowledge assets.\n• Track quality performance, identify root causes, and drive improvements in production processes and execution.\n• Collaborate with production, product, algorithm, strategy, and other teams to align quality standards and connect the “standards—production—acceptance—feedback” loop.",
+  "requirements": "• Bachelor's degree.\n• Excellent English listening, speaking, reading, and writing skills (IELTS 7.5, TOEFL 105, or equivalent).\n• Familiarity with Excel and other common data-processing tools.\n• Clear logic and strong structured decomposition, abstraction, synthesis, judgment, and communication skills.\n• Detail-oriented, with an independent view of what constitutes high-quality data.\n• Preferred: majors in law, philosophy, economics, journalism, languages, social sciences, or related fields.\n• Internship or project experience in data quality, content moderation, compliance, content operations, AI data, or annotation.\n• Deep experience with mainstream foundation-model products such as ChatGPT, Claude, Gemini and a basic understanding of AI capability boundaries.",
+  "role_type": "data_engineering"
+}

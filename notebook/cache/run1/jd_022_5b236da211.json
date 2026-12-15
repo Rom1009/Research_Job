@@ -1,0 +1,35 @@
+{
+  "title": "AI/ML Engineer – Document Extraction",
+  "min_exp_years": 2.0,
+  "required_years": 2.0,
+  "must_have_skills": [
+    "Python",
+    "Large Language Models",
+    "Prompt Engineering",
+    "Structured Output Generation",
+    "Schema Design",
+    "Evaluation Metrics",
+    "Production Pipeline",
+    "Queues",
+    "Async Processing",
+    "Monitoring"
+  ],
+  "nice_to_have_skills": [
+    "Vision/OCR",
+    "VLMs",
+    "PaddleOCR",
+    "LoRA",
+    "Distillation",
+    "RAG",
+    "Chunking",
+    "Embedding",
+    "Vector Store",
+    "Retrieval Quality",
+    "Multilingual NLP",
+    "Data Pipelining"
+  ],
+  "responsibilities": "Own extraction quality end-to-end: accuracy, latency, and cost across the whole corpus.\nShape how documents get read here — which models, which prompting, which checks.\nBuild out the eval practice: datasets, regression gates, live quality monitoring, drift detection.\nOptimize cost: model selection, caching, batching.\nExtend what we extract — new fields, nested structures like tables and line items.\nFeed the platform’s search and knowledge features with LLM-ready data.",
+  "requirements": "2+ years as an AI/ML engineer, data engineer, or equivalent with production Python.\nHands‑on LLM extraction experience: structured outputs, schema design, prompt engineering on real documents.\nEval discipline: datasets, metrics, rigorous measurement.\nProduction pipeline experience: queues, async processing, monitoring.\nComfortable working in English, spoken and written.\nSelf‑directed: own the pipeline and its quality.",
+  "role_type": "ml_infra",
+  "text_to_embed": "Own extraction quality end-to-end: accuracy, latency, and cost across the whole corpus. Shape how documents get read here — which models, prompting, and checks. Build eval practice: datasets, regression gates, live quality monitoring, drift detection. Optimize cost: model selection, caching, batching. Extend extraction to new fields, nested structures like tables and line items. Feed platform search and knowledge features with LLM‑ready data. 2+ years as an AI/ML engineer with production Python. Hands‑on LLM extraction experience: structured outputs, schema design, prompt engineering on real documents. Eval discipline: datasets, metrics, rigorous measurement. Production pipeline experience: queues, async processing, monitoring. Comfortable in English. Self‑directed pipeline ownership."
+}

@@ -1,0 +1,20 @@
+{
+  "title": "AI Engineer (Talent Pool)",
+  "min_exp_years": 1.0,
+  "required_years": 1.0,
+  "must_have_skills": [
+    "LLM fundamentals",
+    "Vector retrieval (BM25, embeddings, HNSW/IVF)",
+    "Function calling / typed contracts",
+    "CS fundamentals"
+  ],
+  "nice_to_have_skills": [
+    "Multi-agent patterns",
+    "Safety/PII pipelines",
+    "Streaming UX (SSE/WebSocket)",
+    "Multimodal"
+  ],
+  "responsibilities": "Design prompt templates and role scaffolds (System/User/Assistant). Keep chats relevant with windowing/summarization and retrieval-backed long-term memory. Build RAG pipeline: chunk/clean docs, embed into vector store, run hybrid retrieval (BM25 + dense), return answers with citations. Implement agent loops and tool use via Plan → Act → Observe → Iterate, calling APIs/DBs via typed tool contracts.",
+  "requirements": "Fluent in English. 1+ years building production features (AI, search, or backend). Solid grasp of LLM fundamentals: chat vs completion, roles, tokens/context, structured prompts. Hands‑on with vector retrieval concepts (BM25, embeddings, HNSW/IVF) and basic grounding (citations/abstention). Comfortable integrating external/internal tools via function‑calling or typed contracts. Strong CS fundamentals and a builder’s mindset. Nice to have: multi‑agent patterns, safety/PII pipelines, streaming UX (SSE/WebSocket), multimodal.",
+  "role_type": "ai_application"
+}
