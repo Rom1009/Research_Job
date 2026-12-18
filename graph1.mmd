@@ -1,0 +1,49 @@
+---
+config:
+  flowchart:
+    curve: linear
+---
+graph TD;
+	__start__([<p>__start__</p>]):::first
+	load_user(load_user)
+	parse_cv(parse_cv)
+	extract_profile(extract_profile)
+	confirm_profile(confirm_profile)
+	suggest_titles(suggest_titles)
+	select_titles(select_titles)
+	gather(gather)
+	feedback(feedback)
+	cv_update(cv_update)
+	__end__([<p>__end__</p>]):::last
+	__start__ --> load_user;
+	confirm_profile -.-> suggest_titles;
+	confirm_profile -.-> title_branch\3acheck_jd;
+	cv_update -.-> __end__;
+	cv_update -.-> load_user;
+	extract_profile --> confirm_profile;
+	feedback --> cv_update;
+	gather --> feedback;
+	load_user -.-> parse_cv;
+	load_user -.-> suggest_titles;
+	load_user -.-> title_branch\3acheck_jd;
+	parse_cv --> extract_profile;
+	select_titles -.-> title_branch\3acheck_jd;
+	suggest_titles --> select_titles;
+	title_branch\3atop_n --> gather;
+	subgraph title_branch
+	title_branch\3acheck_jd(check_jd)
+	title_branch\3ascrape_and_store(scrape_and_store)
+	title_branch\3ahard_filter(hard_filter)
+	title_branch\3aretrieve(retrieve)
+	title_branch\3ascore(score)
+	title_branch\3atop_n(top_n)
+	title_branch\3acheck_jd -.-> title_branch\3ahard_filter;
+	title_branch\3acheck_jd -.-> title_branch\3ascrape_and_store;
+	title_branch\3ahard_filter --> title_branch\3aretrieve;
+	title_branch\3aretrieve --> title_branch\3ascore;
+	title_branch\3ascore --> title_branch\3atop_n;
+	title_branch\3ascrape_and_store --> title_branch\3ahard_filter;
+	end
+	classDef default fill:#f2f0ff,line-height:1.2
+	classDef first fill-opacity:0
+	classDef last fill:#bfb6fc
