@@ -255,6 +255,16 @@ class JobTitle(BaseModel):
 class TitleSuggestions(BaseModel):
     titles: list[JobTitle] = Field(min_length=5, max_length=5)
 
+def merge_jobs(left, right):
+    """Gộp JD từ các nhánh song song, bỏ trùng theo job_id."""
+    merged = {j["job_id"]: j for j in (left or [])}
+    merged.update({j["job_id"]: j for j in (right or [])})
+    return list(merged.values())
+
+
+def merge_dict(left, right):
+    """Gộp kết quả các nhánh song song theo khóa (title)."""
+    return {**(left or {}), **(right or {})}
 
 class DiscoveryState(TypedDict, total=False):
     # input
@@ -269,8 +279,10 @@ class DiscoveryState(TypedDict, total=False):
     # titles
     suggested_titles: list[dict]
     target_titles: list[str]
+    # scrape
+    jobs: Annotated[list[dict], merge_jobs]          # <-- thêm mới
     # kết quả
-    title_results: dict  # {title: [job đã chấm]}
+    title_results: Annotated[dict, merge_dict]       # <-- thêm reducer
     ranked: list[dict]
     feedback: dict
     # điều khiển

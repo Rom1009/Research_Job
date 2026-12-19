@@ -1,14 +1,16 @@
 import os
 from pathlib import Path
 
+
 from dotenv import load_dotenv
 from langchain.agents import create_agent
 from langgraph.checkpoint.memory import InMemorySaver
 from langgraph.graph import END, START, StateGraph
-from langgraph.types import Command, RetryPolicy, interrupt
+from langgraph.types import Command, RetryPolicy, interrupt, Send
 
 from .utils import load_yml
 from .schema import SchemaCVResponse, TitleSuggestions, DiscoveryState
+from .scrape import scrape_linkedin_job
 
 load_dotenv()
 
@@ -60,6 +62,23 @@ def select_titles(s: DiscoveryState) -> dict:
         payload = {**payload, "error": "Phải chọn đúng 3 title trong danh sách"}
 
 
+FILTER_BY_SENIORITY = {"intern": "1", "junior": "2", "mid": "3,4", "senior": "4"}
+def fan_out_scrape(s: DiscoveryState) -> list[Send]:
+    p = s["profile"]
+    return [Send("scrape_job",{
+        "title": t,
+        "location": p.get("location") or "Vietnam",
+        "filter_level": FILTER_BY_SENIORITY.get(p.get("seniority"))
+    }) for t in s["target_titles"] ]
+
+
+async def scrape_job(inp: dict) -> dict:
+    jobs = await scrape_linkedin_job(inp["title"], inp["location"], inp["filter_level"], max_pages=1)
+    for j in jobs:
+        j["search_title"] = inp["title"]
+    return {"jobs": jobs}
+
+
 # ---------------------------------------------------------------- graph
 def build_graph(checkpointer):
     g = StateGraph(DiscoveryState)
@@ -67,31 +86,35 @@ def build_graph(checkpointer):
     g.add_node("confirm_profile", confirm_profile)
     g.add_node("suggest_titles", suggest_titles, retry_policy=RETRY)
     g.add_node("select_titles", select_titles)
+    g.add_node("scrape_job", scrape_job, retry_policy=RETRY)
+    
 
     g.add_edge(START, "extract_profile")
     g.add_edge("extract_profile", "confirm_profile")
     g.add_edge("confirm_profile", "suggest_titles")
     g.add_edge("suggest_titles", "select_titles")
-    g.add_edge("select_titles", END)
+    g.add_conditional_edges("select_titles", fan_out_scrape, ["scrape_job"])
+
+    g.add_edge("scrape_job", END)
     return g.compile(checkpointer=checkpointer)
 
 
-def run(graph, payload, cfg):
-    out = graph.invoke(payload, cfg)
+async def run(graph, payload, cfg):
+    out = await graph.ainvoke(payload, cfg)          # node async => phải dùng ainvoke
     intr = out.get("__interrupt__")
     return out, (intr[0].value if intr else None)
 
 
-if __name__ == "__main__":
+async def main():
     cv_text = Path("backend/ai/agent/cv.md").read_text(encoding="utf-8")   # file .md đọc bằng read_text, không phải load_json
     graph = build_graph(InMemorySaver())
     cfg = {"configurable": {"thread_id": "demo-1"}}
 
-    out, ask = run(graph, {"cv_text": cv_text}, cfg)
+    out, ask = await run(graph, {"cv_text": cv_text}, cfg)
     print("role_type:", ask["profile"]["role_type"])
     print("skills   :", [x["name_skill"] for x in ask["profile"]["skills"]])
     input("Enter để xác nhận profile...")                       # muốn sửa thì sửa dict ask["profile"] rồi resume
-    out, ask = run(graph, Command(resume=ask["profile"]), cfg)
+    out, ask = await run(graph, Command(resume=ask["profile"]), cfg)
 
     for i, t in enumerate(ask["options"], 1):
         print(f'{i}. {t["title"]} - {t["reason"]}')
@@ -101,8 +124,18 @@ if __name__ == "__main__":
             chosen = [ask["options"][int(x) - 1]["title"] for x in raw.split(",")]
         except (ValueError, IndexError):
             chosen = []
-        out, ask = run(graph, Command(resume=chosen), cfg)
+        out, ask = await run(graph, Command(resume=chosen), cfg)
         if ask is None:
             break
         print("!!", ask.get("error"))
     print("Đã chọn:", out["target_titles"])
+
+
+    for t in out["target_titles"]:
+        js = [j for j in out["jobs"] if j["search_title"] == t]
+        print(f"  {t}: {len(js)} JD", [(j["company"], len(j["description"])) for j in js[:3]])
+
+
+if __name__ == "__main__":
+    import asyncio
+    asyncio.run(main())
