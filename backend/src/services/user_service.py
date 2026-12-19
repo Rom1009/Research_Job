@@ -265,3 +265,64 @@ class UserService:
 
         profiles = self.user_repository.get_all_users(owner_id)
         return [CandidateProfile.model_validate(p.model_dump()) for p in profiles]
+    
+    def parse_and_save_cv(self, cv_id: str, file_path: str) -> dict:
+        from pathlib import Path
+
+        save_path = Path(file_path)
+        if not save_path.exists():
+            logger.error(f"File not found: {file_path}")
+            raise FileNotFoundError(f"File not found: {file_path}")
+
+        profile_uuid = UUID(cv_id)
+        logger.info(f"Parsing CV for profile {profile_uuid} from {file_path}")
+
+        try:
+            ext = save_path.suffix.lower()
+            if ext in {".md", ".txt"}:
+                markdown_data = save_path.read_text(encoding="utf-8")
+            elif ext == ".pdf":
+                import pymupdf4llm
+                markdown_data = pymupdf4llm.to_markdown(str(save_path))
+                if not markdown_data.strip():
+                    raise ValueError("PDF empty or image-only")
+            else:
+                raise ValueError(f"Unsupported file type: {ext}")
+        finally:
+            save_path.unlink(missing_ok=True)
+            logger.info(f"Cleaned up: {file_path}")
+
+        cv_hash = _sha256_of(markdown_data)
+        profile = self.user_repository.find_by_id(profile_uuid)
+        if not profile:
+            raise ValueError(f"Profile {cv_id} not found")
+
+
+        if profile.cv_hash == cv_hash and profile.cv_structured:
+            logger.info(f"CV unchanged for {profile_uuid}, skipping LLM parse")
+            return {
+                "candidate_id": str(profile.candidate_id),
+                "cv_hash": cv_hash,
+                "action": "skipped_unchanged",
+                "skills_count": len(profile.cv_structured.get("skills", [])),
+            }
+
+
+        # 3. LLM parse (uses existing _parse_cv method)
+        cv_structured = self._parse_cv(markdown_data)
+
+        payload = {
+            "cv_hash": cv_hash,
+            "cv_markdown": markdown_data,
+            "cv_structured": cv_structured.model_dump(),
+        }
+        updated = self.user_repository.update_profile(profile_uuid, payload)
+
+
+        return {
+            "candidate_id": str(updated.candidate_id),
+            "cv_hash": cv_hash,
+            "action": "updated",
+            "skills_count": len(cv_structured.skills),
+        }
+

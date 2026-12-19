@@ -5,6 +5,7 @@ from backend.src.module.score_module import ScoreModule
 from backend.src.module.auth_module import AuthModule
 from backend.src.module.job_action_module import get_job_action_router
 from backend.src.module.notification_module import get_notification_router
+from backend.src.module.task_module import TaskModule
 
 def register_modules(app: FastAPI):
     api_router = APIRouter(prefix = "/api")
@@ -14,6 +15,7 @@ def register_modules(app: FastAPI):
         UserModule(),
         JobModule(),
         ScoreModule(),
+        TaskModule(),
         get_job_action_router(),
         get_notification_router()
     ]

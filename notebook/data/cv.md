@@ -1,4 +1,4 @@
-## Thomas Nguyễn
+## Thomas Nguyê ̃ n
 
 0901463220 | thomasnguyen10092002@gmail.com | GitHub | LinkedIn | Portfolio
 

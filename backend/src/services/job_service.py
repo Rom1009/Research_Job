@@ -202,3 +202,51 @@ class JobService:
             "scores_deleted": scores_deleted,
             "actions_deleted": actions_deleted,
         }
+
+    def scrape_and_save_jobs(
+        self,
+        owner_id: UUID,
+        keyword: str,
+        location: str,
+        page: int = 1,
+        filter_level: str = ""
+    ) -> list[dict]:
+        import asyncio
+
+
+        owner_uuid = UUID(owner_id)
+        logger.info(
+            f"[scrape_and_save_jobs] owner={owner_uuid} "
+            f"keyword={keyword!r} page={page}"
+        )
+
+
+        job_data = {
+            "keywords": keyword,
+            "location_search": location,
+            "page_to_scrape": page,
+            "filter_level": filter_level or None,
+        }
+
+
+        all_jobs = asyncio.run(self.scrape_linkedin_job(job_data, owner_uuid))
+
+
+        saved = []
+        for job in all_jobs:
+            self.job_repository.session.add(job)
+            saved.append(job)
+        self.job_repository.session.commit()
+
+
+        return [
+            {
+                "job_id": str(j.job_id),
+                "title": j.title,
+                "company": j.company,
+                "location": j.location,
+                "job_url": j.job_url,
+            }
+            for j in saved
+        ]
+

@@ -455,3 +455,27 @@ class ScoreService:
             for j in self.job_repository.get_all_jobs_by_owner(owner_id)
         }
         return [self._serialize_match(m, job_map.get(m.job_id)) for m in matches]
+
+
+    def score_cv_vs_job(
+        self,
+        cv_id: str,
+        job_id: str,
+        force_rescore: bool = False
+    ) -> dict:
+        profile_uuid = UUID(cv_id)
+        job_uuid = UUID(job_id)
+
+
+        profile = self.user_repository.find_by_id(profile_uuid)
+        if not profile:
+            raise ValueError(f"Profile {cv_id} not found")
+
+
+        return self.score_one_pair(
+            profile_id=profile_uuid,
+            job_id=job_uuid,
+            owner_id=profile.owner_id,
+            force_rescore=force_rescore,
+        )
+
