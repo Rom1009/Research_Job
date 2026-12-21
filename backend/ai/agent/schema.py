@@ -1,14 +1,18 @@
 from pydantic import BaseModel, BeforeValidator, Field, field_validator
 from typing import Optional, Annotated, Literal, TypedDict
+import operator
 
 from enum import Enum
 
 import re
 
 # ---------------------------------------------------------------------------
-# Shared sanitizers
+# CV Structure (Profile)
 # ---------------------------------------------------------------------------
 
+# ---------------------------------------------------------------------------
+# Shared sanitizers
+# ---------------------------------------------------------------------------
 _JUNK_VALUES = {
     "n/a", "null", "none", "unknown", "",
     "-", "--", "không", "không có", "chưa có", "khong", "khong co",   # [MỚI] giá trị rác tiếng Việt
@@ -241,6 +245,73 @@ class SchemaCVResponse(BaseModel):
         return round(value, 1)
 
 
+# ---------------------------------------------------------------------------
+# JD Structure (Job)
+# ---------------------------------------------------------------------------
+class LLMJDSchema(BaseModel):
+    # [MỚI]
+    title: CleanText = Field(default=None, description="Job title exactly as written in the job description")
+
+    # [MỚI]
+    role_type: Optional[RoleType] = Field(
+        default=None,
+        description=(
+            "Main nature of the work, decided from the responsibilities, NOT from buzzwords in the title. "
+            "Example: building apps/agents on existing models = ai_application; "
+            "optimizing inference/serving = ml_infra. null if unclear."
+        ),
+    )
+
+    # [SỬA] chỉ kỹ năng bắt buộc
+    must_have_skills: CleanTextList = Field(
+        default_factory=list,
+        description=(
+            "Technical skills explicitly REQUIRED (marked must / required / yêu cầu / bắt buộc). "
+            "One skill per item. Exclude skills marked as a plus."
+        ),
+    )
+
+    # [MỚI]
+    nice_to_have_skills: CleanTextList = Field(
+        default_factory=list,
+        description="Technical skills marked as a plus / preferred / nice to have / ưu tiên / là lợi thế",
+    )
+
+    # [SỬA] Optional: phân biệt "không nêu" với "yêu cầu 0 năm"
+    min_exp_years: Optional[float] = Field(
+        default=None, ge=0.0,
+        description="Minimum years of experience explicitly required. null if the JD does not state it (do NOT use 0)",
+    )
+
+    responsibilities: CleanText = Field(
+        default=None,
+        description="The responsibilities as stated in the job description, one per line"
+    )
+
+    requirements: CleanText = Field(
+        default=None,
+        description="The requirements as stated in the job description, one per line"
+    )
+
+    required_years: Optional[float] = Field(
+        None, description="Minimum years of experience stated in the JD. Null if not stated."
+    )
+
+    @field_validator("responsibilities", "requirements", mode="before")
+    @classmethod
+    def join_list_to_text(cls, value) -> str | None:
+        if isinstance(value, list):
+            return "\n".join(str(v).strip() for v in value if str(v).strip())
+        return value
+
+    @field_validator("min_exp_years", mode="after")
+    @classmethod
+    def round_exp_years(cls, value: Optional[float]) -> Optional[float]:
+        return None if value is None else round(value, 1)
+
+# ---------------------------------------------------------------------------
+# Graph
+# ---------------------------------------------------------------------------
 class JobTitle(BaseModel):
     title: str = Field(
         min_length=2,
@@ -280,9 +351,11 @@ class DiscoveryState(TypedDict, total=False):
     suggested_titles: list[dict]
     target_titles: list[str]
     # scrape
-    jobs: Annotated[list[dict], merge_jobs]          # <-- thêm mới
+    jobs: Annotated[list[dict], merge_jobs] 
+    jds: Annotated[list[dict], merge_jobs]       # <-- thêm mới
     # kết quả
     title_results: Annotated[dict, merge_dict]       # <-- thêm reducer
+    score: Annotated[dict, merge_jobs]
     ranked: list[dict]
     feedback: dict
     # điều khiển
