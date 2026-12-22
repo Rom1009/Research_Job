@@ -310,6 +310,33 @@ class LLMJDSchema(BaseModel):
         return None if value is None else round(value, 1)
 
 # ---------------------------------------------------------------------------
+# RUBRIC
+# ---------------------------------------------------------------------------
+class Criterion(BaseModel):
+    score: int = Field(ge = 0, le = 10)
+    cv_evidence: str = Field(description="Trích NGUYÊN VĂN một câu trong CV; để rỗng nếu không có")
+    jd_evidence: str = Field(description="Trích NGUYÊN VĂN một câu trong JD; để rỗng nếu không có")
+    reason: str = Field(description="1 câu giải thích điểm")
+
+class RubricJudgement(BaseModel):
+    experience_relevance: Criterion
+    domain_fit: Criterion
+
+# ---------------------------------------------------------------------------
+# FEEDBACK
+# ---------------------------------------------------------------------------
+
+class GapAdvice(BaseModel):
+    topic: str
+    kind: Literal["missing_skill", "unclear_in_cv"]
+    advice: str = Field(description="Tiếng Việt có dấu, 1-2 câu, hành động cụ thể")
+
+class FeedbackResult(BaseModel):
+    summary: str = Field(description="2-3 câu tiếng Việt về mức độ phù hợp tổng thể")
+    strengths: list[str]
+    gaps: list[GapAdvice]
+
+# ---------------------------------------------------------------------------
 # Graph
 # ---------------------------------------------------------------------------
 class JobTitle(BaseModel):
@@ -357,6 +384,9 @@ class DiscoveryState(TypedDict, total=False):
     title_results: Annotated[dict, merge_dict]       # <-- thêm reducer
     score: Annotated[dict, merge_jobs]
     ranked: list[dict]
+
+    rubric: Annotated[list[dict], merge_jobs]
+    final: list[dict]
     feedback: dict
     # điều khiển
     revision_count: int

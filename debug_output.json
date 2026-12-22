@@ -1,0 +1,3114 @@
+{
+  "score": [
+    {
+      "job_id": "4500289266",
+      "score_dense": 0.618233323097229,
+      "score_sparse": 0.0303395723747446
+    },
+    {
+      "job_id": "4440955054",
+      "score_dense": 0.6536983251571655,
+      "score_sparse": 0.047282503284902015
+    },
+    {
+      "job_id": "4502322428",
+      "score_dense": 0.6663862466812134,
+      "score_sparse": 0.09796053711320296
+    },
+    {
+      "job_id": "4457716031",
+      "score_dense": 0.5469509959220886,
+      "score_sparse": 0.0
+    },
+    {
+      "job_id": "4441975571",
+      "score_dense": 0.617638111114502,
+      "score_sparse": 0.05251612612282458
+    },
+    {
+      "job_id": "4502349744",
+      "score_dense": 0.6370630860328674,
+      "score_sparse": 0.041933734621444375
+    },
+    {
+      "job_id": "4492486001",
+      "score_dense": 0.6267961263656616,
+      "score_sparse": 0.0612434549654553
+    },
+    {
+      "job_id": "4503645015",
+      "score_dense": 0.5914722681045532,
+      "score_sparse": 0.09527556801945566
+    },
+    {
+      "job_id": "4462515204",
+      "score_dense": 0.6371044516563416,
+      "score_sparse": 0.0412523452755404
+    },
+    {
+      "job_id": "4500803423",
+      "score_dense": 0.5971850156784058,
+      "score_sparse": 0.06789327084227473
+    },
+    {
+      "job_id": "4501420235",
+      "score_dense": 0.6816723942756653,
+      "score_sparse": 0.2018385824017767
+    },
+    {
+      "job_id": "4434280116",
+      "score_dense": 0.5583364963531494,
+      "score_sparse": 0.07776514352332291
+    },
+    {
+      "job_id": "4378174365",
+      "score_dense": 0.6124426126480103,
+      "score_sparse": 0.1939220919126538
+    },
+    {
+      "job_id": "4486878079",
+      "score_dense": 0.6288102269172668,
+      "score_sparse": 0.039531527538809896
+    },
+    {
+      "job_id": "4207844405",
+      "score_dense": 0.6319159865379333,
+      "score_sparse": 0.0370052636215168
+    },
+    {
+      "job_id": "4447327916",
+      "score_dense": 0.5815556049346924,
+      "score_sparse": 0.08279592301425852
+    },
+    {
+      "job_id": "4442764163",
+      "score_dense": 0.6032317876815796,
+      "score_sparse": 0.2913837183370792
+    },
+    {
+      "job_id": "4500275615",
+      "score_dense": 0.6666240096092224,
+      "score_sparse": 0.08812834402095991
+    },
+    {
+      "job_id": "4495174034",
+      "score_dense": 0.6755164265632629,
+      "score_sparse": 0.20222018439449707
+    }
+  ],
+  "ranked": [
+    {
+      "title": "AI Engineer",
+      "jobs": []
+    },
+    {
+      "title": "Backend Developer",
+      "jobs": [
+        {
+          "rank": 1,
+          "job_id": "4440955054",
+          "title": "Backend Developer",
+          "company": "BJAK",
+          "url": "https://vn.linkedin.com/jobs/view/backend-developer-at-bjak-4440955054",
+          "score_dense": 0.6537,
+          "score_sparse": 0.0473,
+          "score_rrf": 0.1458,
+          "score_zfuse": 0.416,
+          "jd": {
+            "job_id": "4440955054",
+            "title": "Backend Engineer",
+            "role_type": "backend",
+            "must_have_skills": [
+              "APIs",
+              "Databases",
+              "Authentication",
+              "Authorization",
+              "Queues",
+              "Events",
+              "Backend Engineering"
+            ],
+            "nice_to_have_skills": [
+              "Fintech",
+              "Payments",
+              "Banking",
+              "Wallet",
+              "KYC",
+              "Fraud Detection",
+              "Risk Management"
+            ],
+            "min_exp_years": null,
+            "responsibilities": "Build backend services and APIs for onboarding, accounts, payments, cards, transfers, rewards, travel, FX, KYC and risk flows.\nDesign reliable systems that can support real customer transactions, operational workflows and future financial products.\nIntegrate with internal systems, financial partners, payment providers, AI services and third-party platforms.\nOwn backend quality across reliability, security, latency, observability, data integrity and incident handling.\nWork with product, frontend, mobile and AI teams to launch features quickly and safely.\nImprove existing systems by simplifying flows, removing manual work and automating repeatable processes.",
+            "requirements": "Strong backend engineering experience in production systems.\nGood understanding of APIs, databases, authentication, authorization, queues, jobs, events and integrations.\nExperience building services used by real customers or internal operations at meaningful scale.\nStrong debugging, reliability, security and data quality mindset.\nAble to make practical trade-offs between speed, correctness, scalability and maintainability.",
+            "required_years": null
+          }
+        },
+        {
+          "rank": 2,
+          "job_id": "4492486001",
+          "title": "Backend Engineer (Golang)",
+          "company": "FireGroup Technology",
+          "url": "https://vn.linkedin.com/jobs/view/backend-engineer-golang-at-firegroup-technology-4492486001",
+          "score_dense": 0.6268,
+          "score_sparse": 0.0612,
+          "score_rrf": 0.1381,
+          "score_zfuse": 0.2541,
+          "jd": {
+            "job_id": "4492486001",
+            "title": "Backend Engineer",
+            "role_type": "backend",
+            "must_have_skills": [
+              "Go",
+              "AWS Lambda",
+              "NoSQL",
+              "MongoDB",
+              "Claude Code",
+              "RESTful API",
+              "Git",
+              "Unit Testing",
+              "TDD"
+            ],
+            "nice_to_have_skills": [],
+            "min_exp_years": 3.0,
+            "responsibilities": "- System Design: Take responsibility for designing the structure of complex functionalities, which may involve multiple modules or the entire system architecture.\n- Feature Implementation: Handle core tasks with a high level of difficulty. Apply the most suitable technologies, ensure high performance, and collaborate seamlessly with Design, Frontend, Backend, and QA teams to meet product requirements.\n- Quality Assurance: Deliver bug-free, clean, and readable code. Ensure all implementations pass QA test cases and strictly adhere to team standards (Linting, Conventional Commits, Clean Code).\n- AI-Augmented Engineering (Mastery of Claude Code): You are expected to proficiently utilize Claude Code (Anthropic's CLI agent) in your daily workflow to 10x your productivity.\n- Code Review & Mentorship: Review peer code to ensure adherence to coding styles (Clean Code, Solid principles).\n- System Monitoring: Take responsibility for monitoring production systems. Propose optimizations and provide expert insights to maintain high availability and stability.",
+            "requirements": "- 3+ years of professional experience in Golang development.\n- Proven experience building serverless applications using AWS Lambda.\n- Deep understanding of Separation of Concerns (SoC) and software design patterns.\n- Strong experience with NoSQL databases (MongoDB highly preferred).\n- High proficiency in prompt engineering and utilizing Agentic AI coding tools, specifically Claude Code.\n- Ability to write clean, maintainable, and highly efficient code.\n- Expertise in RESTful API design and implementation.\n- Proficiency in version control (Git).\n- Strong background in Unit Testing and TDD.\n- Ability to write clear and concise technical documentation.",
+            "required_years": 3.0
+          }
+        },
+        {
+          "rank": 3,
+          "job_id": "4441975571",
+          "title": "Backend Developer Collaborator",
+          "company": "akaVerse",
+          "url": "https://vn.linkedin.com/jobs/view/backend-developer-collaborator-at-akaverse-4441975571",
+          "score_dense": 0.6176,
+          "score_sparse": 0.0525,
+          "score_rrf": 0.1255,
+          "score_zfuse": -0.0438,
+          "jd": {
+            "job_id": "4441975571",
+            "title": "Backend Developer",
+            "role_type": "backend",
+            "must_have_skills": [
+              "Spring Boot",
+              "PostgreSQL",
+              "MongoDB",
+              "Elasticsearch",
+              "Git",
+              "Spring Security",
+              "REST API"
+            ],
+            "nice_to_have_skills": [
+              "Redis",
+              "Docker",
+              "Kubernetes",
+              "CI/CD",
+              "JWT",
+              "OAuth2"
+            ],
+            "min_exp_years": 2.0,
+            "responsibilities": "Phát triển, triển khai và tối ưu API/RESTful services bằng Spring Boot.\nThiết kế, xây dựng và quản lý cơ sở dữ liệu (PostgreSQL, MongoDB, Elasticsearch), đảm bảo hiệu năng và khả năng mở rộng.\nThực hiện các nghiệp vụ bảo mật hệ thống: Spring Security, JWT/OAuth2, phân quyền.\nTích hợp caching (Redis), tối ưu query, xử lý dữ liệu lớn.\nTham gia DevOps: sử dụng Git, CI/CD pipeline, Docker, Kubernetes để triển khai hệ thống.\nỨng dụng AI tools để hỗ trợ coding, phân tích log, tối ưu code.\nPhối hợp chặt chẽ với frontend và các team liên quan để đảm bảo hệ thống hoạt động mượt mà.\nXử lý sự cố, khắc phục lỗi và đề xuất giải pháp cải thiện kiến trúc backend.\nBáo cáo tiến độ công việc, tham gia review code và cải tiến quy trình phát triển.",
+            "requirements": "2–4 năm kinh nghiệm, tối thiểu 1.5 năm với Spring Boot.\nThành thạo:\nSpring Boot: REST API, JPA/Hibernate, Security cơ bản.\nPostgreSQL: Query cơ bản, index cơ bản.\nMongoDB: CRUD, index đơn giản.\nElasticsearch: CRUD index, search cơ bản.\nBiết sử dụng Git, build & deploy cơ bản.\nCó kinh nghiệm dùng AI hỗ trợ viết API.",
+            "required_years": 2.0
+          }
+        },
+        {
+          "rank": 4,
+          "job_id": "4500289266",
+          "title": "Lập Trình Viên Backend (.NET Core)",
+          "company": "Fox.ai.vn",
+          "url": "https://vn.linkedin.com/jobs/view/l%E1%BA%ADp-tr%C3%ACnh-vi%C3%AAn-backend-net-core-at-fox-ai-vn-4500289266",
+          "score_dense": 0.6182,
+          "score_sparse": 0.0303,
+          "score_rrf": 0.1151,
+          "score_zfuse": -0.4339,
+          "jd": {
+            "job_id": "4500289266",
+            "title": "Backend Developer (.NET Core)",
+            "role_type": "backend",
+            "must_have_skills": [
+              ".NET Core",
+              "SQL Server",
+              "PostgreSQL",
+              "Clean Architecture",
+              "SOLID principles",
+              "DDD",
+              "Design Patterns",
+              "Redis",
+              "RabbitMQ",
+              "Kafka",
+              "JWT",
+              "OAuth2",
+              "Azure DevOps",
+              "GitLab CI",
+              "Jenkins",
+              "Git",
+              "Agile/Scrum"
+            ],
+            "nice_to_have_skills": [
+              "Microservices",
+              "Docker",
+              "Kubernetes",
+              "SignalR",
+              "gRPC",
+              "GraphQL",
+              "Prometheus",
+              "Grafana",
+              "ELK Stack"
+            ],
+            "min_exp_years": 3.0,
+            "responsibilities": "Phân tích và hiểu rõ yêu cầu nghiệp vụ.\nThiết kế các dịch vụ, cấu trúc cơ sở dữ liệu và thuật toán dựa trên yêu cầu nghiệp vụ.\nPhát triển các chức năng phần mềm, thực hiện kiểm thử đơn vị và bàn giao cho đội kiểm thử.\nChuyển giao chức năng đã phát triển cho đội kiểm thử và sửa lỗi nếu có.",
+            "requirements": "Tốt nghiệp đại học chuyên ngành CNTT hoặc tương đương.\nTừ 3 – 5 năm kinh nghiệm phát triển phần mềm backend bằng .NET Core.\nCó kinh nghiệm làm việc với SQL Server, PostgreSQL hoặc các hệ quản trị CSDL quan hệ.\nHiểu biết tốt về Clean Architecture, SOLID principles, DDD, Design Patterns.\nCó kinh nghiệm làm việc với Redis, RabbitMQ/Kafka, hoặc các hệ thống message queue.\nHiểu và áp dụng tốt các nguyên tắc bảo mật API (JWT, OAuth2) và kiểm soát session.\nCó kinh nghiệm với các công cụ CI/CD (Azure DevOps, GitLab CI, Jenkins…).\nThành thạo Git, quy trình phát triển theo Agile/Scrum.",
+            "required_years": 3.0
+          }
+        },
+        {
+          "rank": 5,
+          "job_id": "4457716031",
+          "title": "LẬP TRÌNH VIÊN BACK-END FULL TIME",
+          "company": "AN VUI Technology JSC,",
+          "url": "https://vn.linkedin.com/jobs/view/l%E1%BA%ADp-tr%C3%ACnh-vi%C3%AAn-back-end-full-time-at-an-vui-technology-jsc-4457716031",
+          "score_dense": 0.547,
+          "score_sparse": 0.0,
+          "score_rrf": 0.1,
+          "score_zfuse": -2.0754,
+          "jd": {
+            "job_id": "4457716031",
+            "title": "LẬP TRÌNH VIÊN BACKEND",
+            "role_type": "backend",
+            "must_have_skills": [
+              "Java",
+              "SQL",
+              "Spring Boot",
+              "Cloud",
+              "APIs"
+            ],
+            "nice_to_have_skills": [
+              "Git",
+              "MySQL",
+              "Firebase"
+            ],
+            "min_exp_years": null,
+            "responsibilities": "Xây dựng hệ thống quản trị cho nhà xe với spring-boot java.\nThiết kế hệ thống web code\nPhát triển và cấu trúc lại code của bạn mỗi ngày\nTham gia vào những buổi thảo luận của nhóm",
+            "requirements": "Tiếng Anh: có thể giao tiếp và đọc hiểu ở mức khá\nCó kinh nghiệm làm việc với các ngôn ngữ lập trình: Java, SQL.\nĐã từng làm những dự án với Spring Boot.\nKhả năng giao tiếp tốt, rõ ràng, mạch lạc\nCó khả năng làm việc theo nhóm, kĩ năng quản lý thời gian tốt\nCó khả năng phân tích và phát hiện vấn đề\nCó kinh nghiệm triển khai trên Cloud.\nCó khả năng tích hợp hệ thống thông qua APIs",
+            "required_years": null
+          }
+        },
+        {
+          "rank": 6,
+          "job_id": "4502322428",
+          "title": "Senior Back-End Golang/Java Developer",
+          "company": "Ban Vien Corporation",
+          "url": "https://vn.linkedin.com/jobs/view/senior-back-end-golang-java-developer-at-ban-vien-corporation-4502322428",
+          "score_dense": 0.6664,
+          "score_sparse": 0.098,
+          "score_rrf": 0.1818,
+          "score_zfuse": 1.5235,
+          "jd": {
+            "job_id": "4502322428",
+            "title": "Backend Software Engineer",
+            "role_type": "backend",
+            "must_have_skills": [
+              "Go",
+              "Java",
+              "Scala",
+              "SQL Server",
+              "MySQL",
+              "Microservices",
+              "OOP",
+              "Functional Programming",
+              "ActiveMQ",
+              "Apache Kafka",
+              "Redis",
+              "TeamCity",
+              "Docker",
+              "Kubernetes",
+              "Argo CD",
+              "Helm",
+              "Linux",
+              "TDD",
+              "Elasticsearch",
+              "Solr"
+            ],
+            "nice_to_have_skills": [
+              "AWS",
+              "Azure",
+              "Grafana",
+              "Splunk"
+            ],
+            "min_exp_years": 5.0,
+            "responsibilities": "• Requirement Analysis: communicating with PM to get, understand and analysis requirement via Scrum planning or meetings.\n• Design: good knowledge of database design, system design and the architecture of the system.\n• Coding: implementing tasks applying unit test, ORM framework, web framework, and SOLID principles.\n• Integration Test: implement and maintain integration testing with CI.\n• Deployment: implement CI/CD flows/pipelines with TeamCity, Argo CD, Helm, Kubernetes, Docker.\n• Code review and bug fixing.",
+            "requirements": "• Bachelor’s degree or above in Computer Science, Computer Engineering, Information Technology, or equivalent.\n• Upper-intermediate proficiency in Golang; strong Java/Scala experience is also acceptable.\n• Minimum 5 years of experience as a backend software engineer.\n• Experience with microservices architecture, OOP or functional programming, and design patterns.\n• Experience with message queuing technology such as ActiveMQ, Apache Kafka, or Redis.\n• Familiarity with modern build/deploy pipelines and tools.\n• Good knowledge of Linux and related tools.\n• Knowledge of unit testing and TDD.\n• Experience with monitoring tools and indexing/search libraries.",
+            "required_years": 5.0
+          }
+        },
+        {
+          "rank": 7,
+          "job_id": "4503645015",
+          "title": "Senior Backend Developer",
+          "company": "GemPages",
+          "url": "https://vn.linkedin.com/jobs/view/senior-backend-developer-at-gempages-4503645015",
+          "score_dense": 0.5915,
+          "score_sparse": 0.0953,
+          "score_rrf": 0.136,
+          "score_zfuse": 0.3241,
+          "jd": {
+            "job_id": "4503645015",
+            "title": "Senior Backend Developer",
+            "role_type": "backend",
+            "must_have_skills": [
+              "Go",
+              "GraphQL",
+              "RESTful APIs",
+              "PostgreSQL",
+              "Docker",
+              "CI/CD",
+              "AWS",
+              "GCP"
+            ],
+            "nice_to_have_skills": [
+              "Shopify API",
+              "Node.js",
+              "Grafana",
+              "Prometheus",
+              "Sentry",
+              "Kubernetes"
+            ],
+            "min_exp_years": 5.0,
+            "responsibilities": "Design, build and maintain backend services in Go, including GraphQL/REST APIs and PostgreSQL schemas\nBuild async/background processing and integrate with the Shopify API\nReview code, write tests, and deploy through CI/CD on AWS/GCP\nProfile and optimize service performance (latency, throughput, memory, DB load)\nMonitor production, resolve incidents, and keep improving system reliability\nMentor teammates and contribute to architecture decisions",
+            "requirements": "Strong hands-on experience in Go (Golang) or an equivalent language and a willingness to work primarily in Go\nSolid experience designing and building GraphQL, RESTful APIs and scalable backend services\nGood knowledge of relational databases (PostgreSQL preferred): schema design, query optimization, indexing\nExperience profiling and optimizing service performance (latency, throughput, memory, DB load)\nFamiliarity with caching, message queues, and asynchronous or background job processing\nExperience with Docker, CI/CD, and cloud infrastructure (AWS/GCP)\nGood understanding of system design, testing, and clean code practices\nAble to work independently\nAble to read and understand English documentation relevant to the role",
+            "required_years": 5.0
+          }
+        },
+        {
+          "rank": 8,
+          "job_id": "4462515204",
+          "title": "(Senior) Backend Engineer (.NET + Azure) - ID193",
+          "company": "CODE LEAP",
+          "url": "https://vn.linkedin.com/jobs/view/senior-backend-engineer-net-%2B-azure-id193-at-code-leap-4462515204",
+          "score_dense": 0.6371,
+          "score_sparse": 0.0413,
+          "score_rrf": 0.1325,
+          "score_zfuse": 0.0525,
+          "jd": {
+            "job_id": "4462515204",
+            "title": "Backend Engineer (.NET + Azure)",
+            "role_type": "backend",
+            "must_have_skills": [
+              "C#",
+              ".NET",
+              "Microsoft Azure",
+              "RESTful APIs",
+              "SQL Server",
+              "CosmosDB",
+              "NoSQL",
+              "Unit Testing"
+            ],
+            "nice_to_have_skills": [
+              "Azure Container Registry",
+              "AKS",
+              "API Management",
+              "Azure FrontDoor",
+              "Private Link",
+              "WAF",
+              "Azure DNS",
+              "Managed Identity",
+              "VNet",
+              "Network Security Group",
+              "Defender for Cloud",
+              "Onion Architecture",
+              "Domain-Driven Design",
+              "Event-Driven Architecture",
+              "Clean Architecture",
+              "Cursor",
+              "Claude"
+            ],
+            "min_exp_years": 4.0,
+            "responsibilities": "Develop scalable, maintainable software solutions using C# and .NET\nDesign and integrate RESTful APIs adhering to industry standards and best practices\nImplement monitoring and logging using tools like Sentry, or Azure Application Insights\nEnsure secure communication, authentication, and authorization across services following industry security standards\nWrite and maintain unit tests and integration tests to ensure code reliability\nCollaborate with frontend developers, QA, and BA/PO through code reviews and knowledge-sharing\nOptimize code quality, performance, and reliability continuously\nPrepare and update technical documentation\nStay current with emerging technologies and industry trends",
+            "requirements": "4+ years of experience in C# and .NET\nProven expertise in designing and building RESTful APIs\nDeep hands-on experience with Microsoft Azure with Container Registry; AKS; API management\nFamiliar with Azure services such as FrontDoor, Private link, WAF, DNS & Private DNS zone, Managed Identity, VNet, Network security group, Defender for cloud\nExperience with databases (e.g., SQL Server, CosmosDB, NoSQL)\nProficient in unit testing and test automation frameworks\nSolid understanding of software design patterns and development best practices\nExperience with architectures like Onion, DDD, Event-Driven, or Clean Architecture\nFamiliar with leveraging AI-assisted development tools (e.g., Cursor, Claude) to improve productivity and code quality\nStrong problem-solving, communication, and collaboration skills\nProficiency in English (written and verbal)",
+            "required_years": 4.0
+          }
+        },
+        {
+          "rank": 9,
+          "job_id": "4500803423",
+          "title": "[iKame Apps] Senior Backend Developer (NodeJS/ NestJS)",
+          "company": "iKame Global",
+          "url": "https://vn.linkedin.com/jobs/view/ikame-apps-senior-backend-developer-nodejs-nestjs-at-ikame-global-4500803423",
+          "score_dense": 0.5972,
+          "score_sparse": 0.0679,
+          "score_rrf": 0.1325,
+          "score_zfuse": -0.0811,
+          "jd": {
+            "job_id": "4500803423",
+            "title": "Backend",
+            "role_type": "backend",
+            "must_have_skills": [
+              "Node.js",
+              "Express.js",
+              "NestJS",
+              "SQL",
+              "RESTful API",
+              "GraphQL",
+              "WebSocket",
+              "System Design"
+            ],
+            "nice_to_have_skills": [
+              "Docker",
+              "AWS",
+              "GCP",
+              "CI/CD"
+            ],
+            "min_exp_years": 5.0,
+            "responsibilities": "Tham gia xây dựng và maintain các dự án Backend sử dụng NodeJS (ExpressJS, NestJS).\nThiết kế, phát triển và triển khai các giải pháp scalable, reliable, secure.\nTriển khai các tính năng theo yêu cầu nghiệp vụ, đáp ứng nhu cầu vận hành thực tế.\nPhối hợp theo dõi, kiểm tra và đánh giá hiệu năng, chất lượng hệ thống, phân tích và xử lý sự cố/lỗi phát sinh.\nTìm hiểu, nghiên cứu và đề xuất áp dụng các công nghệ mới nhằm nâng cao chất lượng sản phẩm.\nMentor, hướng dẫn về mặt kỹ thuật cho các bạn Junior/Mid trong team.",
+            "requirements": "Tối thiểu 5 năm kinh nghiệm lập trình Backend. Đã từng làm việc thực tế với các hệ thống lớn, yêu cầu hiệu năng cao (High performance, CCU cao).\nThành thạo NodeJS. Yêu cầu bắt buộc có ít nhất 2 năm kinh nghiệm với NestJS.\nCó kinh nghiệm thiết kế và đặc biệt là kỹ năng tối ưu hóa Database (SQL).\nSystem Design: Có khả năng thiết kế kiến trúc sản phẩm, xây dựng hệ thống chịu tải cao và có khả năng mở rộng\nKinh nghiệm với RESTful API, GraphQL, WebSocket. (Điểm cộng: Docker, Cloud AWS/GCP, CI/CD).\nTư duy solution-oriented, không chỉ code theo task mà phải hiểu bài toán để đưa ra giải pháp tối ưu.\nCó định hướng rõ ràng trong 3 năm tới tập trung sâu về Technical.\nCó khả năng tự chủ công việc cao và có trách nhiệm.\nThích vọc vạch, tìm tòi và cập nhật các công nghệ/xu hướng mới.",
+            "required_years": 5.0
+          }
+        },
+        {
+          "rank": 10,
+          "job_id": "4502349744",
+          "title": "[Cau giay - HN] Senior Java Developer - up to 60M",
+          "company": "VMO",
+          "url": "https://vn.linkedin.com/jobs/view/cau-giay-hn-senior-java-developer-up-to-60m-at-vmo-4502349744",
+          "score_dense": 0.6371,
+          "score_sparse": 0.0419,
+          "score_rrf": 0.1303,
+          "score_zfuse": 0.0641,
+          "jd": {
+            "job_id": "4502349744",
+            "title": null,
+            "role_type": "backend",
+            "must_have_skills": [
+              "Java",
+              "Spring Boot",
+              "Kafka",
+              "RabbitMQ",
+              "Pulsar",
+              "SQS",
+              "MongoDB",
+              "OpenSearch",
+              "Elasticsearch",
+              "DynamoDB",
+              "Docker",
+              "Maven",
+              "Gradle",
+              "JUnit",
+              "Testcontainers"
+            ],
+            "nice_to_have_skills": [
+              "Kubernetes",
+              "Resilience4j",
+              "OpenAPI",
+              "JSON Schema",
+              "Protobuf",
+              "Avro",
+              "AWS",
+              "Azure",
+              "CI/CD",
+              "Go",
+              "TypeScript",
+              "Rust"
+            ],
+            "min_exp_years": 6.0,
+            "responsibilities": "Architecture & Development: Design, build, and operate resilient Spring Boot microservices powering distributed job orchestration and data ingestion.\nEvent Streaming: Manage message broker pipelines, ensuring idempotency, strict ordering, retries, and backpressure handling.\nData Pipelines & Storage: Optimize indexing throughput performance across document and search stores (MongoDB, OpenSearch/Elasticsearch).\nDistributed Scheduling: Build and scale distributed workload schedulers deployed on Kubernetes.\nEngineering Standards: Design reviews, enforce comprehensive automated testing (unit/integration), and maintain robust security practices.",
+            "requirements": "6+ years of backend engineering experience with deep expertise in Java 17+ and Spring Boot 3.\nDistributed Messaging: Production experience with message brokers (Kafka preferred; RabbitMQ, Pulsar, or SQS).\nConcurrency & Asynchronous Systems: Strong command of thread management, non-blocking I/O, async execution models, and associated failure modes.\nDatabases: Practical experience with NoSQL document or search databases (MongoDB, OpenSearch/Elasticsearch, DynamoDB)\nBuild Tools & Containerization: Proficiency with Docker containerization and multi-module Maven or Gradle build systems.\nTesting & Observability: Rigorous approach to automated testing (JUnit 5, Testcontainers) and root-cause analysis via distributed logs, metrics, and traces.\nTechnical Communication: Ability to write clear design proposals, architecture specifications, and code review feedback.\nEnglish skill: Upper - Intermediate",
+            "required_years": 6.0
+          }
+        }
+      ]
+    },
+    {
+      "title": "Python Developer",
+      "jobs": [
+        {
+          "rank": 1,
+          "job_id": "4501420235",
+          "title": "[HN] Python Backend",
+          "company": "SETA International Careers",
+          "url": "https://vn.linkedin.com/jobs/view/hn-python-backend-at-seta-international-careers-4501420235",
+          "score_dense": 0.6817,
+          "score_sparse": 0.2018,
+          "score_rrf": 0.1678,
+          "score_zfuse": 1.0822,
+          "jd": {
+            "job_id": "4501420235",
+            "title": "Python Backend Engineer – APIs & Infrastructure Automation",
+            "role_type": "backend",
+            "must_have_skills": [
+              "Python",
+              "FastAPI",
+              "Django",
+              "Flask",
+              "Linux",
+              "SSH",
+              "REST APIs",
+              "SQL",
+              "Git",
+              "Docker",
+              "CI/CD",
+              "GCP",
+              "AWS",
+              "Azure"
+            ],
+            "nice_to_have_skills": [
+              "Java",
+              "Spring Boot",
+              "Apache Airflow",
+              "Cloud Composer",
+              "Camunda BPMN",
+              "Ansible",
+              "Terraform"
+            ],
+            "min_exp_years": 3.0,
+            "responsibilities": "Design, develop, and maintain Python backend services, REST APIs, and reusable automation components.\nImplement business logic for request validation, execution, result verification, and status management.\nIntegrate internal systems, external REST APIs, databases, and remote Linux hosts through APIs and SSH.\nDevelop Python automation for infrastructure and network operations, including remote checks, file discovery, and provisioning tasks.\nBuild workflows with scheduling, dependencies, persistent task states, and recovery from failures.\nImplement concurrent processing using queues, workers, or thread pools, including handling partial failures across multiple hosts.\nEnsure reliable execution through timeouts, appropriate retry strategies, idempotency, and duplicate prevention.\nWrite SQL queries and use transactions, constraints, and database locking to protect data consistency.\nWrite unit and integration tests, mock external dependencies, and participate in code reviews.\nApply secure configuration loading, input validation, and safe remote command execution practices.\nSupport deployment, logging, monitoring, and troubleshooting in collaboration with infrastructure teams.\nCommunicate directly with international stakeholders to clarify requirements and discuss technical solutions.",
+            "requirements": "3+ years of relevant engineering experience, with strong hands-on Python backend development.\nExperience building and maintaining production backend services and REST APIs using FastAPI, Django, Flask, or equivalent frameworks.\nPractical experience writing Python tools or services to automate Linux, network, or infrastructure operations.\nWorking knowledge of Linux, SSH, networking fundamentals, remote access, and connection troubleshooting.\nExperience integrating external APIs, including authentication, HTTP error handling, timeouts, and retry strategies.\nUnderstanding of asynchronous and concurrent processing, including queues, workers, thread pools, and concurrency limits.\nUnderstanding of workflow orchestration, task dependencies, execution states, failure recovery, and safe re-execution.\nGood practical SQL skills, including queries and JOINs; familiarity with transactions, unique constraints, and row-level locking. Advanced analytical SQL is not required.\nExperience writing automated tests using pytest, unittest, or equivalent frameworks, including mocks and failure scenarios.\nAwareness of secure YAML/configuration parsing, command injection risks, and safe handling of user-provided input.\nHands-on cloud experience. GCP is preferred; AWS or Azure is also accepted.\nFamiliarity with Git, Docker, CI/CD, logging, and monitoring.\nGood spoken and written English, with the ability to explain technical decisions and individual contributions clearly.",
+            "required_years": 3.0
+          }
+        },
+        {
+          "rank": 2,
+          "job_id": "4442764163",
+          "title": "[Hà Nội] Senior Python Developer - 2 năm kinh nghiệm",
+          "company": "VHEC CORP",
+          "url": "https://vn.linkedin.com/jobs/view/h%C3%A0-n%E1%BB%99i-senior-python-developer-2-n%C4%83m-kinh-nghi%E1%BB%87m-at-vhec-corp-4442764163",
+          "score_dense": 0.6032,
+          "score_sparse": 0.2914,
+          "score_rrf": 0.1497,
+          "score_zfuse": 0.6366,
+          "jd": {
+            "job_id": "4442764163",
+            "title": "Senior Python Developer",
+            "role_type": "backend",
+            "must_have_skills": [
+              "Python",
+              "Django Rest Framework",
+              "Chalice",
+              "Flask",
+              "FastAPI",
+              "PostgreSQL",
+              "MySQL",
+              "MongoDB",
+              "Git",
+              "GitHub",
+              "Docker"
+            ],
+            "nice_to_have_skills": [
+              "JavaScript",
+              "TypeScript",
+              "Vue.js",
+              "Nuxt.js",
+              "Vuetify",
+              "React",
+              "HTML",
+              "CSS",
+              "Bootstrap",
+              "Google Cloud SQL"
+            ],
+            "min_exp_years": 2.0,
+            "responsibilities": "Tham gia phát triển các dự án với ngôn ngữ Python.\nNhận yêu cầu, phân tích và xử lý các task với độ khó cao.\nTraining cho các member tham gia dự án.\nThực hiện công việc khác theo khi dự án yêu cầu.",
+            "requirements": "Từ 2 năm kinh nghiệm lập trình hoặc triển khai dự án Python.\nThành thạo Django Rest Framework, hoặc Chalice Framework.\nCó kinh nghiệm Flask or FastAPI.\nCó kinh nghiệm JavaScript, TypeScript(VueJs, Nuxt, Vuetify, Reactjs) - Lợi thế.\nCó kiến thức tốt về HTML, CSS (Bootstrap)…\nCó kinh nghiệm PostgreSQL, MySQL, MongoDB, CloudSQL (google), thành thạo 1 DB cho SQL.\nCó kinh nghiệm về Git, Github, Docker.\nCó các chứng chỉ liên quan là một lợi thế.",
+            "required_years": 2.0
+          }
+        },
+        {
+          "rank": 3,
+          "job_id": "4207844405",
+          "title": "Python Developer",
+          "company": "NMS",
+          "url": "https://vn.linkedin.com/jobs/view/python-developer-at-nms-4207844405",
+          "score_dense": 0.6319,
+          "score_sparse": 0.037,
+          "score_rrf": 0.1241,
+          "score_zfuse": -0.5163,
+          "jd": {
+            "job_id": "4207844405",
+            "title": null,
+            "role_type": "backend",
+            "must_have_skills": [
+              "Python",
+              "Django",
+              "Odoo",
+              "Linux",
+              "Design Patterns"
+            ],
+            "nice_to_have_skills": [
+              "Agile",
+              "Scrum"
+            ],
+            "min_exp_years": 2.0,
+            "responsibilities": "Tham gia vào toàn bộ vòng đời của ứng dụng, tập trung và coding và debug các dự án website và hệ thống\nViết API kết nối giữa các hệ thống, và phục vụ trao đổi dữ liệu với mobile & front-end\nThu thập và xử lí các yêu cầu thiết kế và kĩ thuật\nNghiên cứu và áp dụng các công nghệ mới để tối ưu hóa hiệu quả phát triển sản phẩm.\nPhân tích yêu cầu, thiết kế hệ thống.\nTối ưu hiệu năng hệ thống",
+            "requirements": "Từ 2 năm kinh nghiệm trở lên làm Python/Dejango hoặc Python/Odoo\nCó kinh nghiệm hoặc kiến thức về hệ thống vận hành Linux\nCó kiến thức Design Pattern và thiết kế hệ thống\nHiểu biết hoặc từng làm việc theo mô hình Agile/Scrum.",
+            "required_years": 2.0
+          }
+        },
+        {
+          "rank": 4,
+          "job_id": "4486878079",
+          "title": "Backend Engineer (Python, SQL, English)",
+          "company": "Restaff - House Of Norway",
+          "url": "https://vn.linkedin.com/jobs/view/backend-engineer-python-sql-english-at-restaff-house-of-norway-4486878079",
+          "score_dense": 0.6288,
+          "score_sparse": 0.0395,
+          "score_rrf": 0.1222,
+          "score_zfuse": -0.54,
+          "jd": {
+            "job_id": "4486878079",
+            "title": "Backend Developer",
+            "role_type": "backend",
+            "must_have_skills": [
+              "Python",
+              "SQL",
+              "Data Structures",
+              "Algorithms",
+              "Relational Databases"
+            ],
+            "nice_to_have_skills": [
+              "ERP",
+              "Financial Systems",
+              "Healthcare Software",
+              "Enterprise Applications",
+              "Backend Frameworks",
+              "Software Architecture"
+            ],
+            "min_exp_years": 1.0,
+            "responsibilities": "Develop, maintain, and enhance backend applications with complex business logic.\nWrite clean, efficient, and maintainable code.\nAnalyze business requirements and translate them into technical solutions.\nWork with SQL databases to manage and process data.\nAnalyze existing codebases, troubleshoot issues, and debug technical problems.\nOptimize application logic and improve system performance.\nCollaborate with team members to deliver reliable software solutions.\nLearn and adapt to new programming languages and technologies.",
+            "requirements": "At least 1 year of experience in Backend Development or Software Engineering (for Junior level); relevant experience and demonstrated technical capabilities for Mid-level and Senior candidates.\nHands-on experience with Python and SQL.\nStrong programming fundamentals and a solid understanding of core programming concepts.\nGood knowledge of Data Structures and Algorithms, including arrays, lists, stacks, functions, conditions, and basic algorithmic concepts.\nStrong logical thinking, analytical skills, and problem-solving abilities.\nExperience working with relational databases.\nAbility to understand existing codebases, trace errors, debug issues, and work with unfamiliar systems.\nGood English communication skills, with the ability to explain technical approaches and problem-solving methods.\nWillingness to learn new programming languages and adapt to different technical environments.",
+            "required_years": 1.0
+          }
+        },
+        {
+          "rank": 5,
+          "job_id": "4434280116",
+          "title": "Python Dev, AI engineer",
+          "company": "VietFunding - Venture Builder for Early-Stages Startup",
+          "url": "https://vn.linkedin.com/jobs/view/python-dev-ai-engineer-at-vietfunding-venture-builder-for-early-stages-startup-4434280116",
+          "score_dense": 0.5583,
+          "score_sparse": 0.0778,
+          "score_rrf": 0.1115,
+          "score_zfuse": -1.191,
+          "jd": {
+            "job_id": "4434280116",
+            "title": "Backend Developer",
+            "role_type": "backend",
+            "must_have_skills": [
+              "Python",
+              "Linux",
+              "Git",
+              "MongoDB",
+              "MySQL",
+              "Redis",
+              "Flask",
+              "Django"
+            ],
+            "nice_to_have_skills": [],
+            "min_exp_years": 2.0,
+            "responsibilities": "- Thiết kế và phát triển backend có độ tin cậy, chịu tải cao cho hệ thống Dashboard của Public Cloud.\n- Tham gia vào maintain, refactor, tối ưu hiệu năng các dịch vụ cũ.\n- Tham gia vào review code.\n- Xử lý các issue về security, performance cho các backend để đảm bảo hệ thống chạy ổn định.",
+            "requirements": "- Tối thiểu 2 năm kinh nghiệm code Python\n- Thành thạo Python và standard library của Python\n- Tư duy toán học và thuật toán tốt.\n- Viết code “sạch”.\n- Thành thạo với các dịch vụ API-based và event-based communication.\n- Có kinh nghiệm sử dụng các database như MongoDB, MySQL, Redis; các Framework như Flask/Django…\n- Thành thạo Linux, sử dụng tốt môi trường command-line.\n- Biết sử dụng Git.\n- Chủ động, chăm chỉ update thông tin & kiến thức mới.",
+            "required_years": 2.0
+          }
+        },
+        {
+          "rank": 6,
+          "job_id": "4495174034",
+          "title": "Senior Python Engineer",
+          "company": "GFT Technologies APAC & GCC",
+          "url": "https://vn.linkedin.com/jobs/view/senior-python-engineer-at-gft-technologies-apac-gcc-4495174034",
+          "score_dense": 0.6755,
+          "score_sparse": 0.2022,
+          "score_rrf": 0.1667,
+          "score_zfuse": 1.0078,
+          "jd": {
+            "job_id": "4495174034",
+            "title": "Senior Python Engineer",
+            "role_type": "backend",
+            "must_have_skills": [
+              "Python",
+              "FastAPI",
+              "RESTful APIs",
+              "OpenAPI",
+              "SQLAlchemy",
+              "PostgreSQL",
+              "Oracle",
+              "SQL",
+              "Pydantic",
+              "Microsoft Azure",
+              "OAuth 2.0",
+              "OpenID Connect",
+              "JWT",
+              "Docker",
+              "CI/CD",
+              "pytest"
+            ],
+            "nice_to_have_skills": [
+              "Microsoft Entra ID",
+              "Azure Key Vault",
+              "Managed Identity",
+              "Workload Identity",
+              "Azure Monitor",
+              "Starlette",
+              "Uvicorn",
+              "Gunicorn",
+              "HTTPX",
+              "python-oracledb",
+              "OpenTelemetry",
+              "Application Insights",
+              "structlog",
+              "Tenacity",
+              "PyBreaker",
+              "APScheduler",
+              "pytest-asyncio",
+              "Testcontainers",
+              "RESPX",
+              "Hypothesis",
+              "Schemathesis",
+              "Ruff",
+              "mypy",
+              "pip-tools",
+              "Bandit",
+              "pip-audit",
+              "SonarQube",
+              "Gitleaks",
+              "Kubernetes"
+            ],
+            "min_exp_years": 10.0,
+            "responsibilities": "Design, develop, and maintain scalable backend applications and services using Python and Fast API.\nDesign and implement RESTful APIs following Open API specifications and API-first development principles.\nDevelop asynchronous and concurrent applications to ensure system performance, scalability, and responsiveness.\nImplement data access layers, database integrations, transaction management, and schema migrations using SQL Alchemy, PostgreSQL, and Oracle.\nIntegrate backend applications with existing enterprise systems and Microsoft Azure services.\nImplement secure authentication, authorization, token validation, and secrets management using Microsoft Entra ID and Azure Key Vault.\nDesign and implement resilient application components, including retry mechanisms, circuit breakers, scheduled jobs, and reliable transaction processing.\nDevelop and maintain automated unit, integration, and API contract tests to ensure software quality and reliability.\nImplement application monitoring, distributed tracing, structured logging, and observability capabilities.\nSupport containerization, CI/CD processes, application deployment, and production troubleshooting.\nParticipate in technical design discussions, architecture reviews, code reviews, and engineering best practices.\nIdentify and resolve technical issues, performance bottlenecks, security vulnerabilities, and technical debt.\nMaintain technical documentation covering application design, API specifications, integrations, and dependencies.\nProvide technical guidance, knowledge sharing, and mentoring to other engineers.\nEnsure solutions comply with enterprise architecture, security, governance, and software development standards.",
+            "requirements": "At least 10 years of professional software development experience, including strong hands-on experience in Python backend development.\nStrong proficiency in modern Python, including object-oriented programming, type hints, exception handling, asynchronous programming (async/await), and dependency management.\nHands-on experience with Fast API or other modern Python web frameworks, with the ability to work effectively with Fast API.\nStrong experience designing, developing, and integrating RESTful APIs and working with Open API specifications.\nExperience with data validation, serialization, and application configuration using Pydantic or similar libraries.\nStrong experience with relational databases, particularly PostgreSQL and/or Oracle, including SQL, database design, transaction management, and query optimization.\nPractical experience with ORM frameworks such as SQL Alchemy and database migration tools such as Alembic.\nGood understanding of software architecture, design patterns, SOLID principles, clean code, and maintainable application design.\nExperience working with Microsoft Azure or comparable cloud environments.\nGood understanding of application security, OAuth 2.0, OpenID Connect, JWT-based authentication, and role-based authorization.\nExperience with Docker, containerized applications, and CI/CD pipelines.\nExperience with automated testing using pytest or equivalent Python testing frameworks.\nGood understanding of distributed systems, application resilience, error handling, and fault tolerance.\nExperience with application logging, monitoring, performance optimization, and production troubleshooting.\nStrong analytical, problem-solving, and debugging skills.\nGood English communication skills and the ability to collaborate effectively with international business and technical stakeholders.",
+            "required_years": 10.0
+          }
+        },
+        {
+          "rank": 7,
+          "job_id": "4500275615",
+          "title": "Lập Trình Viên Backend (Python/AI/Microservices)",
+          "company": "Fox.ai.vn",
+          "url": "https://vn.linkedin.com/jobs/view/l%E1%BA%ADp-tr%C3%ACnh-vi%C3%AAn-backend-python-ai-microservices-at-fox-ai-vn-4500275615",
+          "score_dense": 0.6666,
+          "score_sparse": 0.0881,
+          "score_rrf": 0.1436,
+          "score_zfuse": 0.2196,
+          "jd": {
+            "job_id": "4500275615",
+            "title": null,
+            "role_type": "backend",
+            "must_have_skills": [
+              "Python",
+              "RESTful API",
+              "GraphQL",
+              "Postman",
+              "Docker",
+              "Kubernetes",
+              "PostgreSQL",
+              "NoSQL",
+              "ChromaDB",
+              "AWS",
+              "Google Cloud",
+              "Azure"
+            ],
+            "nice_to_have_skills": [
+              "NLP",
+              "Chatbot",
+              "Computer Vision",
+              "Machine Learning",
+              "Deep Learning",
+              "Qdrant",
+              "MongoDB",
+              "Redis",
+              "CI/CD",
+              "Jenkins",
+              "Travis CI",
+              "Agile",
+              "Scrum",
+              "DevOps"
+            ],
+            "min_exp_years": 1.0,
+            "responsibilities": "Xây dựng API và microservices: Thiết kế, triển khai và duy trì API hiệu suất cao.\nPhát triển hệ thống backend: Xây dựng các giải pháp backend mạnh mẽ và tối ưu.\nTích hợp với hệ thống khác: Làm việc cùng các nhóm Frontend và AI để đảm bảo tích hợp hiệu quả.\nQuản lý dữ liệu và bảo mật: Đảm bảo hệ thống có tính bảo mật và hiệu suất cao.\nHỗ trợ phát triển AI: Tham gia vào các dự án liên quan đến chatbot, NLP, machine learning, deep learning, computer vision.",
+            "requirements": "Kinh nghiệm Python: Ít nhất 1 năm kinh nghiệm lập trình với Python trong phát triển backend.\nKinh nghiệm API: Thành thạo trong việc xây dựng API trên RESTful API, GraphQL và kiểm thử API trên Postman.\nMicroservices: Có hiểu biết về microservices và các công cụ như Docker, Kubernetes.\nMachine Learning/AI: Có kinh nghiệm về NLP, Chatbot, Computer vision, Machine learning, Deep learning là lợi thế.\nCơ sở dữ liệu: Kinh nghiệm làm việc với ChromaDB, PostgreSQL, NoSQL (Qdrant, MongoDB, Redis…).\nCloud Services: Có hiểu biết về các cloud như AWS, Google Cloud, Azure hoặc triển khai On-premises.\nCode Quality: Nắm vững các best practices về clean code, reusable code, và unit testing.",
+            "required_years": 1.0
+          }
+        },
+        {
+          "rank": 8,
+          "job_id": "4378174365",
+          "title": "Python Developer",
+          "company": "Astek Vietnam",
+          "url": "https://vn.linkedin.com/jobs/view/python-developer-at-astek-vietnam-4378174365",
+          "score_dense": 0.6124,
+          "score_sparse": 0.1939,
+          "score_rrf": 0.1339,
+          "score_zfuse": 0.1727,
+          "jd": {
+            "job_id": "4378174365",
+            "title": "PYTHON DEVELOPER",
+            "role_type": "backend",
+            "must_have_skills": [
+              "Python",
+              "Flask",
+              "FastAPI",
+              "English"
+            ],
+            "nice_to_have_skills": [
+              "Frontend",
+              "Aviation domain",
+              "Selenium",
+              "Cucumber",
+              "Appium",
+              "Cypress",
+              "Playwright",
+              "Robot Framework"
+            ],
+            "min_exp_years": 4.0,
+            "responsibilities": "Develop backend systems using Python, Flask, and FastAPI. Collaborate in agile development teams using BDD/TDD approaches.",
+            "requirements": "Bachelor's or Master's degree in Computer Science, Engineering, or related fields. At least 4+ years experience in Python. At least 6 year experience in software development. Strong Python skills and good English communication. Experience working with automation systems or robotics-related technologies.",
+            "required_years": 4.0
+          }
+        },
+        {
+          "rank": 9,
+          "job_id": "4447327916",
+          "title": "Python Django Developer (E-commerce)",
+          "company": "BKPlus Software",
+          "url": "https://vn.linkedin.com/jobs/view/python-django-developer-e-commerce-at-bkplus-software-4447327916",
+          "score_dense": 0.5816,
+          "score_sparse": 0.0828,
+          "score_rrf": 0.1181,
+          "score_zfuse": -0.8718,
+          "jd": {
+            "job_id": "4447327916",
+            "title": "Python Developer",
+            "role_type": "backend",
+            "must_have_skills": [
+              "Python",
+              "Django",
+              "HTML5",
+              "CSS3",
+              "JavaScript",
+              "RESTful APIs",
+              "PostgreSQL",
+              "MySQL",
+              "MongoDB",
+              "Git"
+            ],
+            "nice_to_have_skills": [],
+            "min_exp_years": 2.0,
+            "responsibilities": "Develop, maintain, and optimize e-commerce platforms using Python and Django framework\nDesign and implement scalable backend services, APIs, and integrations with third-party services like payment gateways, logistics providers, and marketing tools.\nCollaborate with the product team to understand business requirements and translate them into technical solutions.\nEnsure database optimization and system performance for high-traffic e-commerce websites.\nTroubleshoot and resolve issues related to e-commerce functionality, data handling, and API integrations.\nConduct regular code reviews and maintain coding standards across the team.\nStay up-to-date with the latest trends in Python, Django, and e-commerce technologies",
+            "requirements": "Bachelor’s degree in Computer Science, Software Engineering, or a related field.\n2-3 years of experience as a Python Developer\nProficiency in Python and the Django framework.Strong understanding of front-end technologies: HTML5, CSS3, JavaScript.\nExperience developing RESTful APIs.\nKnowledge of databases: PostgreSQL, MySQL, or MongoDB.Version control experience (Git).\nGood English communication skills\nStrong problem-solving and analytical skills.\nExcellent communication and teamwork abilities.\nSelf-motivated and able to work independently.",
+            "required_years": 2.0
+          }
+        }
+      ]
+    }
+  ],
+  "rubric": [
+    {
+      "job_id": "4440955054",
+      "total": 2.43,
+      "skills_match": {
+        "score": 1.07,
+        "must": {
+          "met": [
+            "APIs"
+          ],
+          "missing": [
+            "Databases",
+            "Authentication",
+            "Authorization",
+            "Queues",
+            "Events",
+            "Backend Engineering"
+          ]
+        },
+        "nice": {
+          "met": [],
+          "missing": [
+            "Fintech",
+            "Payments",
+            "Banking",
+            "Wallet",
+            "KYC",
+            "Fraud Detection",
+            "Risk Management"
+          ]
+        },
+        "no_skill_info": false
+      },
+      "criteria": {
+        "experience_relevance": {
+          "score": 4,
+          "llm_score": 4,
+          "evidence_ok": true,
+          "cv_evidence": "Built scalable REST APIs with FastAPI and PostgreSQL, containerized with Docker Compose, and deployed via Render/Vercel/Neon",
+          "jd_evidence": "We are looking for backend engineers to build the core systems behind BJAK's AI Neobank app.",
+          "reason": "The candidate has some backend API experience using Python frameworks like FastAPI, but their primary professional background is focused on AI engineering rather than large-scale financial backend systems."
+        },
+        "domain_fit": {
+          "score": 2,
+          "llm_score": 2,
+          "evidence_ok": true,
+          "cv_evidence": "Developed the AI core of an end-to-end Speech-to-IPA pronunciation correction system, awarded Second Prize in a company-wide AI competition",
+          "jd_evidence": "Fintech, payments, banking, wallet, KYC, fraud or risk experience is a strong plus, but not required if fundamentals are strong.",
+          "reason": "The candidate's experience is heavily oriented towards AI/ML research and computer vision/speech models rather than fintech, banking, or payments domains."
+        }
+      },
+      "flags": []
+    },
+    {
+      "job_id": "4492486001",
+      "total": 1.84,
+      "skills_match": {
+        "score": 1.11,
+        "must": {
+          "met": [
+            "Git"
+          ],
+          "missing": [
+            "Go",
+            "AWS Lambda",
+            "NoSQL",
+            "MongoDB",
+            "Claude Code",
+            "RESTful API",
+            "Unit Testing",
+            "TDD"
+          ]
+        },
+        "nice": {
+          "met": [],
+          "missing": []
+        },
+        "no_skill_info": false
+      },
+      "criteria": {
+        "experience_relevance": {
+          "score": 2,
+          "llm_score": 2,
+          "evidence_ok": true,
+          "cv_evidence": "Software Engineer 1 - April 2025 - Present",
+          "jd_evidence": "3+ years of professional experience in Golang development.",
+          "reason": "The candidate has Python and AI engineering experience but lacks the required 3+ years of professional Golang and AWS Serverless development."
+        },
+        "domain_fit": {
+          "score": 3,
+          "llm_score": 3,
+          "evidence_ok": false,
+          "cv_evidence": "AI Engineer with hands-on experience across the AI stack - from computer vision (CNN, landmark detection, ONNX inference) and speech (wav2vec2 fine-tuning) to LLM-powered applications (structured extraction, embedding-based matching).",
+          "jd_evidence": "We are looking for a highly skilled Backend Engineer who is not only a master of Golang and AWS Serverless but also a pioneer in AI-augmented development.",
+          "reason": "The JD focuses heavily on Golang backend engineering and AWS Serverless for e-commerce SaaS, whereas the candidate's profile is oriented towards AI engineering and Python."
+        }
+      },
+      "flags": [
+        "domain_fit: bằng chứng không kiểm chứng được"
+      ]
+    },
+    {
+      "job_id": "4441975571",
+      "total": 2.76,
+      "skills_match": {
+        "score": 3.39,
+        "must": {
+          "met": [
+            "PostgreSQL",
+            "Git"
+          ],
+          "missing": [
+            "Spring Boot",
+            "MongoDB",
+            "Elasticsearch",
+            "Spring Security",
+            "REST API"
+          ]
+        },
+        "nice": {
+          "met": [
+            "Redis",
+            "Docker",
+            "CI/CD"
+          ],
+          "missing": [
+            "Kubernetes",
+            "JWT",
+            "OAuth2"
+          ]
+        },
+        "no_skill_info": false
+      },
+      "criteria": {
+        "experience_relevance": {
+          "score": 2,
+          "llm_score": 2,
+          "evidence_ok": true,
+          "cv_evidence": "Built scalable REST APIs with FastAPI and PostgreSQL, containerized with Docker Compose, and deployed via Render/Vercel/Neon",
+          "jd_evidence": "Phát triển, triển khai và tối ưu API/RESTful services bằng Spring Boot.",
+          "reason": "The candidate has backend and database experience with Python (FastAPI/Flask) and PostgreSQL, but completely lacks the mandatory Spring Boot experience required by the JD."
+        },
+        "domain_fit": {
+          "score": 3,
+          "llm_score": 3,
+          "evidence_ok": false,
+          "cv_evidence": "Backend & Infrastructure: Python (FastAPI, Flask), PostgreSQL, Redis, Celery, Docker, Docker Compose, Linux",
+          "jd_evidence": "Thiết kế, xây dựng và quản lý cơ sở dữ liệu (PostgreSQL, MongoDB, Elasticsearch), đảm bảo hiệu năng và khả năng mở rộng.",
+          "reason": "While the candidate matches some general backend tools like PostgreSQL, Redis, and Docker, their core profile is heavily focused on AI/ML engineering rather than enterprise Java/Spring Boot backend development."
+        }
+      },
+      "flags": [
+        "domain_fit: bằng chứng không kiểm chứng được"
+      ]
+    },
+    {
+      "job_id": "4500289266",
+      "total": 2.04,
+      "skills_match": {
+        "score": 1.6,
+        "must": {
+          "met": [
+            "PostgreSQL",
+            "Redis",
+            "Git"
+          ],
+          "missing": [
+            ".NET Core",
+            "SQL Server",
+            "Clean Architecture",
+            "SOLID principles",
+            "DDD",
+            "Design Patterns",
+            "RabbitMQ",
+            "Kafka",
+            "JWT",
+            "OAuth2",
+            "Azure DevOps",
+            "GitLab CI",
+            "Jenkins",
+            "Agile/Scrum"
+          ]
+        },
+        "nice": {
+          "met": [
+            "Docker"
+          ],
+          "missing": [
+            "Microservices",
+            "Kubernetes",
+            "SignalR",
+            "gRPC",
+            "GraphQL",
+            "Prometheus",
+            "Grafana",
+            "ELK Stack"
+          ]
+        },
+        "no_skill_info": false
+      },
+      "criteria": {
+        "experience_relevance": {
+          "score": 2,
+          "llm_score": 2,
+          "evidence_ok": false,
+          "cv_evidence": "Developed scalable REST APIs with FastAPI and PostgreSQL, containerized with Docker Compose, and deployed via Render/Vercel/Neon",
+          "jd_evidence": "Từ 3 – 5 năm kinh nghiệm phát triển phần mềm backend bằng .NET Core.",
+          "reason": "The candidate has backend experience with Python (FastAPI/Flask) rather than the required 3-5 years of .NET Core experience."
+        },
+        "domain_fit": {
+          "score": 3,
+          "llm_score": 4,
+          "evidence_ok": false,
+          "cv_evidence": "Backend & Infrastructure: Python (FastAPI, Flask), PostgreSQL, Redis, Celery, Docker, Docker Compose, Linux",
+          "jd_evidence": "Có kinh nghiệm làm việc với SQL Server, PostgreSQL hoặc các hệ quản trị CSDL quan hệ.",
+          "reason": "The candidate matches some general backend technologies like PostgreSQL and Redis, but lacks the primary enterprise .NET Core and architectural stack requested."
+        }
+      },
+      "flags": [
+        "experience_relevance: bằng chứng không kiểm chứng được",
+        "domain_fit: bằng chứng không kiểm chứng được"
+      ]
+    },
+    {
+      "job_id": "4457716031",
+      "total": 1.73,
+      "skills_match": {
+        "score": 2.33,
+        "must": {
+          "met": [
+            "APIs"
+          ],
+          "missing": [
+            "Java",
+            "SQL",
+            "Spring Boot",
+            "Cloud"
+          ]
+        },
+        "nice": {
+          "met": [
+            "Git"
+          ],
+          "missing": [
+            "MySQL",
+            "Firebase"
+          ]
+        },
+        "no_skill_info": false
+      },
+      "criteria": {
+        "experience_relevance": {
+          "score": 1,
+          "llm_score": 1,
+          "evidence_ok": false,
+          "cv_evidence": "Developed scalable REST APIs with FastAPI and PostgreSQL, containerized with Docker Compose, and deployed via Render/Vercel/Neon",
+          "jd_evidence": "Xây dựng hệ thống quản trị cho nhà xe với spring-boot java.",
+          "reason": "The candidate has backend experience with Python (FastAPI/Flask) and PostgreSQL, but lacks the required Java and Spring Boot experience specified in the JD."
+        },
+        "domain_fit": {
+          "score": 2,
+          "llm_score": 2,
+          "evidence_ok": true,
+          "cv_evidence": "AI Engineer with hands-on experience across the AI stack - from computer vision (CNN, landmark detection, ONNX inference) and speech (wav2vec2 fine-tuning) to LLMpowered applications (structured extraction, embedding-based matching).",
+          "jd_evidence": "AN VUI là một startup SaaS cung cấp giải pháp quản lý tổng thể cho nhà xe vận tải đường dài.",
+          "reason": "The candidate's background is focused on AI engineering, computer vision, and speech processing, whereas the JD requires a backend developer for a SaaS transportation logistics startup."
+        }
+      },
+      "flags": [
+        "experience_relevance: bằng chứng không kiểm chứng được"
+      ]
+    },
+    {
+      "job_id": "4502322428",
+      "total": 1.85,
+      "skills_match": {
+        "score": 1.12,
+        "must": {
+          "met": [
+            "Redis",
+            "Docker",
+            "Linux"
+          ],
+          "missing": [
+            "Go",
+            "Java",
+            "Scala",
+            "SQL Server",
+            "MySQL",
+            "Microservices",
+            "OOP",
+            "Functional Programming",
+            "ActiveMQ",
+            "Apache Kafka",
+            "TeamCity",
+            "Kubernetes",
+            "Argo CD",
+            "Helm",
+            "TDD",
+            "Elasticsearch",
+            "Solr"
+          ]
+        },
+        "nice": {
+          "met": [],
+          "missing": [
+            "AWS",
+            "Azure",
+            "Grafana",
+            "Splunk"
+          ]
+        },
+        "no_skill_info": false
+      },
+      "criteria": {
+        "experience_relevance": {
+          "score": 2,
+          "llm_score": 2,
+          "evidence_ok": true,
+          "cv_evidence": "Software Engineer 1 - April 2025 - Present",
+          "jd_evidence": "Minimum 5 years of experience as a backend software engineer",
+          "reason": "The candidate has less than a year of professional experience as a Software Engineer, falling far short of the 5-year requirement in the JD."
+        },
+        "domain_fit": {
+          "score": 3,
+          "llm_score": 3,
+          "evidence_ok": false,
+          "cv_evidence": "Backend & Infrastructure: Python (FastAPI, Flask), PostgreSQL, Redis, Celery, Docker, Docker Compose, Linux",
+          "jd_evidence": "Upper-intermediate proficiency in Golang; strong Java/Scala experience is also acceptable.",
+          "reason": "The candidate specializes in AI, Python, and backend frameworks like FastAPI, whereas the JD strictly requires Golang or Java/Scala backend experience."
+        }
+      },
+      "flags": [
+        "domain_fit: bằng chứng không kiểm chứng được"
+      ]
+    },
+    {
+      "job_id": "4503645015",
+      "total": 2.72,
+      "skills_match": {
+        "score": 2.81,
+        "must": {
+          "met": [
+            "PostgreSQL",
+            "Docker",
+            "CI/CD"
+          ],
+          "missing": [
+            "Go",
+            "GraphQL",
+            "RESTful APIs",
+            "AWS",
+            "GCP"
+          ]
+        },
+        "nice": {
+          "met": [],
+          "missing": [
+            "Shopify API",
+            "Node.js",
+            "Grafana",
+            "Prometheus",
+            "Sentry",
+            "Kubernetes"
+          ]
+        },
+        "no_skill_info": false
+      },
+      "criteria": {
+        "experience_relevance": {
+          "score": 3,
+          "llm_score": 3,
+          "evidence_ok": true,
+          "cv_evidence": "Built scalable REST APIs with FastAPI and PostgreSQL, containerized with Docker Compose, and deployed via Render/Vercel/Neon",
+          "jd_evidence": "Design, build and maintain backend services in Go, including GraphQL/REST APIs and PostgreSQL schemas",
+          "reason": "The candidate has general backend experience with Python and PostgreSQL, but lacks the required Go experience and senior-level background specified in the JD."
+        },
+        "domain_fit": {
+          "score": 2,
+          "llm_score": 2,
+          "evidence_ok": true,
+          "cv_evidence": "AI Engineer with hands-on experience across the AI stack - from computer vision (CNN, landmark detection, ONNX inference) and speech (wav2vec2 fine-tuning) to LLMpowered applications (structured extraction, embedding-based matching).",
+          "jd_evidence": "You’ll play a key role in designing scalable, reliable, and high-performance services, working with modern technologies such as Go, GraphQL, and PostgreSQL to solve real-world challenges for Shopify merchants.",
+          "reason": "The candidate's profile is focused on AI engineering, computer vision, and speech processing, whereas the role is for a Senior Backend Developer within the Shopify ecosystem."
+        }
+      },
+      "flags": []
+    },
+    {
+      "job_id": "4462515204",
+      "total": 0.0,
+      "skills_match": {
+        "score": 0.0,
+        "must": {
+          "met": [],
+          "missing": [
+            "C#",
+            ".NET",
+            "Microsoft Azure",
+            "RESTful APIs",
+            "SQL Server",
+            "CosmosDB",
+            "NoSQL",
+            "Unit Testing"
+          ]
+        },
+        "nice": {
+          "met": [],
+          "missing": [
+            "Azure Container Registry",
+            "AKS",
+            "API Management",
+            "Azure FrontDoor",
+            "Private Link",
+            "WAF",
+            "Azure DNS",
+            "Managed Identity",
+            "VNet",
+            "Network Security Group",
+            "Defender for Cloud",
+            "Onion Architecture",
+            "Domain-Driven Design",
+            "Event-Driven Architecture",
+            "Clean Architecture",
+            "Cursor",
+            "Claude"
+          ]
+        },
+        "no_skill_info": false
+      },
+      "criteria": {
+        "experience_relevance": {
+          "score": 0,
+          "llm_score": 0,
+          "evidence_ok": false,
+          "cv_evidence": "",
+          "jd_evidence": "4+ years of experience in C# and .NET",
+          "reason": "The candidate has experience in Python and AI/ML development, whereas the job requires 4+ years of experience in C# and .NET backend engineering."
+        },
+        "domain_fit": {
+          "score": 0,
+          "llm_score": 0,
+          "evidence_ok": false,
+          "cv_evidence": "",
+          "jd_evidence": "Backend Engineer (.NET + Azure)",
+          "reason": "The candidate specializes in AI, computer vision, and speech processing in Python, while the job is for a .NET and Azure Backend Engineer."
+        }
+      },
+      "flags": [
+        "experience_relevance: bằng chứng không kiểm chứng được",
+        "domain_fit: bằng chứng không kiểm chứng được"
+      ]
+    },
+    {
+      "job_id": "4500803423",
+      "total": 1.3,
+      "skills_match": {
+        "score": 1.25,
+        "must": {
+          "met": [],
+          "missing": [
+            "Node.js",
+            "Express.js",
+            "NestJS",
+            "SQL",
+            "RESTful API",
+            "GraphQL",
+            "WebSocket",
+            "System Design"
+          ]
+        },
+        "nice": {
+          "met": [
+            "Docker",
+            "CI/CD"
+          ],
+          "missing": [
+            "AWS",
+            "GCP"
+          ]
+        },
+        "no_skill_info": false
+      },
+      "criteria": {
+        "experience_relevance": {
+          "score": 1,
+          "llm_score": 1,
+          "evidence_ok": true,
+          "cv_evidence": "Software Engineer 1 - April 2025 - Present",
+          "jd_evidence": "Tối thiểu 5 năm kinh nghiệm lập trình Backend.",
+          "reason": "The candidate has less than 1 year of experience and lacks the required 5 years of backend development experience specified in the job description."
+        },
+        "domain_fit": {
+          "score": 2,
+          "llm_score": 2,
+          "evidence_ok": true,
+          "cv_evidence": "AI Engineer with hands-on experience across the AI stack - from computer vision (CNN, landmark detection, ONNX inference) and speech (wav2vec2 fine-tuning) to LLMpowered applications",
+          "jd_evidence": "Tham gia xây dựng và maintain các dự án Backend sử dụng NodeJS (ExpressJS, NestJS).",
+          "reason": "The candidate specializes in AI, computer vision, and Python/Flask backend, whereas the job strictly requires a Backend Engineer proficient in NodeJS and NestJS."
+        }
+      },
+      "flags": []
+    },
+    {
+      "job_id": "4502349744",
+      "total": 1.08,
+      "skills_match": {
+        "score": 0.71,
+        "must": {
+          "met": [
+            "Docker"
+          ],
+          "missing": [
+            "Java",
+            "Spring Boot",
+            "Kafka",
+            "RabbitMQ",
+            "Pulsar",
+            "SQS",
+            "MongoDB",
+            "OpenSearch",
+            "Elasticsearch",
+            "DynamoDB",
+            "Maven",
+            "Gradle",
+            "JUnit",
+            "Testcontainers"
+          ]
+        },
+        "nice": {
+          "met": [
+            "CI/CD"
+          ],
+          "missing": [
+            "Kubernetes",
+            "Resilience4j",
+            "OpenAPI",
+            "JSON Schema",
+            "Protobuf",
+            "Avro",
+            "AWS",
+            "Azure",
+            "Go",
+            "TypeScript",
+            "Rust"
+          ]
+        },
+        "no_skill_info": false
+      },
+      "criteria": {
+        "experience_relevance": {
+          "score": 1,
+          "llm_score": 1,
+          "evidence_ok": true,
+          "cv_evidence": "Developed the AI core of an end-to-end Speech-to-IPA pronunciation correction system, awarded Second Prize in a company-wide AI competition",
+          "jd_evidence": "6+ years** of backend engineering experience with deep expertise in **Java 17+** and **Spring Boot 3**.",
+          "reason": "The candidate has experience as an AI Engineer focusing on Python, PyTorch, and machine learning models, whereas the job requires 6+ years of senior backend engineering experience in Java and Spring Boot."
+        },
+        "domain_fit": {
+          "score": 2,
+          "llm_score": 2,
+          "evidence_ok": true,
+          "cv_evidence": "AI Engineer with hands-on experience across the AI stack - from computer vision (CNN, landmark detection, ONNX inference) and speech (wav2vec2 fine-tuning) to LLMpowered applications (structured extraction, embedding-based matching).",
+          "jd_evidence": "The organization delivers solutions across multiple industries such as healthcare, finance, and manufacturing, supporting large-scale international projects.",
+          "reason": "The candidate specializes in AI and machine learning development rather than the distributed microservices and enterprise IT services domain requested by the company."
+        }
+      },
+      "flags": []
+    },
+    {
+      "job_id": "4501420235",
+      "total": 5.86,
+      "skills_match": {
+        "score": 4.64,
+        "must": {
+          "met": [
+            "Python",
+            "FastAPI",
+            "Flask",
+            "Linux",
+            "REST APIs",
+            "Git",
+            "Docker",
+            "CI/CD"
+          ],
+          "missing": [
+            "Django",
+            "SSH",
+            "SQL",
+            "GCP",
+            "AWS",
+            "Azure"
+          ]
+        },
+        "nice": {
+          "met": [
+            "Ansible"
+          ],
+          "missing": [
+            "Java",
+            "Spring Boot",
+            "Apache Airflow",
+            "Cloud Composer",
+            "Camunda BPMN",
+            "Terraform"
+          ]
+        },
+        "no_skill_info": false
+      },
+      "criteria": {
+        "experience_relevance": {
+          "score": 7,
+          "llm_score": 7,
+          "evidence_ok": true,
+          "cv_evidence": "Designed and maintained complex Ansible playbooks (YAML) to automate system configuration and functional validation for enterprise-scale Cisco systems",
+          "jd_evidence": "We are looking for a Python Backend Engineer with practical experience automating Linux, network, or infrastructure operations.",
+          "reason": "The candidate has strong Python backend experience and infrastructure automation skills using Ansible and FastAPI, aligning well with the backend and automation role requirements."
+        },
+        "domain_fit": {
+          "score": 6,
+          "llm_score": 6,
+          "evidence_ok": true,
+          "cv_evidence": "Built scalable REST APIs with FastAPI and PostgreSQL, containerized with Docker Compose, and deployed via Render/Vercel/Neon",
+          "jd_evidence": "Design, develop, and maintain Python backend services, REST APIs, and reusable automation components.",
+          "reason": "The candidate's profile is heavily focused on AI engineering and machine learning rather than purely traditional Python backend and infrastructure automation, though relevant API and automation skills are present."
+        }
+      },
+      "flags": []
+    },
+    {
+      "job_id": "4442764163",
+      "total": 3.71,
+      "skills_match": {
+        "score": 4.77,
+        "must": {
+          "met": [
+            "Python",
+            "Flask",
+            "FastAPI",
+            "PostgreSQL",
+            "Git",
+            "GitHub",
+            "Docker"
+          ],
+          "missing": [
+            "Django Rest Framework",
+            "Chalice",
+            "MySQL",
+            "MongoDB"
+          ]
+        },
+        "nice": {
+          "met": [],
+          "missing": [
+            "JavaScript",
+            "TypeScript",
+            "Vue.js",
+            "Nuxt.js",
+            "Vuetify",
+            "React",
+            "HTML",
+            "CSS",
+            "Bootstrap",
+            "Google Cloud SQL"
+          ]
+        },
+        "no_skill_info": false
+      },
+      "criteria": {
+        "experience_relevance": {
+          "score": 3,
+          "llm_score": 4,
+          "evidence_ok": false,
+          "cv_evidence": "Backend & Infrastructure: Python (FastAPI, Flask), PostgreSQL, Redis, Celery, Docker, Docker Compose, Linux",
+          "jd_evidence": "Từ 2 năm kinh nghiệm lập trình hoặc triển khai dự án Python.",
+          "reason": "Ứng viên có kỹ năng về Python, FastAPI, Flask, PostgreSQL và Docker phù hợp với JD nhưng thiếu kinh nghiệm yêu cầu ở mức Senior (vị trí hiện tại là Software Engineer 1 với tổng kinh nghiệm ngắn)."
+        },
+        "domain_fit": {
+          "score": 3,
+          "llm_score": 6,
+          "evidence_ok": false,
+          "cv_evidence": "Backend & Infrastructure: Python (FastAPI, Flask), PostgreSQL, Redis, Celery, Docker, Docker Compose, Linux",
+          "jd_evidence": "Tham gia phát triển các dự án với ngôn ngữ Python.",
+          "reason": "Ứng viên có chuyên môn cốt lõi về phát triển Python backend và cơ sở dữ liệu quan hệ (PostgreSQL) như yêu cầu dự án nhưng hồ sơ định hướng nhiều hơn về AI/ML thay vì vị trí Python Developer thuần túy."
+        }
+      },
+      "flags": [
+        "experience_relevance: bằng chứng không kiểm chứng được",
+        "domain_fit: bằng chứng không kiểm chứng được"
+      ]
+    },
+    {
+      "job_id": "4207844405",
+      "total": 3.0,
+      "skills_match": {
+        "score": 3.0,
+        "must": {
+          "met": [
+            "Python",
+            "Linux"
+          ],
+          "missing": [
+            "Django",
+            "Odoo",
+            "Design Patterns"
+          ]
+        },
+        "nice": {
+          "met": [],
+          "missing": [
+            "Agile",
+            "Scrum"
+          ]
+        },
+        "no_skill_info": false
+      },
+      "criteria": {
+        "experience_relevance": {
+          "score": 3,
+          "llm_score": 3,
+          "evidence_ok": true,
+          "cv_evidence": "Software Engineer 1 - April 2025 - Present",
+          "jd_evidence": "Từ 2 năm kinh nghiệm trở lên làm Python/Dejango hoặc Python/Odoo",
+          "reason": "The candidate has software engineering experience with Python (FastAPI/Flask) but lacks the required 2+ years specifically in Django or Odoo as specified in the JD."
+        },
+        "domain_fit": {
+          "score": 3,
+          "llm_score": 4,
+          "evidence_ok": false,
+          "cv_evidence": "Backend & Infrastructure: Python (FastAPI, Flask), PostgreSQL, Redis, Celery, Docker, Docker Compose, Linux",
+          "jd_evidence": "Tham gia vào toàn bộ vòng đời của ứng dụng, tập trung và coding và debug các dự án website và hệ thống",
+          "reason": "The candidate matches the general Python backend and Linux infrastructure domain, but lacks specific web framework alignment (Django/Odoo) required by the role."
+        }
+      },
+      "flags": [
+        "domain_fit: bằng chứng không kiểm chứng được"
+      ]
+    },
+    {
+      "job_id": "4486878079",
+      "total": 4.4,
+      "skills_match": {
+        "score": 1.5,
+        "must": {
+          "met": [
+            "Python"
+          ],
+          "missing": [
+            "SQL",
+            "Data Structures",
+            "Algorithms",
+            "Relational Databases"
+          ]
+        },
+        "nice": {
+          "met": [],
+          "missing": [
+            "ERP",
+            "Financial Systems",
+            "Healthcare Software",
+            "Enterprise Applications",
+            "Backend Frameworks",
+            "Software Architecture"
+          ]
+        },
+        "no_skill_info": false
+      },
+      "criteria": {
+        "experience_relevance": {
+          "score": 7,
+          "llm_score": 7,
+          "evidence_ok": true,
+          "cv_evidence": "Built scalable REST APIs with FastAPI and PostgreSQL, containerized with Docker Compose, and deployed via Render/Vercel/Neon",
+          "jd_evidence": "Develop, maintain, and enhance backend applications with complex business logic.",
+          "reason": "The candidate has solid Python backend development experience using FastAPI and SQL databases, which directly aligns with the backend developer role requirements."
+        },
+        "domain_fit": {
+          "score": 5,
+          "llm_score": 5,
+          "evidence_ok": true,
+          "cv_evidence": "AI Engineer with hands-on experience across the AI stack - from computer vision (CNN, landmark detection, ONNX inference) and speech (wav2vec2 fine-tuning) to LLMpowered applications (structured extraction, embedding-based matching).",
+          "jd_evidence": "We are looking for candidates with strong programming fundamentals, logical thinking, and problem-solving skills to develop and maintain enterprise applications.",
+          "reason": "The candidate's profile is heavily focused on AI engineering and machine learning rather than traditional enterprise backend development, though they possess strong fundamental programming and Python skills."
+        }
+      },
+      "flags": []
+    },
+    {
+      "job_id": "4434280116",
+      "total": 5.9,
+      "skills_match": {
+        "score": 6.25,
+        "must": {
+          "met": [
+            "Python",
+            "Linux",
+            "Git",
+            "Redis",
+            "Flask"
+          ],
+          "missing": [
+            "MongoDB",
+            "MySQL",
+            "Django"
+          ]
+        },
+        "nice": {
+          "met": [],
+          "missing": []
+        },
+        "no_skill_info": false
+      },
+      "criteria": {
+        "experience_relevance": {
+          "score": 6,
+          "llm_score": 6,
+          "evidence_ok": true,
+          "cv_evidence": "Proficient in Python and PyTorch, with foundational MLOps experience (Docker, CI/CD) and a track record of taking models from prototype to deployed, functional products.",
+          "jd_evidence": "Tối thiểu 2 năm kinh nghiệm code Python",
+          "reason": "The candidate has solid Python and backend development experience (FastAPI, Flask) but lacks the explicitly required 2 years of professional Python coding experience."
+        },
+        "domain_fit": {
+          "score": 5,
+          "llm_score": 5,
+          "evidence_ok": true,
+          "cv_evidence": "Backend &amp; Infrastructure: Python (FastAPI, Flask), PostgreSQL, Redis, Celery, Docker, Docker Compose, Linux",
+          "jd_evidence": "Thiết kế và phát triển backend có độ tin cậy, chịu tải cao cho hệ thống Dashboard của Public Cloud.",
+          "reason": "While the candidate knows Python, Redis, and Linux, their primary domain is AI/ML rather than Public Cloud dashboard backend infrastructure."
+        }
+      },
+      "flags": []
+    },
+    {
+      "job_id": "4495174034",
+      "total": 3.31,
+      "skills_match": {
+        "score": 3.28,
+        "must": {
+          "met": [
+            "Python",
+            "FastAPI",
+            "PostgreSQL",
+            "Pydantic",
+            "Docker",
+            "CI/CD",
+            "pytest"
+          ],
+          "missing": [
+            "RESTful APIs",
+            "OpenAPI",
+            "SQLAlchemy",
+            "Oracle",
+            "SQL",
+            "Microsoft Azure",
+            "OAuth 2.0",
+            "OpenID Connect",
+            "JWT"
+          ]
+        },
+        "nice": {
+          "met": [],
+          "missing": [
+            "Microsoft Entra ID",
+            "Azure Key Vault",
+            "Managed Identity",
+            "Workload Identity",
+            "Azure Monitor",
+            "Starlette",
+            "Uvicorn",
+            "Gunicorn",
+            "HTTPX",
+            "python-oracledb",
+            "OpenTelemetry",
+            "Application Insights",
+            "structlog",
+            "Tenacity",
+            "PyBreaker",
+            "APScheduler",
+            "pytest-asyncio",
+            "Testcontainers",
+            "RESPX",
+            "Hypothesis",
+            "Schemathesis",
+            "Ruff",
+            "mypy",
+            "pip-tools",
+            "Bandit",
+            "pip-audit",
+            "SonarQube",
+            "Gitleaks",
+            "Kubernetes"
+          ]
+        },
+        "no_skill_info": false
+      },
+      "criteria": {
+        "experience_relevance": {
+          "score": 3,
+          "llm_score": 3,
+          "evidence_ok": true,
+          "cv_evidence": "Built scalable REST APIs with FastAPI and PostgreSQL, containerized with Docker Compose, and deployed via Render/Vercel/Neon",
+          "jd_evidence": "At least 10 years of professional software development experience, including strong hands-on experience in Python backend development.",
+          "reason": "The candidate has built backend applications using FastAPI and PostgreSQL, but only has around 1-2 years of professional software experience compared to the 10 years required by the senior JD."
+        },
+        "domain_fit": {
+          "score": 4,
+          "llm_score": 4,
+          "evidence_ok": true,
+          "cv_evidence": "Software Engineer 1 - April 2025 - Present Terralogic Company, Ho Chi Minh City, Viet Nam",
+          "jd_evidence": "We are looking for an experienced Senior Python Engineer to support the design, development, and implementation of enterprise applications within a leading global insurance company.",
+          "reason": "The candidate's background is focused heavily on AI research, computer vision, and speech processing rather than enterprise applications within the insurance or financial services domain."
+        }
+      },
+      "flags": []
+    },
+    {
+      "job_id": "4500275615",
+      "total": 5.58,
+      "skills_match": {
+        "score": 2.95,
+        "must": {
+          "met": [
+            "Python",
+            "Docker",
+            "PostgreSQL"
+          ],
+          "missing": [
+            "RESTful API",
+            "GraphQL",
+            "Postman",
+            "Kubernetes",
+            "NoSQL",
+            "ChromaDB",
+            "AWS",
+            "Google Cloud",
+            "Azure"
+          ]
+        },
+        "nice": {
+          "met": [
+            "Computer Vision",
+            "Machine Learning",
+            "Deep Learning",
+            "Redis",
+            "CI/CD",
+            "DevOps"
+          ],
+          "missing": [
+            "NLP",
+            "Chatbot",
+            "Qdrant",
+            "MongoDB",
+            "Jenkins",
+            "Travis CI",
+            "Agile",
+            "Scrum"
+          ]
+        },
+        "no_skill_info": false
+      },
+      "criteria": {
+        "experience_relevance": {
+          "score": 7,
+          "llm_score": 7,
+          "evidence_ok": true,
+          "cv_evidence": "Developed the AI core of an end-to-end Speech-to-IPA pronunciation correction system, awarded Second Prize in a company-wide AI competition",
+          "jd_evidence": "Kinh nghiệm Python: Ít nhất 1 năm kinh nghiệm lập trình với Python trong phát triển backend.",
+          "reason": "The candidate has solid Python and backend integration experience, along with AI project experience, but the role emphasizes Python backend and microservices development."
+        },
+        "domain_fit": {
+          "score": 8,
+          "llm_score": 8,
+          "evidence_ok": true,
+          "cv_evidence": "AI Engineer with hands-on experience across the AI stack - from computer vision (CNN, landmark detection, ONNX inference) and speech (wav2vec2 fine-tuning) to LLMpowered applications (structured extraction, embedding-based matching).",
+          "jd_evidence": "Hỗ trợ phát triển AI: Tham gia vào các dự án liên quan đến chatbot, NLP, machine learning, deep learning, computer vision.",
+          "reason": "The candidate's core expertise lies in AI/ML (computer vision, NLP, speech, and LLMs) which matches the job's requirements and preferences for machine learning and AI applications."
+        }
+      },
+      "flags": []
+    },
+    {
+      "job_id": "4378174365",
+      "total": 4.18,
+      "skills_match": {
+        "score": 5.94,
+        "must": {
+          "met": [
+            "Python",
+            "Flask",
+            "FastAPI"
+          ],
+          "missing": [
+            "English"
+          ]
+        },
+        "nice": {
+          "met": [
+            "Frontend"
+          ],
+          "missing": [
+            "Aviation domain",
+            "Selenium",
+            "Cucumber",
+            "Appium",
+            "Cypress",
+            "Playwright",
+            "Robot Framework"
+          ]
+        },
+        "no_skill_info": false
+      },
+      "criteria": {
+        "experience_relevance": {
+          "score": 3,
+          "llm_score": 3,
+          "evidence_ok": true,
+          "cv_evidence": "Software Engineer 1 - April 2025 - Present",
+          "jd_evidence": "At least 4+ years experience in Python",
+          "reason": "The candidate has only around 1-2 years of professional experience since graduation, falling short of the required 4+ years in Python and 6 years in total software development."
+        },
+        "domain_fit": {
+          "score": 3,
+          "llm_score": 5,
+          "evidence_ok": false,
+          "cv_evidence": "Backend & Infrastructure: Python (FastAPI, Flask), PostgreSQL, Redis, Celery, Docker, Docker Compose, Linux",
+          "jd_evidence": "Backend: Python (core), Flask, FastAPI",
+          "reason": "The candidate matches the core technical stack in Python, Flask, and FastAPI, but lacks the specific aviation domain experience and robotics background mentioned in the requirements."
+        }
+      },
+      "flags": [
+        "domain_fit: bằng chứng không kiểm chứng được"
+      ]
+    },
+    {
+      "job_id": "4447327916",
+      "total": 2.2,
+      "skills_match": {
+        "score": 3.0,
+        "must": {
+          "met": [
+            "Python",
+            "PostgreSQL",
+            "Git"
+          ],
+          "missing": [
+            "Django",
+            "HTML5",
+            "CSS3",
+            "JavaScript",
+            "RESTful APIs",
+            "MySQL",
+            "MongoDB"
+          ]
+        },
+        "nice": {
+          "met": [],
+          "missing": []
+        },
+        "no_skill_info": false
+      },
+      "criteria": {
+        "experience_relevance": {
+          "score": 2,
+          "llm_score": 2,
+          "evidence_ok": false,
+          "cv_evidence": "Backend & Infrastructure: Python (FastAPI, Flask), PostgreSQL, Redis, Celery, Docker, Docker Compose, Linux",
+          "jd_evidence": "Develop, maintain, and optimize e-commerce platforms using Python and Django framework",
+          "reason": "The candidate has Python backend experience using FastAPI and Flask, but lacks specific Django and e-commerce platform development experience required by the JD."
+        },
+        "domain_fit": {
+          "score": 1,
+          "llm_score": 1,
+          "evidence_ok": true,
+          "cv_evidence": "AI Engineer with hands-on experience across the AI stack - from computer vision (CNN, landmark detection, ONNX inference) and speech (wav2vec2 fine-tuning) to LLMpowered applications (structured extraction, embedding-based matching).",
+          "jd_evidence": "Develop, maintain, and optimize e-commerce platforms using Python and Django framework",
+          "reason": "The candidate's background is strongly focused on AI/ML engineering, LLMs, and computer vision, whereas the target domain is building and maintaining e-commerce platforms with Django."
+        }
+      },
+      "flags": [
+        "experience_relevance: bằng chứng không kiểm chứng được"
+      ]
+    }
+  ],
+  "final": [
+    {
+      "title": "AI Engineer",
+      "jobs": []
+    },
+    {
+      "title": "Backend Developer",
+      "jobs": [
+        {
+          "rank": 3,
+          "job_id": "4441975571",
+          "title": "Backend Developer Collaborator",
+          "company": "akaVerse",
+          "url": "https://vn.linkedin.com/jobs/view/backend-developer-collaborator-at-akaverse-4441975571",
+          "score_dense": 0.6176,
+          "score_sparse": 0.0525,
+          "score_rrf": 0.1255,
+          "score_zfuse": -0.0438,
+          "jd": {
+            "job_id": "4441975571",
+            "title": "Backend Developer",
+            "role_type": "backend",
+            "must_have_skills": [
+              "Spring Boot",
+              "PostgreSQL",
+              "MongoDB",
+              "Elasticsearch",
+              "Git",
+              "Spring Security",
+              "REST API"
+            ],
+            "nice_to_have_skills": [
+              "Redis",
+              "Docker",
+              "Kubernetes",
+              "CI/CD",
+              "JWT",
+              "OAuth2"
+            ],
+            "min_exp_years": 2.0,
+            "responsibilities": "Phát triển, triển khai và tối ưu API/RESTful services bằng Spring Boot.\nThiết kế, xây dựng và quản lý cơ sở dữ liệu (PostgreSQL, MongoDB, Elasticsearch), đảm bảo hiệu năng và khả năng mở rộng.\nThực hiện các nghiệp vụ bảo mật hệ thống: Spring Security, JWT/OAuth2, phân quyền.\nTích hợp caching (Redis), tối ưu query, xử lý dữ liệu lớn.\nTham gia DevOps: sử dụng Git, CI/CD pipeline, Docker, Kubernetes để triển khai hệ thống.\nỨng dụng AI tools để hỗ trợ coding, phân tích log, tối ưu code.\nPhối hợp chặt chẽ với frontend và các team liên quan để đảm bảo hệ thống hoạt động mượt mà.\nXử lý sự cố, khắc phục lỗi và đề xuất giải pháp cải thiện kiến trúc backend.\nBáo cáo tiến độ công việc, tham gia review code và cải tiến quy trình phát triển.",
+            "requirements": "2–4 năm kinh nghiệm, tối thiểu 1.5 năm với Spring Boot.\nThành thạo:\nSpring Boot: REST API, JPA/Hibernate, Security cơ bản.\nPostgreSQL: Query cơ bản, index cơ bản.\nMongoDB: CRUD, index đơn giản.\nElasticsearch: CRUD index, search cơ bản.\nBiết sử dụng Git, build & deploy cơ bản.\nCó kinh nghiệm dùng AI hỗ trợ viết API.",
+            "required_years": 2.0
+          },
+          "rubric": {
+            "job_id": "4441975571",
+            "total": 2.76,
+            "skills_match": {
+              "score": 3.39,
+              "must": {
+                "met": [
+                  "PostgreSQL",
+                  "Git"
+                ],
+                "missing": [
+                  "Spring Boot",
+                  "MongoDB",
+                  "Elasticsearch",
+                  "Spring Security",
+                  "REST API"
+                ]
+              },
+              "nice": {
+                "met": [
+                  "Redis",
+                  "Docker",
+                  "CI/CD"
+                ],
+                "missing": [
+                  "Kubernetes",
+                  "JWT",
+                  "OAuth2"
+                ]
+              },
+              "no_skill_info": false
+            },
+            "criteria": {
+              "experience_relevance": {
+                "score": 2,
+                "llm_score": 2,
+                "evidence_ok": true,
+                "cv_evidence": "Built scalable REST APIs with FastAPI and PostgreSQL, containerized with Docker Compose, and deployed via Render/Vercel/Neon",
+                "jd_evidence": "Phát triển, triển khai và tối ưu API/RESTful services bằng Spring Boot.",
+                "reason": "The candidate has backend and database experience with Python (FastAPI/Flask) and PostgreSQL, but completely lacks the mandatory Spring Boot experience required by the JD."
+              },
+              "domain_fit": {
+                "score": 3,
+                "llm_score": 3,
+                "evidence_ok": false,
+                "cv_evidence": "Backend & Infrastructure: Python (FastAPI, Flask), PostgreSQL, Redis, Celery, Docker, Docker Compose, Linux",
+                "jd_evidence": "Thiết kế, xây dựng và quản lý cơ sở dữ liệu (PostgreSQL, MongoDB, Elasticsearch), đảm bảo hiệu năng và khả năng mở rộng.",
+                "reason": "While the candidate matches some general backend tools like PostgreSQL, Redis, and Docker, their core profile is heavily focused on AI/ML engineering rather than enterprise Java/Spring Boot backend development."
+              }
+            },
+            "flags": [
+              "domain_fit: bằng chứng không kiểm chứng được"
+            ]
+          }
+        },
+        {
+          "rank": 7,
+          "job_id": "4503645015",
+          "title": "Senior Backend Developer",
+          "company": "GemPages",
+          "url": "https://vn.linkedin.com/jobs/view/senior-backend-developer-at-gempages-4503645015",
+          "score_dense": 0.5915,
+          "score_sparse": 0.0953,
+          "score_rrf": 0.136,
+          "score_zfuse": 0.3241,
+          "jd": {
+            "job_id": "4503645015",
+            "title": "Senior Backend Developer",
+            "role_type": "backend",
+            "must_have_skills": [
+              "Go",
+              "GraphQL",
+              "RESTful APIs",
+              "PostgreSQL",
+              "Docker",
+              "CI/CD",
+              "AWS",
+              "GCP"
+            ],
+            "nice_to_have_skills": [
+              "Shopify API",
+              "Node.js",
+              "Grafana",
+              "Prometheus",
+              "Sentry",
+              "Kubernetes"
+            ],
+            "min_exp_years": 5.0,
+            "responsibilities": "Design, build and maintain backend services in Go, including GraphQL/REST APIs and PostgreSQL schemas\nBuild async/background processing and integrate with the Shopify API\nReview code, write tests, and deploy through CI/CD on AWS/GCP\nProfile and optimize service performance (latency, throughput, memory, DB load)\nMonitor production, resolve incidents, and keep improving system reliability\nMentor teammates and contribute to architecture decisions",
+            "requirements": "Strong hands-on experience in Go (Golang) or an equivalent language and a willingness to work primarily in Go\nSolid experience designing and building GraphQL, RESTful APIs and scalable backend services\nGood knowledge of relational databases (PostgreSQL preferred): schema design, query optimization, indexing\nExperience profiling and optimizing service performance (latency, throughput, memory, DB load)\nFamiliarity with caching, message queues, and asynchronous or background job processing\nExperience with Docker, CI/CD, and cloud infrastructure (AWS/GCP)\nGood understanding of system design, testing, and clean code practices\nAble to work independently\nAble to read and understand English documentation relevant to the role",
+            "required_years": 5.0
+          },
+          "rubric": {
+            "job_id": "4503645015",
+            "total": 2.72,
+            "skills_match": {
+              "score": 2.81,
+              "must": {
+                "met": [
+                  "PostgreSQL",
+                  "Docker",
+                  "CI/CD"
+                ],
+                "missing": [
+                  "Go",
+                  "GraphQL",
+                  "RESTful APIs",
+                  "AWS",
+                  "GCP"
+                ]
+              },
+              "nice": {
+                "met": [],
+                "missing": [
+                  "Shopify API",
+                  "Node.js",
+                  "Grafana",
+                  "Prometheus",
+                  "Sentry",
+                  "Kubernetes"
+                ]
+              },
+              "no_skill_info": false
+            },
+            "criteria": {
+              "experience_relevance": {
+                "score": 3,
+                "llm_score": 3,
+                "evidence_ok": true,
+                "cv_evidence": "Built scalable REST APIs with FastAPI and PostgreSQL, containerized with Docker Compose, and deployed via Render/Vercel/Neon",
+                "jd_evidence": "Design, build and maintain backend services in Go, including GraphQL/REST APIs and PostgreSQL schemas",
+                "reason": "The candidate has general backend experience with Python and PostgreSQL, but lacks the required Go experience and senior-level background specified in the JD."
+              },
+              "domain_fit": {
+                "score": 2,
+                "llm_score": 2,
+                "evidence_ok": true,
+                "cv_evidence": "AI Engineer with hands-on experience across the AI stack - from computer vision (CNN, landmark detection, ONNX inference) and speech (wav2vec2 fine-tuning) to LLMpowered applications (structured extraction, embedding-based matching).",
+                "jd_evidence": "You’ll play a key role in designing scalable, reliable, and high-performance services, working with modern technologies such as Go, GraphQL, and PostgreSQL to solve real-world challenges for Shopify merchants.",
+                "reason": "The candidate's profile is focused on AI engineering, computer vision, and speech processing, whereas the role is for a Senior Backend Developer within the Shopify ecosystem."
+              }
+            },
+            "flags": []
+          }
+        },
+        {
+          "rank": 1,
+          "job_id": "4440955054",
+          "title": "Backend Developer",
+          "company": "BJAK",
+          "url": "https://vn.linkedin.com/jobs/view/backend-developer-at-bjak-4440955054",
+          "score_dense": 0.6537,
+          "score_sparse": 0.0473,
+          "score_rrf": 0.1458,
+          "score_zfuse": 0.416,
+          "jd": {
+            "job_id": "4440955054",
+            "title": "Backend Engineer",
+            "role_type": "backend",
+            "must_have_skills": [
+              "APIs",
+              "Databases",
+              "Authentication",
+              "Authorization",
+              "Queues",
+              "Events",
+              "Backend Engineering"
+            ],
+            "nice_to_have_skills": [
+              "Fintech",
+              "Payments",
+              "Banking",
+              "Wallet",
+              "KYC",
+              "Fraud Detection",
+              "Risk Management"
+            ],
+            "min_exp_years": null,
+            "responsibilities": "Build backend services and APIs for onboarding, accounts, payments, cards, transfers, rewards, travel, FX, KYC and risk flows.\nDesign reliable systems that can support real customer transactions, operational workflows and future financial products.\nIntegrate with internal systems, financial partners, payment providers, AI services and third-party platforms.\nOwn backend quality across reliability, security, latency, observability, data integrity and incident handling.\nWork with product, frontend, mobile and AI teams to launch features quickly and safely.\nImprove existing systems by simplifying flows, removing manual work and automating repeatable processes.",
+            "requirements": "Strong backend engineering experience in production systems.\nGood understanding of APIs, databases, authentication, authorization, queues, jobs, events and integrations.\nExperience building services used by real customers or internal operations at meaningful scale.\nStrong debugging, reliability, security and data quality mindset.\nAble to make practical trade-offs between speed, correctness, scalability and maintainability.",
+            "required_years": null
+          },
+          "rubric": {
+            "job_id": "4440955054",
+            "total": 2.43,
+            "skills_match": {
+              "score": 1.07,
+              "must": {
+                "met": [
+                  "APIs"
+                ],
+                "missing": [
+                  "Databases",
+                  "Authentication",
+                  "Authorization",
+                  "Queues",
+                  "Events",
+                  "Backend Engineering"
+                ]
+              },
+              "nice": {
+                "met": [],
+                "missing": [
+                  "Fintech",
+                  "Payments",
+                  "Banking",
+                  "Wallet",
+                  "KYC",
+                  "Fraud Detection",
+                  "Risk Management"
+                ]
+              },
+              "no_skill_info": false
+            },
+            "criteria": {
+              "experience_relevance": {
+                "score": 4,
+                "llm_score": 4,
+                "evidence_ok": true,
+                "cv_evidence": "Built scalable REST APIs with FastAPI and PostgreSQL, containerized with Docker Compose, and deployed via Render/Vercel/Neon",
+                "jd_evidence": "We are looking for backend engineers to build the core systems behind BJAK's AI Neobank app.",
+                "reason": "The candidate has some backend API experience using Python frameworks like FastAPI, but their primary professional background is focused on AI engineering rather than large-scale financial backend systems."
+              },
+              "domain_fit": {
+                "score": 2,
+                "llm_score": 2,
+                "evidence_ok": true,
+                "cv_evidence": "Developed the AI core of an end-to-end Speech-to-IPA pronunciation correction system, awarded Second Prize in a company-wide AI competition",
+                "jd_evidence": "Fintech, payments, banking, wallet, KYC, fraud or risk experience is a strong plus, but not required if fundamentals are strong.",
+                "reason": "The candidate's experience is heavily oriented towards AI/ML research and computer vision/speech models rather than fintech, banking, or payments domains."
+              }
+            },
+            "flags": []
+          }
+        },
+        {
+          "rank": 4,
+          "job_id": "4500289266",
+          "title": "Lập Trình Viên Backend (.NET Core)",
+          "company": "Fox.ai.vn",
+          "url": "https://vn.linkedin.com/jobs/view/l%E1%BA%ADp-tr%C3%ACnh-vi%C3%AAn-backend-net-core-at-fox-ai-vn-4500289266",
+          "score_dense": 0.6182,
+          "score_sparse": 0.0303,
+          "score_rrf": 0.1151,
+          "score_zfuse": -0.4339,
+          "jd": {
+            "job_id": "4500289266",
+            "title": "Backend Developer (.NET Core)",
+            "role_type": "backend",
+            "must_have_skills": [
+              ".NET Core",
+              "SQL Server",
+              "PostgreSQL",
+              "Clean Architecture",
+              "SOLID principles",
+              "DDD",
+              "Design Patterns",
+              "Redis",
+              "RabbitMQ",
+              "Kafka",
+              "JWT",
+              "OAuth2",
+              "Azure DevOps",
+              "GitLab CI",
+              "Jenkins",
+              "Git",
+              "Agile/Scrum"
+            ],
+            "nice_to_have_skills": [
+              "Microservices",
+              "Docker",
+              "Kubernetes",
+              "SignalR",
+              "gRPC",
+              "GraphQL",
+              "Prometheus",
+              "Grafana",
+              "ELK Stack"
+            ],
+            "min_exp_years": 3.0,
+            "responsibilities": "Phân tích và hiểu rõ yêu cầu nghiệp vụ.\nThiết kế các dịch vụ, cấu trúc cơ sở dữ liệu và thuật toán dựa trên yêu cầu nghiệp vụ.\nPhát triển các chức năng phần mềm, thực hiện kiểm thử đơn vị và bàn giao cho đội kiểm thử.\nChuyển giao chức năng đã phát triển cho đội kiểm thử và sửa lỗi nếu có.",
+            "requirements": "Tốt nghiệp đại học chuyên ngành CNTT hoặc tương đương.\nTừ 3 – 5 năm kinh nghiệm phát triển phần mềm backend bằng .NET Core.\nCó kinh nghiệm làm việc với SQL Server, PostgreSQL hoặc các hệ quản trị CSDL quan hệ.\nHiểu biết tốt về Clean Architecture, SOLID principles, DDD, Design Patterns.\nCó kinh nghiệm làm việc với Redis, RabbitMQ/Kafka, hoặc các hệ thống message queue.\nHiểu và áp dụng tốt các nguyên tắc bảo mật API (JWT, OAuth2) và kiểm soát session.\nCó kinh nghiệm với các công cụ CI/CD (Azure DevOps, GitLab CI, Jenkins…).\nThành thạo Git, quy trình phát triển theo Agile/Scrum.",
+            "required_years": 3.0
+          },
+          "rubric": {
+            "job_id": "4500289266",
+            "total": 2.04,
+            "skills_match": {
+              "score": 1.6,
+              "must": {
+                "met": [
+                  "PostgreSQL",
+                  "Redis",
+                  "Git"
+                ],
+                "missing": [
+                  ".NET Core",
+                  "SQL Server",
+                  "Clean Architecture",
+                  "SOLID principles",
+                  "DDD",
+                  "Design Patterns",
+                  "RabbitMQ",
+                  "Kafka",
+                  "JWT",
+                  "OAuth2",
+                  "Azure DevOps",
+                  "GitLab CI",
+                  "Jenkins",
+                  "Agile/Scrum"
+                ]
+              },
+              "nice": {
+                "met": [
+                  "Docker"
+                ],
+                "missing": [
+                  "Microservices",
+                  "Kubernetes",
+                  "SignalR",
+                  "gRPC",
+                  "GraphQL",
+                  "Prometheus",
+                  "Grafana",
+                  "ELK Stack"
+                ]
+              },
+              "no_skill_info": false
+            },
+            "criteria": {
+              "experience_relevance": {
+                "score": 2,
+                "llm_score": 2,
+                "evidence_ok": false,
+                "cv_evidence": "Developed scalable REST APIs with FastAPI and PostgreSQL, containerized with Docker Compose, and deployed via Render/Vercel/Neon",
+                "jd_evidence": "Từ 3 – 5 năm kinh nghiệm phát triển phần mềm backend bằng .NET Core.",
+                "reason": "The candidate has backend experience with Python (FastAPI/Flask) rather than the required 3-5 years of .NET Core experience."
+              },
+              "domain_fit": {
+                "score": 3,
+                "llm_score": 4,
+                "evidence_ok": false,
+                "cv_evidence": "Backend & Infrastructure: Python (FastAPI, Flask), PostgreSQL, Redis, Celery, Docker, Docker Compose, Linux",
+                "jd_evidence": "Có kinh nghiệm làm việc với SQL Server, PostgreSQL hoặc các hệ quản trị CSDL quan hệ.",
+                "reason": "The candidate matches some general backend technologies like PostgreSQL and Redis, but lacks the primary enterprise .NET Core and architectural stack requested."
+              }
+            },
+            "flags": [
+              "experience_relevance: bằng chứng không kiểm chứng được",
+              "domain_fit: bằng chứng không kiểm chứng được"
+            ]
+          }
+        },
+        {
+          "rank": 6,
+          "job_id": "4502322428",
+          "title": "Senior Back-End Golang/Java Developer",
+          "company": "Ban Vien Corporation",
+          "url": "https://vn.linkedin.com/jobs/view/senior-back-end-golang-java-developer-at-ban-vien-corporation-4502322428",
+          "score_dense": 0.6664,
+          "score_sparse": 0.098,
+          "score_rrf": 0.1818,
+          "score_zfuse": 1.5235,
+          "jd": {
+            "job_id": "4502322428",
+            "title": "Backend Software Engineer",
+            "role_type": "backend",
+            "must_have_skills": [
+              "Go",
+              "Java",
+              "Scala",
+              "SQL Server",
+              "MySQL",
+              "Microservices",
+              "OOP",
+              "Functional Programming",
+              "ActiveMQ",
+              "Apache Kafka",
+              "Redis",
+              "TeamCity",
+              "Docker",
+              "Kubernetes",
+              "Argo CD",
+              "Helm",
+              "Linux",
+              "TDD",
+              "Elasticsearch",
+              "Solr"
+            ],
+            "nice_to_have_skills": [
+              "AWS",
+              "Azure",
+              "Grafana",
+              "Splunk"
+            ],
+            "min_exp_years": 5.0,
+            "responsibilities": "• Requirement Analysis: communicating with PM to get, understand and analysis requirement via Scrum planning or meetings.\n• Design: good knowledge of database design, system design and the architecture of the system.\n• Coding: implementing tasks applying unit test, ORM framework, web framework, and SOLID principles.\n• Integration Test: implement and maintain integration testing with CI.\n• Deployment: implement CI/CD flows/pipelines with TeamCity, Argo CD, Helm, Kubernetes, Docker.\n• Code review and bug fixing.",
+            "requirements": "• Bachelor’s degree or above in Computer Science, Computer Engineering, Information Technology, or equivalent.\n• Upper-intermediate proficiency in Golang; strong Java/Scala experience is also acceptable.\n• Minimum 5 years of experience as a backend software engineer.\n• Experience with microservices architecture, OOP or functional programming, and design patterns.\n• Experience with message queuing technology such as ActiveMQ, Apache Kafka, or Redis.\n• Familiarity with modern build/deploy pipelines and tools.\n• Good knowledge of Linux and related tools.\n• Knowledge of unit testing and TDD.\n• Experience with monitoring tools and indexing/search libraries.",
+            "required_years": 5.0
+          },
+          "rubric": {
+            "job_id": "4502322428",
+            "total": 1.85,
+            "skills_match": {
+              "score": 1.12,
+              "must": {
+                "met": [
+                  "Redis",
+                  "Docker",
+                  "Linux"
+                ],
+                "missing": [
+                  "Go",
+                  "Java",
+                  "Scala",
+                  "SQL Server",
+                  "MySQL",
+                  "Microservices",
+                  "OOP",
+                  "Functional Programming",
+                  "ActiveMQ",
+                  "Apache Kafka",
+                  "TeamCity",
+                  "Kubernetes",
+                  "Argo CD",
+                  "Helm",
+                  "TDD",
+                  "Elasticsearch",
+                  "Solr"
+                ]
+              },
+              "nice": {
+                "met": [],
+                "missing": [
+                  "AWS",
+                  "Azure",
+                  "Grafana",
+                  "Splunk"
+                ]
+              },
+              "no_skill_info": false
+            },
+            "criteria": {
+              "experience_relevance": {
+                "score": 2,
+                "llm_score": 2,
+                "evidence_ok": true,
+                "cv_evidence": "Software Engineer 1 - April 2025 - Present",
+                "jd_evidence": "Minimum 5 years of experience as a backend software engineer",
+                "reason": "The candidate has less than a year of professional experience as a Software Engineer, falling far short of the 5-year requirement in the JD."
+              },
+              "domain_fit": {
+                "score": 3,
+                "llm_score": 3,
+                "evidence_ok": false,
+                "cv_evidence": "Backend & Infrastructure: Python (FastAPI, Flask), PostgreSQL, Redis, Celery, Docker, Docker Compose, Linux",
+                "jd_evidence": "Upper-intermediate proficiency in Golang; strong Java/Scala experience is also acceptable.",
+                "reason": "The candidate specializes in AI, Python, and backend frameworks like FastAPI, whereas the JD strictly requires Golang or Java/Scala backend experience."
+              }
+            },
+            "flags": [
+              "domain_fit: bằng chứng không kiểm chứng được"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Python Developer",
+      "jobs": [
+        {
+          "rank": 5,
+          "job_id": "4434280116",
+          "title": "Python Dev, AI engineer",
+          "company": "VietFunding - Venture Builder for Early-Stages Startup",
+          "url": "https://vn.linkedin.com/jobs/view/python-dev-ai-engineer-at-vietfunding-venture-builder-for-early-stages-startup-4434280116",
+          "score_dense": 0.5583,
+          "score_sparse": 0.0778,
+          "score_rrf": 0.1115,
+          "score_zfuse": -1.191,
+          "jd": {
+            "job_id": "4434280116",
+            "title": "Backend Developer",
+            "role_type": "backend",
+            "must_have_skills": [
+              "Python",
+              "Linux",
+              "Git",
+              "MongoDB",
+              "MySQL",
+              "Redis",
+              "Flask",
+              "Django"
+            ],
+            "nice_to_have_skills": [],
+            "min_exp_years": 2.0,
+            "responsibilities": "- Thiết kế và phát triển backend có độ tin cậy, chịu tải cao cho hệ thống Dashboard của Public Cloud.\n- Tham gia vào maintain, refactor, tối ưu hiệu năng các dịch vụ cũ.\n- Tham gia vào review code.\n- Xử lý các issue về security, performance cho các backend để đảm bảo hệ thống chạy ổn định.",
+            "requirements": "- Tối thiểu 2 năm kinh nghiệm code Python\n- Thành thạo Python và standard library của Python\n- Tư duy toán học và thuật toán tốt.\n- Viết code “sạch”.\n- Thành thạo với các dịch vụ API-based và event-based communication.\n- Có kinh nghiệm sử dụng các database như MongoDB, MySQL, Redis; các Framework như Flask/Django…\n- Thành thạo Linux, sử dụng tốt môi trường command-line.\n- Biết sử dụng Git.\n- Chủ động, chăm chỉ update thông tin & kiến thức mới.",
+            "required_years": 2.0
+          },
+          "rubric": {
+            "job_id": "4434280116",
+            "total": 5.9,
+            "skills_match": {
+              "score": 6.25,
+              "must": {
+                "met": [
+                  "Python",
+                  "Linux",
+                  "Git",
+                  "Redis",
+                  "Flask"
+                ],
+                "missing": [
+                  "MongoDB",
+                  "MySQL",
+                  "Django"
+                ]
+              },
+              "nice": {
+                "met": [],
+                "missing": []
+              },
+              "no_skill_info": false
+            },
+            "criteria": {
+              "experience_relevance": {
+                "score": 6,
+                "llm_score": 6,
+                "evidence_ok": true,
+                "cv_evidence": "Proficient in Python and PyTorch, with foundational MLOps experience (Docker, CI/CD) and a track record of taking models from prototype to deployed, functional products.",
+                "jd_evidence": "Tối thiểu 2 năm kinh nghiệm code Python",
+                "reason": "The candidate has solid Python and backend development experience (FastAPI, Flask) but lacks the explicitly required 2 years of professional Python coding experience."
+              },
+              "domain_fit": {
+                "score": 5,
+                "llm_score": 5,
+                "evidence_ok": true,
+                "cv_evidence": "Backend &amp; Infrastructure: Python (FastAPI, Flask), PostgreSQL, Redis, Celery, Docker, Docker Compose, Linux",
+                "jd_evidence": "Thiết kế và phát triển backend có độ tin cậy, chịu tải cao cho hệ thống Dashboard của Public Cloud.",
+                "reason": "While the candidate knows Python, Redis, and Linux, their primary domain is AI/ML rather than Public Cloud dashboard backend infrastructure."
+              }
+            },
+            "flags": []
+          }
+        },
+        {
+          "rank": 1,
+          "job_id": "4501420235",
+          "title": "[HN] Python Backend",
+          "company": "SETA International Careers",
+          "url": "https://vn.linkedin.com/jobs/view/hn-python-backend-at-seta-international-careers-4501420235",
+          "score_dense": 0.6817,
+          "score_sparse": 0.2018,
+          "score_rrf": 0.1678,
+          "score_zfuse": 1.0822,
+          "jd": {
+            "job_id": "4501420235",
+            "title": "Python Backend Engineer – APIs & Infrastructure Automation",
+            "role_type": "backend",
+            "must_have_skills": [
+              "Python",
+              "FastAPI",
+              "Django",
+              "Flask",
+              "Linux",
+              "SSH",
+              "REST APIs",
+              "SQL",
+              "Git",
+              "Docker",
+              "CI/CD",
+              "GCP",
+              "AWS",
+              "Azure"
+            ],
+            "nice_to_have_skills": [
+              "Java",
+              "Spring Boot",
+              "Apache Airflow",
+              "Cloud Composer",
+              "Camunda BPMN",
+              "Ansible",
+              "Terraform"
+            ],
+            "min_exp_years": 3.0,
+            "responsibilities": "Design, develop, and maintain Python backend services, REST APIs, and reusable automation components.\nImplement business logic for request validation, execution, result verification, and status management.\nIntegrate internal systems, external REST APIs, databases, and remote Linux hosts through APIs and SSH.\nDevelop Python automation for infrastructure and network operations, including remote checks, file discovery, and provisioning tasks.\nBuild workflows with scheduling, dependencies, persistent task states, and recovery from failures.\nImplement concurrent processing using queues, workers, or thread pools, including handling partial failures across multiple hosts.\nEnsure reliable execution through timeouts, appropriate retry strategies, idempotency, and duplicate prevention.\nWrite SQL queries and use transactions, constraints, and database locking to protect data consistency.\nWrite unit and integration tests, mock external dependencies, and participate in code reviews.\nApply secure configuration loading, input validation, and safe remote command execution practices.\nSupport deployment, logging, monitoring, and troubleshooting in collaboration with infrastructure teams.\nCommunicate directly with international stakeholders to clarify requirements and discuss technical solutions.",
+            "requirements": "3+ years of relevant engineering experience, with strong hands-on Python backend development.\nExperience building and maintaining production backend services and REST APIs using FastAPI, Django, Flask, or equivalent frameworks.\nPractical experience writing Python tools or services to automate Linux, network, or infrastructure operations.\nWorking knowledge of Linux, SSH, networking fundamentals, remote access, and connection troubleshooting.\nExperience integrating external APIs, including authentication, HTTP error handling, timeouts, and retry strategies.\nUnderstanding of asynchronous and concurrent processing, including queues, workers, thread pools, and concurrency limits.\nUnderstanding of workflow orchestration, task dependencies, execution states, failure recovery, and safe re-execution.\nGood practical SQL skills, including queries and JOINs; familiarity with transactions, unique constraints, and row-level locking. Advanced analytical SQL is not required.\nExperience writing automated tests using pytest, unittest, or equivalent frameworks, including mocks and failure scenarios.\nAwareness of secure YAML/configuration parsing, command injection risks, and safe handling of user-provided input.\nHands-on cloud experience. GCP is preferred; AWS or Azure is also accepted.\nFamiliarity with Git, Docker, CI/CD, logging, and monitoring.\nGood spoken and written English, with the ability to explain technical decisions and individual contributions clearly.",
+            "required_years": 3.0
+          },
+          "rubric": {
+            "job_id": "4501420235",
+            "total": 5.86,
+            "skills_match": {
+              "score": 4.64,
+              "must": {
+                "met": [
+                  "Python",
+                  "FastAPI",
+                  "Flask",
+                  "Linux",
+                  "REST APIs",
+                  "Git",
+                  "Docker",
+                  "CI/CD"
+                ],
+                "missing": [
+                  "Django",
+                  "SSH",
+                  "SQL",
+                  "GCP",
+                  "AWS",
+                  "Azure"
+                ]
+              },
+              "nice": {
+                "met": [
+                  "Ansible"
+                ],
+                "missing": [
+                  "Java",
+                  "Spring Boot",
+                  "Apache Airflow",
+                  "Cloud Composer",
+                  "Camunda BPMN",
+                  "Terraform"
+                ]
+              },
+              "no_skill_info": false
+            },
+            "criteria": {
+              "experience_relevance": {
+                "score": 7,
+                "llm_score": 7,
+                "evidence_ok": true,
+                "cv_evidence": "Designed and maintained complex Ansible playbooks (YAML) to automate system configuration and functional validation for enterprise-scale Cisco systems",
+                "jd_evidence": "We are looking for a Python Backend Engineer with practical experience automating Linux, network, or infrastructure operations.",
+                "reason": "The candidate has strong Python backend experience and infrastructure automation skills using Ansible and FastAPI, aligning well with the backend and automation role requirements."
+              },
+              "domain_fit": {
+                "score": 6,
+                "llm_score": 6,
+                "evidence_ok": true,
+                "cv_evidence": "Built scalable REST APIs with FastAPI and PostgreSQL, containerized with Docker Compose, and deployed via Render/Vercel/Neon",
+                "jd_evidence": "Design, develop, and maintain Python backend services, REST APIs, and reusable automation components.",
+                "reason": "The candidate's profile is heavily focused on AI engineering and machine learning rather than purely traditional Python backend and infrastructure automation, though relevant API and automation skills are present."
+              }
+            },
+            "flags": []
+          }
+        },
+        {
+          "rank": 7,
+          "job_id": "4500275615",
+          "title": "Lập Trình Viên Backend (Python/AI/Microservices)",
+          "company": "Fox.ai.vn",
+          "url": "https://vn.linkedin.com/jobs/view/l%E1%BA%ADp-tr%C3%ACnh-vi%C3%AAn-backend-python-ai-microservices-at-fox-ai-vn-4500275615",
+          "score_dense": 0.6666,
+          "score_sparse": 0.0881,
+          "score_rrf": 0.1436,
+          "score_zfuse": 0.2196,
+          "jd": {
+            "job_id": "4500275615",
+            "title": null,
+            "role_type": "backend",
+            "must_have_skills": [
+              "Python",
+              "RESTful API",
+              "GraphQL",
+              "Postman",
+              "Docker",
+              "Kubernetes",
+              "PostgreSQL",
+              "NoSQL",
+              "ChromaDB",
+              "AWS",
+              "Google Cloud",
+              "Azure"
+            ],
+            "nice_to_have_skills": [
+              "NLP",
+              "Chatbot",
+              "Computer Vision",
+              "Machine Learning",
+              "Deep Learning",
+              "Qdrant",
+              "MongoDB",
+              "Redis",
+              "CI/CD",
+              "Jenkins",
+              "Travis CI",
+              "Agile",
+              "Scrum",
+              "DevOps"
+            ],
+            "min_exp_years": 1.0,
+            "responsibilities": "Xây dựng API và microservices: Thiết kế, triển khai và duy trì API hiệu suất cao.\nPhát triển hệ thống backend: Xây dựng các giải pháp backend mạnh mẽ và tối ưu.\nTích hợp với hệ thống khác: Làm việc cùng các nhóm Frontend và AI để đảm bảo tích hợp hiệu quả.\nQuản lý dữ liệu và bảo mật: Đảm bảo hệ thống có tính bảo mật và hiệu suất cao.\nHỗ trợ phát triển AI: Tham gia vào các dự án liên quan đến chatbot, NLP, machine learning, deep learning, computer vision.",
+            "requirements": "Kinh nghiệm Python: Ít nhất 1 năm kinh nghiệm lập trình với Python trong phát triển backend.\nKinh nghiệm API: Thành thạo trong việc xây dựng API trên RESTful API, GraphQL và kiểm thử API trên Postman.\nMicroservices: Có hiểu biết về microservices và các công cụ như Docker, Kubernetes.\nMachine Learning/AI: Có kinh nghiệm về NLP, Chatbot, Computer vision, Machine learning, Deep learning là lợi thế.\nCơ sở dữ liệu: Kinh nghiệm làm việc với ChromaDB, PostgreSQL, NoSQL (Qdrant, MongoDB, Redis…).\nCloud Services: Có hiểu biết về các cloud như AWS, Google Cloud, Azure hoặc triển khai On-premises.\nCode Quality: Nắm vững các best practices về clean code, reusable code, và unit testing.",
+            "required_years": 1.0
+          },
+          "rubric": {
+            "job_id": "4500275615",
+            "total": 5.58,
+            "skills_match": {
+              "score": 2.95,
+              "must": {
+                "met": [
+                  "Python",
+                  "Docker",
+                  "PostgreSQL"
+                ],
+                "missing": [
+                  "RESTful API",
+                  "GraphQL",
+                  "Postman",
+                  "Kubernetes",
+                  "NoSQL",
+                  "ChromaDB",
+                  "AWS",
+                  "Google Cloud",
+                  "Azure"
+                ]
+              },
+              "nice": {
+                "met": [
+                  "Computer Vision",
+                  "Machine Learning",
+                  "Deep Learning",
+                  "Redis",
+                  "CI/CD",
+                  "DevOps"
+                ],
+                "missing": [
+                  "NLP",
+                  "Chatbot",
+                  "Qdrant",
+                  "MongoDB",
+                  "Jenkins",
+                  "Travis CI",
+                  "Agile",
+                  "Scrum"
+                ]
+              },
+              "no_skill_info": false
+            },
+            "criteria": {
+              "experience_relevance": {
+                "score": 7,
+                "llm_score": 7,
+                "evidence_ok": true,
+                "cv_evidence": "Developed the AI core of an end-to-end Speech-to-IPA pronunciation correction system, awarded Second Prize in a company-wide AI competition",
+                "jd_evidence": "Kinh nghiệm Python: Ít nhất 1 năm kinh nghiệm lập trình với Python trong phát triển backend.",
+                "reason": "The candidate has solid Python and backend integration experience, along with AI project experience, but the role emphasizes Python backend and microservices development."
+              },
+              "domain_fit": {
+                "score": 8,
+                "llm_score": 8,
+                "evidence_ok": true,
+                "cv_evidence": "AI Engineer with hands-on experience across the AI stack - from computer vision (CNN, landmark detection, ONNX inference) and speech (wav2vec2 fine-tuning) to LLMpowered applications (structured extraction, embedding-based matching).",
+                "jd_evidence": "Hỗ trợ phát triển AI: Tham gia vào các dự án liên quan đến chatbot, NLP, machine learning, deep learning, computer vision.",
+                "reason": "The candidate's core expertise lies in AI/ML (computer vision, NLP, speech, and LLMs) which matches the job's requirements and preferences for machine learning and AI applications."
+              }
+            },
+            "flags": []
+          }
+        },
+        {
+          "rank": 4,
+          "job_id": "4486878079",
+          "title": "Backend Engineer (Python, SQL, English)",
+          "company": "Restaff - House Of Norway",
+          "url": "https://vn.linkedin.com/jobs/view/backend-engineer-python-sql-english-at-restaff-house-of-norway-4486878079",
+          "score_dense": 0.6288,
+          "score_sparse": 0.0395,
+          "score_rrf": 0.1222,
+          "score_zfuse": -0.54,
+          "jd": {
+            "job_id": "4486878079",
+            "title": "Backend Developer",
+            "role_type": "backend",
+            "must_have_skills": [
+              "Python",
+              "SQL",
+              "Data Structures",
+              "Algorithms",
+              "Relational Databases"
+            ],
+            "nice_to_have_skills": [
+              "ERP",
+              "Financial Systems",
+              "Healthcare Software",
+              "Enterprise Applications",
+              "Backend Frameworks",
+              "Software Architecture"
+            ],
+            "min_exp_years": 1.0,
+            "responsibilities": "Develop, maintain, and enhance backend applications with complex business logic.\nWrite clean, efficient, and maintainable code.\nAnalyze business requirements and translate them into technical solutions.\nWork with SQL databases to manage and process data.\nAnalyze existing codebases, troubleshoot issues, and debug technical problems.\nOptimize application logic and improve system performance.\nCollaborate with team members to deliver reliable software solutions.\nLearn and adapt to new programming languages and technologies.",
+            "requirements": "At least 1 year of experience in Backend Development or Software Engineering (for Junior level); relevant experience and demonstrated technical capabilities for Mid-level and Senior candidates.\nHands-on experience with Python and SQL.\nStrong programming fundamentals and a solid understanding of core programming concepts.\nGood knowledge of Data Structures and Algorithms, including arrays, lists, stacks, functions, conditions, and basic algorithmic concepts.\nStrong logical thinking, analytical skills, and problem-solving abilities.\nExperience working with relational databases.\nAbility to understand existing codebases, trace errors, debug issues, and work with unfamiliar systems.\nGood English communication skills, with the ability to explain technical approaches and problem-solving methods.\nWillingness to learn new programming languages and adapt to different technical environments.",
+            "required_years": 1.0
+          },
+          "rubric": {
+            "job_id": "4486878079",
+            "total": 4.4,
+            "skills_match": {
+              "score": 1.5,
+              "must": {
+                "met": [
+                  "Python"
+                ],
+                "missing": [
+                  "SQL",
+                  "Data Structures",
+                  "Algorithms",
+                  "Relational Databases"
+                ]
+              },
+              "nice": {
+                "met": [],
+                "missing": [
+                  "ERP",
+                  "Financial Systems",
+                  "Healthcare Software",
+                  "Enterprise Applications",
+                  "Backend Frameworks",
+                  "Software Architecture"
+                ]
+              },
+              "no_skill_info": false
+            },
+            "criteria": {
+              "experience_relevance": {
+                "score": 7,
+                "llm_score": 7,
+                "evidence_ok": true,
+                "cv_evidence": "Built scalable REST APIs with FastAPI and PostgreSQL, containerized with Docker Compose, and deployed via Render/Vercel/Neon",
+                "jd_evidence": "Develop, maintain, and enhance backend applications with complex business logic.",
+                "reason": "The candidate has solid Python backend development experience using FastAPI and SQL databases, which directly aligns with the backend developer role requirements."
+              },
+              "domain_fit": {
+                "score": 5,
+                "llm_score": 5,
+                "evidence_ok": true,
+                "cv_evidence": "AI Engineer with hands-on experience across the AI stack - from computer vision (CNN, landmark detection, ONNX inference) and speech (wav2vec2 fine-tuning) to LLMpowered applications (structured extraction, embedding-based matching).",
+                "jd_evidence": "We are looking for candidates with strong programming fundamentals, logical thinking, and problem-solving skills to develop and maintain enterprise applications.",
+                "reason": "The candidate's profile is heavily focused on AI engineering and machine learning rather than traditional enterprise backend development, though they possess strong fundamental programming and Python skills."
+              }
+            },
+            "flags": []
+          }
+        },
+        {
+          "rank": 8,
+          "job_id": "4378174365",
+          "title": "Python Developer",
+          "company": "Astek Vietnam",
+          "url": "https://vn.linkedin.com/jobs/view/python-developer-at-astek-vietnam-4378174365",
+          "score_dense": 0.6124,
+          "score_sparse": 0.1939,
+          "score_rrf": 0.1339,
+          "score_zfuse": 0.1727,
+          "jd": {
+            "job_id": "4378174365",
+            "title": "PYTHON DEVELOPER",
+            "role_type": "backend",
+            "must_have_skills": [
+              "Python",
+              "Flask",
+              "FastAPI",
+              "English"
+            ],
+            "nice_to_have_skills": [
+              "Frontend",
+              "Aviation domain",
+              "Selenium",
+              "Cucumber",
+              "Appium",
+              "Cypress",
+              "Playwright",
+              "Robot Framework"
+            ],
+            "min_exp_years": 4.0,
+            "responsibilities": "Develop backend systems using Python, Flask, and FastAPI. Collaborate in agile development teams using BDD/TDD approaches.",
+            "requirements": "Bachelor's or Master's degree in Computer Science, Engineering, or related fields. At least 4+ years experience in Python. At least 6 year experience in software development. Strong Python skills and good English communication. Experience working with automation systems or robotics-related technologies.",
+            "required_years": 4.0
+          },
+          "rubric": {
+            "job_id": "4378174365",
+            "total": 4.18,
+            "skills_match": {
+              "score": 5.94,
+              "must": {
+                "met": [
+                  "Python",
+                  "Flask",
+                  "FastAPI"
+                ],
+                "missing": [
+                  "English"
+                ]
+              },
+              "nice": {
+                "met": [
+                  "Frontend"
+                ],
+                "missing": [
+                  "Aviation domain",
+                  "Selenium",
+                  "Cucumber",
+                  "Appium",
+                  "Cypress",
+                  "Playwright",
+                  "Robot Framework"
+                ]
+              },
+              "no_skill_info": false
+            },
+            "criteria": {
+              "experience_relevance": {
+                "score": 3,
+                "llm_score": 3,
+                "evidence_ok": true,
+                "cv_evidence": "Software Engineer 1 - April 2025 - Present",
+                "jd_evidence": "At least 4+ years experience in Python",
+                "reason": "The candidate has only around 1-2 years of professional experience since graduation, falling short of the required 4+ years in Python and 6 years in total software development."
+              },
+              "domain_fit": {
+                "score": 3,
+                "llm_score": 5,
+                "evidence_ok": false,
+                "cv_evidence": "Backend & Infrastructure: Python (FastAPI, Flask), PostgreSQL, Redis, Celery, Docker, Docker Compose, Linux",
+                "jd_evidence": "Backend: Python (core), Flask, FastAPI",
+                "reason": "The candidate matches the core technical stack in Python, Flask, and FastAPI, but lacks the specific aviation domain experience and robotics background mentioned in the requirements."
+              }
+            },
+            "flags": [
+              "domain_fit: bằng chứng không kiểm chứng được"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "feedback": {
+    "summary": "Hồ sơ của bạn phù hợp tốt với các vị trí lập trình viên Python và ứng dụng AI nhờ kinh nghiệm thực tế với PyTorch, FastAPI và Docker. Tuy nhiên, bạn gặp một số khoảng trống về các công nghệ backend khác và kinh nghiệm ở các vị trí cấp cao.",
+    "strengths": [
+      "Có chuyên môn vững chắc về AI và Machine Learning như thị giác máy tính, xử lý ngôn ngữ tự nhiên, âm thanh và ứng dụng LLM.",
+      "Thành thạo các kỹ năng cốt lõi bao gồm PyTorch, FastAPI và Docker.",
+      "Phù hợp cao với các định hướng công việc liên quan đến ứng dụng AI và Python."
+    ],
+    "gaps": [
+      {
+        "topic": "aws",
+        "kind": "missing_skill",
+        "advice": "Hãy tìm hiểu và thực hành các dịch vụ đám mây AWS cơ bản như EC2, S3 và Lambda để bổ sung kỹ năng triển khai hệ thống."
+      },
+      {
+        "topic": "mongodb",
+        "kind": "missing_skill",
+        "advice": "Học cách thiết kế cơ sở dữ liệu và tích hợp MongoDB vào các ứng dụng FastAPI để mở rộng khả năng làm việc với NoSQL."
+      },
+      {
+        "topic": "elasticsearch",
+        "kind": "missing_skill",
+        "advice": "Nghiên cứu cách sử dụng Elasticsearch để xây dựng tính năng tìm kiếm nâng cao cho các ứng dụng AI hoặc backend."
+      },
+      {
+        "topic": "go",
+        "kind": "missing_skill",
+        "advice": "Dành thời gian học ngôn ngữ Go và xây dựng các dịch vụ RESTful API cơ bản để đáp ứng yêu cầu từ các vị trí tuyển dụng Golang."
+      },
+      {
+        "topic": "graphql",
+        "kind": "missing_skill",
+        "advice": "Tìm hiểu cú pháp và cách xây dựng GraphQL API kết hợp cùng Python để đa dạng hóa kỹ năng thiết kế API."
+      },
+      {
+        "topic": "gcp",
+        "kind": "missing_skill",
+        "advice": "Khám phá các dịch vụ cốt lõi trên Google Cloud Platform (GCP) để phục vụ cho việc triển khai mô hình AI và ứng dụng."
+      },
+      {
+        "topic": "sql server",
+        "kind": "missing_skill",
+        "advice": "Ôn tập kiến thức về quản trị cơ sở dữ liệu quan hệ và cách kết nối SQL Server với các ứng dụng backend."
+      },
+      {
+        "topic": "mysql",
+        "kind": "missing_skill",
+        "advice": "Thực hành các truy vấn và tối ưu hóa cơ sở dữ liệu MySQL cho các dự án phát triển phần mềm."
+      },
+      {
+        "topic": "kubernetes",
+        "kind": "missing_skill",
+        "advice": "Học các khái niệm cơ bản về điều phối container với Kubernetes để quản lý và mở rộng ứng dụng tốt hơn."
+      },
+      {
+        "topic": "grafana",
+        "kind": "missing_skill",
+        "advice": "Tìm hiểu cách xây dựng bảng điều khiển giám sát hệ thống với Grafana."
+      },
+      {
+        "topic": "prometheus",
+        "kind": "missing_skill",
+        "advice": "Thực hành thu thập và giám sát các chỉ số hiệu năng ứng dụng bằng Prometheus."
+      },
+      {
+        "topic": "jwt",
+        "kind": "missing_skill",
+        "advice": "Tìm hiểu và triển khai cơ chế xác thực người dùng dựa trên JSON Web Token (JWT) trong FastAPI."
+      },
+      {
+        "topic": "oauth2",
+        "kind": "missing_skill",
+        "advice": "Nghiên cứu cách tích hợp chuẩn xác thực OAuth2 để bảo mật các điểm cuối API."
+      }
+    ],
+    "must_have_gaps": [
+      {
+        "skill": "aws",
+        "missing_in": 3,
+        "of_jobs": 10
+      },
+      {
+        "skill": "mongodb",
+        "missing_in": 2,
+        "of_jobs": 10
+      },
+      {
+        "skill": "elasticsearch",
+        "missing_in": 2,
+        "of_jobs": 10
+      },
+      {
+        "skill": "go",
+        "missing_in": 2,
+        "of_jobs": 10
+      },
+      {
+        "skill": "graphql",
+        "missing_in": 2,
+        "of_jobs": 10
+      },
+      {
+        "skill": "gcp",
+        "missing_in": 2,
+        "of_jobs": 10
+      },
+      {
+        "skill": "sql server",
+        "missing_in": 2,
+        "of_jobs": 10
+      },
+      {
+        "skill": "mysql",
+        "missing_in": 2,
+        "of_jobs": 10
+      }
+    ],
+    "nice_to_have_gaps": [
+      {
+        "skill": "kubernetes",
+        "missing_in": 3,
+        "of_jobs": 10
+      },
+      {
+        "skill": "grafana",
+        "missing_in": 3,
+        "of_jobs": 10
+      },
+      {
+        "skill": "prometheus",
+        "missing_in": 2,
+        "of_jobs": 10
+      },
+      {
+        "skill": "jwt",
+        "missing_in": 1,
+        "of_jobs": 10
+      },
+      {
+        "skill": "oauth2",
+        "missing_in": 1,
+        "of_jobs": 10
+      }
+    ]
+  }
+}

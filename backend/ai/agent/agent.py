@@ -3,6 +3,8 @@ from pathlib import Path
 import json
 import time
 import numpy as np
+import hashlib
+from collections import Counter
 
 from sklearn.feature_extraction.text import TfidfVectorizer
 from dotenv import load_dotenv
@@ -12,11 +14,12 @@ from langgraph.graph import END, START, StateGraph
 from langgraph.types import Command, RetryPolicy, interrupt, Send
 
 from .rank import BGEM3Encoder, cv_to_dense_query, cv_to_sparse_query, jd_to_dense_doc, jd_to_sparse_doc
-from .utils import load_yml
-from .schema import SchemaCVResponse, TitleSuggestions, DiscoveryState, LLMJDSchema
+from .utils import load_yml, _evidence_ok, _has_skill, _skill_names
+from .schema import SchemaCVResponse, TitleSuggestions, DiscoveryState, LLMJDSchema, RubricJudgement, FeedbackResult
 from .scrape import scrape_linkedin_job
 from .job import llm_structure_jd
 from .score import _rrf_scores, _zscore
+from .show import print_results, print_results_rich, dump_debug
 
 
 load_dotenv()
@@ -32,6 +35,16 @@ tfidf = TfidfVectorizer(
     token_pattern=r"\w[\w+#]*(?:\.\w+)*"
 )
 embed = BGEM3Encoder()
+cv_years = 1.5  # tạm điền tay theo CV của bạn
+TOP_N = 10
+FINAL_N = 5
+_rubric_cache: dict[str, dict] = {}
+JD_MUST_FIELD = "must_have_skills"    # đổi cho khớp tên trường trong LLMJDSchema của bạn
+JD_NICE_FIELD = "nice_to_have_skills"
+MUST_WEIGHT = 0.75     
+MAX_JD_CHARS = 6000
+EVIDENCE_CAP = 3
+RUBRIC_WEIGHTS = {"skills_match": 0.4, "experience_relevance": 0.4, "domain_fit": 0.2}
 
 
 def run_structured(schema, system_prompt: str, user_text: str):
@@ -109,36 +122,6 @@ def extract_jd(inp: dict) -> dict:
     print(f"  bỏ qua JD {inp['job_id']}")
     return {"jds": []}      
 
-# def fan_out_score(s: DiscoveryState) -> list[Send]:
-#     profile = s["profile"]
-#     return [Send("score", {
-#         "job_id": j["job_id"], "job": j, "cv": profile
-#     }) for j in s["jds"]]
-
-# def score(inp: dict) -> dict:
-#     cv_obj = SchemaCVResponse.model_validate(inp["cv"])
-#     jd_obj = LLMJDSchema.model_validate(inp["job"])
-
-#     dense_cv = cv_to_dense_query(cv_obj)
-#     sparse_cv = cv_to_sparse_query(cv_obj)
-#     dense_jd = jd_to_dense_doc(jd_obj)
-#     sparse_jd = jd_to_sparse_doc(jd_obj)
-
-#     jd_matrix_sparse = tfidf.fit_transform(sparse_jd)        # fit MỘT LẦN trên cả 22 JD
-#     cv_matrix_sparse = tfidf.transform([sparse_cv]) 
-#     scores_sparse = (cv_matrix_sparse @ jd_matrix_sparse.T).toarray().ravel()
-
-#     vecs = embed.encode([dense_cv] + list(dense_jd))
-#     score_dense = vecs["dense"][1:] @ vecs["dense"][0]
-
-#     return {
-#         "score": [{
-#             "job_id": inp["job_id"],
-#             "score_dense": score_dense,
-#             "score_sparse": scores_sparse
-#         }]
-#     }
-
 def score_all(s: DiscoveryState) -> dict:
     jds = s["jds"]
     if not jds:
@@ -174,36 +157,188 @@ def score_all(s: DiscoveryState) -> dict:
     return {"score": results}
 
 
-def rank(s: DiscoveryState) -> list:
+def rank(s: DiscoveryState) -> dict:
     jds = s.get("jds", [])
     if not jds:
         return {"ranked": []}
 
-    score = s["score"]
-    score_dense = np.array([item["score_dense"] for item in score], dtype=float)
-    score_sparse = np.array([item["score_sparse"] for item in score], dtype=float)
-
-    order_dense = np.argsort(-score_dense)
-    order_sparse = np.argsort(-score_sparse)
-
-    rrf = _rrf_scores([order_dense, order_sparse], n=len(jds), k=10)
-    zfuse = 0.5 * _zscore(score_dense) + 0.5 * _zscore(score_sparse)
-    final_order = np.argsort(-rrf)
-
-    ranked = [
-        {
-            "rank": rank,
-            "job_id": jds[idx].get("job_id", f"jd_{idx}"),
-            "score_dense": round(float(score_dense[idx]), 4),
-            "score_sparse": round(float(score_sparse[idx]), 4),
-            "score_rrf": round(float(rrf[idx]), 4),
-            "score_zfuse": round(float(zfuse[idx]), 4),
-            "jd": jds[idx],
-        }
-        for rank, idx in enumerate(final_order, 1)
+    too_senior = [
+        jd["required_years"] is not None and jd["required_years"] - cv_years > 2
+        for jd in jds  # list LLMJDSchema, cùng thứ tự với jd_ids
     ]
+
+    by_id = {item["job_id"]: item for item in s["score"]}      # ghép theo job_id
+    jobs = {j["job_id"]: j for j in s["jobs"]}                 # lấy title/company/url/search_titles
+
+    ranked = []
+    for title in s["target_titles"]:
+        group = [d for d in jds
+                 if d["job_id"] in by_id
+                 and title in (jobs[d["job_id"]].get("search_titles") or [jobs[d["job_id"]].get("search_title")])]
+        if not group:
+            ranked.append({"title": title, "jobs": []})
+            continue
+
+        dense = np.array([by_id[d["job_id"]]["score_dense"] for d in group], dtype=float)
+        sparse = np.array([by_id[d["job_id"]]["score_sparse"] for d in group], dtype=float)
+
+        rrf = _rrf_scores([np.argsort(-dense), np.argsort(-sparse)], n=len(group), k=10)
+        zfuse = 0.5 * _zscore(dense) + 0.5 * _zscore(sparse)
+        order = np.lexsort((-zfuse, -rrf))                     # rrf trước, hòa thì zfuse
+        ruled = sorted(order, key=lambda i: too_senior[i])
+
+        ranked.append({"title": title, "jobs": [
+            {
+                "rank": r,
+                "job_id": group[i]["job_id"],
+                "title": jobs[group[i]["job_id"]]["title"],
+                "company": jobs[group[i]["job_id"]]["company"],
+                "url": jobs[group[i]["job_id"]]["url"],
+                "score_dense": round(float(dense[i]), 4),      # tín hiệu tuyệt đối
+                "score_sparse": round(float(sparse[i]), 4),
+                "score_rrf": round(float(rrf[i]), 4),          # chỉ để xếp thứ tự
+                "score_zfuse": round(float(zfuse[i]), 4),
+                "jd": group[i],
+            }
+            for r, i in enumerate(ruled[:TOP_N], 1)
+        ]})
     return {"ranked": ranked}
 
+def fan_out_rubric(s: DiscoveryState): 
+    jobs = {j["job_id"]: j for  j in s["jobs"]}
+    seen, sends = set(), []
+    for block in s.get("ranked", []):
+        for j in block["jobs"]:
+            jid = j["job_id"]
+            if jid in seen or jid not in jobs:
+                continue
+            seen.add(jid)
+            sends.append(Send("score_rubric", {
+                "job_id": jid,
+                "jd": j["jd"],
+                "description": jobs[jid]["description"], 
+                "profile": s["profile"],
+                "cv_text": s["cv_text"],
+                "user_id": s.get("user_id", "local"),
+                "profile_version": s.get("profile_version", 0)
+            }))
+    return sends or "select_top5"
+
+def score_rubric(inp: dict) -> dict:
+    jid, desc, cv_text = inp["job_id"], inp["description"], inp["cv_text"]
+    key = f"{inp["user_id"]}:{inp["profile_version"]} : {jid} : {hashlib.sha256(desc.encode()).hexdigest()[:16]}"
+
+    if key in _rubric_cache:
+        return {"rubric": [_rubric_cache[key]]}
+
+    cv_lower = cv_text.lower()
+    my_skills = {x["name_skill"].lower().strip() for x in inp["profile"].get("skills") or []}
+    must = _skill_names(inp["jd"].get(JD_MUST_FIELD))
+    nice = _skill_names(inp["jd"].get(JD_NICE_FIELD))
+    must_met = [x for x in must if _has_skill(x, my_skills, cv_lower)]
+    nice_met = [x for x in nice if _has_skill(x, my_skills, cv_lower)]
+    must_missing = [x for x in must if x not in must_met]
+    nice_missing = [x for x in nice if x not in nice_met]
+    if must and nice:
+        skills_score = 10 * (MUST_WEIGHT * len(must_met) / len(must) + (1 - MUST_WEIGHT) * len(nice_met) / len(nice))
+    elif must:
+        skills_score = 10 * len(must_met) / len(must)
+    elif nice:
+        skills_score = 10 * len(nice_met) / len(nice)
+    else:
+        skills_score = 5.0                 # JD không có thông tin skill -> điểm trung tính
+    skills_score = round(skills_score, 2)
+
+    # --- phần LLM: chấm riêng từng JD
+    judged = None
+    for attempt in range(3):
+        try:
+            judged = run_structured(RubricJudgement, config_yaml["rubric_system_prompt"], 
+                                    f"CV:\n{cv_text}\n\nJD:\n{desc[:MAX_JD_CHARS]}")
+            break
+        except Exception as e:
+            print(f" Rubric run wrong ({type(e).__name__}) JD {jid}, repeat again")
+            time.sleep(2 ** attempt)
+
+    if judged is None:
+        return {"rubric": [{
+            "job_id": jid,
+            "error": True
+        }]}
+
+    criteria, flags = {}, []
+    for name in ("experience_relevance", "domain_fit"):
+        c = getattr(judged, name)
+        ok = _evidence_ok(c.cv_evidence, cv_text) and _evidence_ok(c.jd_evidence, desc)
+        if not ok:
+            flags.append(f"{name}: bằng chứng không kiểm chứng được")
+
+        criteria[name] = {"score": c.score if ok else min(c.score, EVIDENCE_CAP), "llm_score": c.score,
+                          "evidence_ok": ok, "cv_evidence": c.cv_evidence, "jd_evidence": c.jd_evidence,
+                          "reason": c.reason}
+
+    parts = {"skills_match": skills_score, **{k: v["score"] for k, v in criteria.items()}}
+    result = {
+        "job_id": jid,
+        "total": round(sum(RUBRIC_WEIGHTS[k] * v for k, v in parts.items()), 2),   # code ghép điểm, không để LLM tự cộng
+        "skills_match": {"score": skills_score,
+                         "must": {"met": must_met, "missing": must_missing},
+                         "nice": {"met": nice_met, "missing": nice_missing},
+                         "no_skill_info": not (must or nice)},
+        "criteria": criteria,
+        "flags": flags,
+    }
+    _rubric_cache[key] = result
+    return {"rubric": [result]}
+
+def select_top5(s: DiscoveryState) -> dict:
+    by_id = {r["job_id"]: r for r in s.get("rubric", []) if not r.get("error")}
+    final = []
+    for block in s.get("ranked", []):
+        scored = [{**j, "rubric": by_id[j["job_id"]]} for j in block["jobs"] if j["job_id"] in by_id]
+        scored.sort(key=lambda j: (j["rubric"]["total"], j["score_dense"]), reverse=True)   # hòa điểm: dense phân định
+        if not scored:                                    # rubric lỗi hết: lùi về thứ tự RRF
+            scored = [{**j, "rubric": None} for j in block["jobs"]]
+        final.append({"title": block["title"], "jobs": scored[:FINAL_N]})
+    return {"final": final}
+
+def build_gap_summary(final: list[dict]) -> dict:
+    """Tổng hợp bằng code: LLM chỉ được viết dựa trên dữ liệu này."""
+    uniq = {j["job_id"]: j for b in final for j in b["jobs"] if j.get("rubric")}.values()
+    n = len(uniq)
+    must_missing = Counter(m.lower() for j in uniq for m in j["rubric"]["skills_match"]["must"]["missing"])
+    nice_missing = Counter(m.lower() for j in uniq for m in j["rubric"]["skills_match"]["nice"]["missing"])
+    weak, strong = [], []
+    for j in uniq:
+        for name, c in j["rubric"]["criteria"].items():
+            row = {"job": f'{j["title"]} @ {j["company"]}', "criterion": name, "score": c["score"],
+                   "reason": c["reason"], "cv_evidence": c["cv_evidence"], "evidence_ok": c["evidence_ok"]}
+            if c["score"] <= 4:
+                weak.append(row)
+            elif c["score"] >= 8 and c["evidence_ok"]:
+                strong.append(row)
+    return {
+        "jobs_scored": n,
+        "must_have_gaps": [{"skill": k, "missing_in": c, "of_jobs": n} for k, c in must_missing.most_common(8)],      # ưu tiên cao
+        "nice_to_have_gaps": [{"skill": k, "missing_in": c, "of_jobs": n} for k, c in nice_missing.most_common(5)],   # ưu tiên thấp
+        "weak_criteria": sorted(weak, key=lambda r: r["score"])[:10],
+        "strong_criteria": sorted(strong, key=lambda r: -r["score"])[:6],
+    }
+
+
+def feedback(s: DiscoveryState) -> dict:
+    gap = build_gap_summary(s.get("final", []))
+    if not gap["jobs_scored"]:
+        return {"feedback": {"summary": "Chưa chấm được JD nào nên chưa có nhận xét.",
+                             "strengths": [], "gaps": [], "must_have_gaps": [], "nice_to_have_gaps": []}}
+    p = s["profile"]
+    payload = json.dumps({
+        "profile": {"role_type": p.get("role_type"), "skills": [x["name_skill"] for x in p.get("skills") or []]},
+        **gap,
+    }, ensure_ascii=False)
+    out = run_structured(FeedbackResult, config_yaml["feedback_system_prompt"], payload)
+    return {"feedback": {**out.model_dump(mode="json"),
+                         "must_have_gaps": gap["must_have_gaps"], "nice_to_have_gaps": gap["nice_to_have_gaps"]}}
 
 # ---------------------------------------------------------------- graph
 def build_graph(checkpointer):
@@ -216,7 +351,9 @@ def build_graph(checkpointer):
     g.add_node("extract_jd", extract_jd, retry_policy=RETRY)
     g.add_node("score", score_all)
     g.add_node("rank_jobs", rank)
-    
+    g.add_node("score_rubric", score_rubric)
+    g.add_node("select_top5", select_top5)
+    g.add_node("feedback", feedback)
 
     g.add_edge(START, "extract_profile")
     g.add_edge("extract_profile", "confirm_profile")
@@ -227,7 +364,10 @@ def build_graph(checkpointer):
     # g.add_conditional_edges("extract_jd", fan_out_score, ["score"])
     g.add_edge("extract_jd", "score")
     g.add_edge("score", "rank_jobs")
-    g.add_edge("rank_jobs", END)
+    g.add_conditional_edges("rank_jobs", fan_out_rubric, ["score_rubric", "select_top5"])
+    g.add_edge("score_rubric", "select_top5")
+    g.add_edge("select_top5", "feedback")
+    g.add_edge("feedback", END)
     return g.compile(checkpointer=checkpointer)
 
 
@@ -289,19 +429,8 @@ async def main():
     # ]
     # print(f"\nTổng số JD đã extract: {len(jds)}")
     # print(json.dumps(jds, indent=2, ensure_ascii=False))
-    for item in out.get("score", []):
-        print(f"\n--- job_id: {item['job_id']} ---")
-        print("score_dense :", str(item["score_dense"]))
-        print("score_sparse:", str(item["score_sparse"]))
-
-    print("\nTop 5 JD phù hợp nhất:")
-    for item in out.get("ranked", [])[:5]:
-        print(
-            f"  #{item['rank']} | {item['job_id']} "
-            f"| dense={item['score_dense']} "
-            f"| sparse={item['score_sparse']} "
-            f"| rrf={item['score_rrf']}"
-        )
+    print_results_rich(out)    # hoặc print_results(out) nếu không muốn cài rich
+    dump_debug(out)      
 
 if __name__ == "__main__":
     import sys
